@@ -528,11 +528,12 @@
 
   <div class="status-pill">
     <span class="status-dot"></span>
-    <span>En vivo · 24 nov 2026 · Sem 48 EN CURSO (1 carga $2,550 · 2 diésel $514.31 · Neta $1,138.09)</span>
+    <span>En vivo · 30 nov 2026 · Sem 49 EN CURSO (1 carga $2,250 · Daniel 25% · Neta $1,458.00) · Sem 48 CERRADA ($660.58)</span>
   </div>
 
   <!-- Grid de Semanas 48 a 43 -->
-  <div class="week-grid" id="weekGrid"><button class="week-btn active" onclick="selectWeek(48)"><span class="w-title">Semana 48</span><span class="w-sub">24–30 nov · En curso</span></button>
+  <div class="week-grid" id="weekGrid"><button class="week-btn active" onclick="selectWeek(49)"><span class="w-title">Semana 49</span><span class="w-sub">1–7 dic · En curso</span></button>
+<button class="week-btn " onclick="selectWeek(48)"><span class="w-title">Semana 48</span><span class="w-sub">24–30 nov · Cerrada</span></button>
 <button class="week-btn " onclick="selectWeek(47)"><span class="w-title">Semana 47</span><span class="w-sub">17–23 nov · Cerrada</span></button>
 <button class="week-btn " onclick="selectWeek(46)"><span class="w-title">Semana 46</span><span class="w-sub">10–16 nov · Cerrada</span></button>
 <button class="week-btn " onclick="selectWeek(45)"><span class="w-title">Semana 45</span><span class="w-sub">3–9 nov · Cerrada</span></button>
@@ -544,38 +545,38 @@
 
   <!-- Botón acceso rápido a la Matriz Consolidada -->
   <button class="matrix-toggle-btn" onclick="document.getElementById('matrixSection').scrollIntoView({behavior:'smooth'})">
-    <span>📋 Matriz / Resumen Histórico Valtrix (Sem 40 – 48)</span>
+    <span>📋 Matriz / Resumen Histórico Valtrix (Sem 40 – 49)</span>
     <span class="sub">Ver tabla ↓</span>
   </button>
 
   <!-- Tarjeta Hero Principal -->
   <div class="hero-card">
     <div class="hero-glow"></div>
-    <div class="hero-kicker" id="heroKicker">SEMANA 48 — PANEL PARA BRYAN Y KAREN</div>
-    <div class="hero-dates" id="heroDates">Martes 24 nov → Lunes 30 nov 2026 · En curso</div>
+    <div class="hero-kicker" id="heroKicker">SEMANA 49 — PANEL PARA BRYAN Y KAREN</div>
+    <div class="hero-dates" id="heroDates">Martes 1 dic → Lunes 7 dic 2026 · En curso (Driver Daniel 25% · 0/1 POD · $0 diésel)</div>
 
     <div class="hero-center">
-      <div class="hero-net-label" id="heroNetLabel">NETA EN CURSO SEMANA 48 (CON 2 DIÉSEL)</div>
-      <div class="hero-net-val" id="heroNetVal">$1,138<span class="cents">.09</span></div>
-      <div class="hero-net-caption" id="heroNetCaption">1 carga ($2,550.00 · Falta POD · Driver Daniel 25%) + 2 diésel Mudflap ($514.31: 1 firme + 1 prov.) · $0 gastos</div>
+      <div class="hero-net-label" id="heroNetLabel">NETA EN CURSO SEMANA 49 (ANTES DE DIÉSEL)</div>
+      <div class="hero-net-val" id="heroNetVal">$1,458<span class="cents">.00</span></div>
+      <div class="hero-net-caption" id="heroNetCaption">1 carga ($2,250.00 · Falta POD · Driver Daniel 25%) + $0 diésel · $0 gastos</div>
     </div>
 
     <div class="rpm-banner" id="rpmBanner">
-      <div class="rpm-left" id="rpmBannerText">🛣️ <b>A cómo nos sale la milla:</b> $1.89/mi cargada (~1,350 mi prov.) · $1.81/mi total con vacías (~1,410 mi prov.) · $0.81/mi libre Valtrix · $0.36/mi diésel</div>
+      <div class="rpm-left" id="rpmBannerText">🛣️ <b>A cómo nos sale la milla:</b> $2.19/mi cargada (1,026 mi) · $1.90/mi total con vacías (1,187 mi) · $1.23/mi libre antes de diésel</div>
     </div>
 
     <div class="kpi-grid">
       <div class="kpi-box">
         <div class="k">BRUTO</div>
-        <div class="v" id="kpiGross">$2,550.00</div>
+        <div class="v" id="kpiGross">$2,250.00</div>
       </div>
       <div class="kpi-box">
         <div class="k">DIÉSEL</div>
-        <div class="v" id="kpiDiesel">$514.31</div>
+        <div class="v" id="kpiDiesel">$0.00</div>
       </div>
       <div class="kpi-box">
         <div class="k">GALONES</div>
-        <div class="v" id="kpiGal">47.684 gal</div>
+        <div class="v" id="kpiGal">0.000 gal</div>
       </div>
       <div class="kpi-box">
         <div class="k">GASTOS SEM.</div>
@@ -591,7 +592,7 @@
   <div class="matrix-card" id="matrixSection">
     <div class="section-header">
       <div class="section-title">📋 Matriz Maestra Valtrix (Resúmenes)</div>
-      <span class="tag ok">Sem 40 a 48</span>
+      <span class="tag ok">Sem 40 a 49</span>
     </div>
     <div class="section-desc">
       Toca cualquier fila para abrir el detalle completo de esa semana arriba.
@@ -610,7 +611,8 @@
             <th>Neta Valtrix</th>
           </tr>
         </thead>
-        <tbody id="matrixBody"><tr class="active-row" onclick="selectWeek(48)" style="cursor:pointer;"><td>Sem 48 🟢</td><td>$2,550.00</td><td style="color:var(--teal-conductor)">-$637.50</td><td style="color:var(--amber-dispatcher)">-$178.50</td><td style="color:var(--coral-factoring)">-$81.60</td><td style="color:var(--gray-diesel)">-$514.31</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$1,138.09</td></tr>
+        <tbody id="matrixBody"><tr class="active-row" onclick="selectWeek(49)" style="cursor:pointer;"><td>Sem 49 🟢</td><td>$2,250.00</td><td style="color:var(--teal-conductor)">-$562.50</td><td style="color:var(--amber-dispatcher)">-$157.50</td><td style="color:var(--coral-factoring)">-$72.00</td><td style="color:var(--gray-diesel)">-$0.00</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$1,458.00</td></tr>
+<tr class="" onclick="selectWeek(48)" style="cursor:pointer;"><td>Sem 48 </td><td>$2,550.00</td><td style="color:var(--teal-conductor)">-$637.50</td><td style="color:var(--amber-dispatcher)">-$178.50</td><td style="color:var(--coral-factoring)">-$81.60</td><td style="color:var(--gray-diesel)">-$991.82</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$660.58</td></tr>
 <tr class="" onclick="selectWeek(47)" style="cursor:pointer;"><td>Sem 47 </td><td>$2,900.00</td><td style="color:var(--teal-conductor)">-$725.00</td><td style="color:var(--amber-dispatcher)">-$203.00</td><td style="color:var(--coral-factoring)">-$92.80</td><td style="color:var(--gray-diesel)">-$916.70</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$962.50</td></tr>
 <tr class="" onclick="selectWeek(46)" style="cursor:pointer;"><td>Sem 46 </td><td>$8,750.00</td><td style="color:var(--teal-conductor)">-$2,210.00</td><td style="color:var(--amber-dispatcher)">-$595.00</td><td style="color:var(--coral-factoring)">-$280.00</td><td style="color:var(--gray-diesel)">-$2,514.30</td><td style="color:var(--purple-gastos)">-$166.42</td><td style="color:#2dd4a0;font-weight:800;">$2,984.28</td></tr>
 <tr class="" onclick="selectWeek(45)" style="cursor:pointer;"><td>Sem 45 </td><td>$4,550.00</td><td style="color:var(--teal-conductor)">-$1,183.00</td><td style="color:var(--amber-dispatcher)">-$318.50</td><td style="color:var(--coral-factoring)">-$145.60</td><td style="color:var(--gray-diesel)">-$1,716.60</td><td style="color:var(--purple-gastos)">-$388.64</td><td style="color:#2dd4a0;font-weight:800;">$797.66</td></tr>
@@ -619,7 +621,7 @@
 <tr class="" onclick="selectWeek(42)" style="cursor:pointer;"><td>Sem 42 </td><td>$4,489.62</td><td style="color:var(--teal-conductor)">-$962.00</td><td style="color:var(--amber-dispatcher)">-$259.00</td><td style="color:var(--coral-factoring)">-$134.56</td><td style="color:var(--gray-diesel)">-$1,327.19</td><td style="color:var(--purple-gastos)">-$284.62</td><td style="color:#2dd4a0;font-weight:800;">$1,522.25</td></tr>
 <tr class="" onclick="selectWeek(41)" style="cursor:pointer;"><td>Sem 41 </td><td>$9,040.00</td><td style="color:var(--teal-conductor)">-$2,314.00</td><td style="color:var(--amber-dispatcher)">-$357.00</td><td style="color:var(--coral-factoring)">-$289.28</td><td style="color:var(--gray-diesel)">-$2,302.22</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$3,777.50</td></tr>
 <tr class="" onclick="selectWeek(40)" style="cursor:pointer;"><td>Sem 40 </td><td>$8,700.00</td><td style="color:var(--teal-conductor)">-$2,262.00</td><td style="color:var(--amber-dispatcher)">-$609.00</td><td style="color:var(--coral-factoring)">-$278.40</td><td style="color:var(--gray-diesel)">-$1,932.39</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$3,618.21</td></tr>
-<tr class="total-row"><td>TOTAL (9 Sem)</td><td>$54,529.62</td><td>-$13,738.50</td><td>-$3,447.50</td><td>-$1,737.44</td><td>-$15,155.49</td><td>-$844.68</td><td style="color:#2dd4a0;">$19,606.01</td></tr></tbody>
+<tr class="total-row"><td>TOTAL (10 Sem)</td><td>$56,779.62</td><td>-$14,301.00</td><td>-$3,605.00</td><td>-$1,809.44</td><td>-$15,633.00</td><td>-$844.68</td><td style="color:#2dd4a0;">$20,586.50</td></tr></tbody>
       </table>
     </div>
   </div>
@@ -628,7 +630,7 @@
   <div class="oil-card">
     <div class="section-header">
       <div class="section-title">🛢️ Cambio de Aceite · Truck 001</div>
-      <span class="oil-pill" id="oilPill">✅ Recién cambiado (15,000 mi rest.)</span>
+      <span class="oil-pill" id="oilPill">✅ Faltan 7,380 mi</span>
     </div>
     <div class="section-desc" id="oilDescText">
       Cambio completado el <b>07-Nov-2026</b> en <b>TA Truck Service #305 (Petro San Antonio, TX · WO #2611005238)</b> a las <b>259,862 mi</b>.
@@ -644,17 +646,17 @@
         <div class="v" style="color:#2dd4a0;" id="odoTargetVal">274,862 mi</div>
       </div>
       <div class="kpi-box">
-        <div class="k">ODÓMETRO REGISTRADO (19-NOV)</div>
-        <div class="v" id="odoEstVal">264,935 mi</div>
+        <div class="k">ODÓMETRO REGISTRADO (24-NOV)</div>
+        <div class="v" id="odoEstVal">267,482 mi</div>
       </div>
       <div class="kpi-box">
         <div class="k">MILLAS RESTANTES</div>
-        <div class="v" style="color:#2dd4a0;" id="odoRemVal">9,927 mi</div>
+        <div class="v" style="color:#2dd4a0;" id="odoRemVal">7,380 mi</div>
       </div>
     </div>
 
     <div class="oil-progress-bg">
-      <div class="oil-progress-fill" id="oilFill" style="width:33.8%;"></div>
+      <div class="oil-progress-fill" id="oilFill" style="width:50.8%;"></div>
     </div>
 
     <div class="oil-input-row">
@@ -673,7 +675,7 @@
     <div class="section-desc">
       Carpeta Drive: <b>Gastos por Semana</b>. Todo gasto exige recibo enviado a <b>valtrixtransport@gmail.com</b> o al chat.
     </div>
-    <div id="expensesList"><div class="empty-state"><b>$0.00 en Gastos Operativos en Semana 48.</b><br/>Cuando tengas un recibo de cambio de aceite, peaje, escala, reparación o deducción, mándalo a <b>valtrixtransport@gmail.com</b> o súbelo al chat.</div></div>
+    <div id="expensesList"><div class="empty-state"><b>$0.00 en Gastos Operativos en Semana 49.</b><br/>Cuando tengas un recibo de cambio de aceite, peaje, escala, reparación o deducción, mándalo a <b>valtrixtransport@gmail.com</b> o súbelo al chat.</div></div>
   </div>
 
   <!-- Desglose Contable -->
@@ -683,13 +685,13 @@
     </div>
     <div class="section-desc">Regla general: 25% Daniel (Sem 47+) / 26% Orlando (histórico) y 7% Henry sobre flete + accesorios; 3.2% factoring sobre el total.</div>
     <div id="breakdownList">
-<div class="row-item"><div><div class="row-title">Ingreso Bruto</div><div class="row-sub">A cómo sale la milla: $1.89/mi cargada (~1,350 mi prov.) · $1.81/mi total con vacías (~1,410 mi prov.) · $0.81/mi libre Valtrix · $0.36/mi diésel</div></div><div class="row-right"><div class="row-amount">$2,550.00</div></div></div>
-<div class="row-item"><div><div class="row-title">Daniel (25%)</div><div class="row-sub">Conductor activo (25% · Vacaciones Orlando) · Truck 001</div></div><div class="row-right"><div class="row-amount" style="color:var(--teal-conductor)">-$637.50</div></div></div>
-<div class="row-item"><div><div class="row-title">Henry Abbets (7%)</div><div class="row-sub">Glitch Free Dispatch</div></div><div class="row-right"><div class="row-amount" style="color:var(--amber-dispatcher)">-$178.50</div></div></div>
-<div class="row-item"><div><div class="row-title">Factoring (3.2%)</div><div class="row-sub">Sobre el bruto total</div></div><div class="row-right"><div class="row-amount" style="color:var(--coral-factoring)">-$81.60</div></div></div>
-<div class="row-item"><div><div class="row-title">Diésel (47.684 gal)</div><div class="row-sub">Greenlane + Mudflap</div></div><div class="row-right"><div class="row-amount" style="color:var(--gray-diesel)">-$514.31</div></div></div>
+<div class="row-item"><div><div class="row-title">Ingreso Bruto</div><div class="row-sub">A cómo sale la milla: $2.19/mi cargada (1,026 mi) · $1.90/mi total con vacías (1,187 mi) · $1.23/mi libre antes de diésel</div></div><div class="row-right"><div class="row-amount">$2,250.00</div></div></div>
+<div class="row-item"><div><div class="row-title">Daniel (25%)</div><div class="row-sub">Conductor activo (25% · Vacaciones Orlando) · Truck 001</div></div><div class="row-right"><div class="row-amount" style="color:var(--teal-conductor)">-$562.50</div></div></div>
+<div class="row-item"><div><div class="row-title">Henry Abbets (7%)</div><div class="row-sub">Glitch Free Dispatch</div></div><div class="row-right"><div class="row-amount" style="color:var(--amber-dispatcher)">-$157.50</div></div></div>
+<div class="row-item"><div><div class="row-title">Factoring (3.2%)</div><div class="row-sub">Sobre el bruto total</div></div><div class="row-right"><div class="row-amount" style="color:var(--coral-factoring)">-$72.00</div></div></div>
+<div class="row-item"><div><div class="row-title">Diésel (0.000 gal)</div><div class="row-sub">Greenlane + Mudflap</div></div><div class="row-right"><div class="row-amount" style="color:var(--gray-diesel)">-$0.00</div></div></div>
 <div class="row-item"><div><div class="row-title">Gastos por Semana (Agente 4)</div><div class="row-sub">Gastos operativos de la semana</div></div><div class="row-right"><div class="row-amount" style="color:var(--purple-gastos)">-$0.00</div></div></div>
-<div class="row-item"><div><div class="row-title" style="color:#2dd4a0;font-size:17px;">NETO VALTRIX</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0;font-size:20px;">$1,138.09</div></div></div></div>
+<div class="row-item"><div><div class="row-title" style="color:#2dd4a0;font-size:17px;">NETO VALTRIX</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0;font-size:20px;">$1,458.00</div></div></div></div>
   </div>
 
   <!-- Cargas de la Semana -->
@@ -698,30 +700,35 @@
       <div class="section-title">📦 Cargas de la semana</div>
       <span style="font-weight:800;color:#2dd4a0;" id="loadsHeaderCount">1 carga</span>
     </div>
-    <div class="section-desc" id="loadsDesc">1 carga registrada en curso ($2,550.00): NCC Logistics Load #166843 (McAllen, TX → London, KY · Pick Lun 23-Nov 14:00–15:00 / Del Mié 25-Nov 17:00–18:00). Trucker Tools activo y sello obligatorio; enviar POD en <24h.<div style="margin-top:8px;padding:10px 12px;border-radius:12px;background:rgba(235,87,87,0.14);border:1px solid rgba(235,87,87,0.45);color:#fca5a5;font-size:12.5px;"><b>⚠️ Recordatorio BOL Final de Entrega:</b> Faltan 1 (NCC Logistics) por subir firmados al entregar.</div></div>
-    <div id="loadsList"><div class="row-item"><div><div class="row-title">NCC Logistics — Load #166843 (McAllen, TX → London, KY)</div><div class="row-sub">ABC Technologies (5001 Tanya Ave, McAllen TX) → ABC Kentucky (145 Corporate Dr, London KY) · ~1,350 mi carg. + ~60 mi vacías desde Brownsville ($1.89/mi carg. · $1.81/mi tot · prov.) · Driver Daniel (25%)</div></div><div class="row-right"><div class="row-amount">$2,550.00</div><span class="tag miss">En curso · Falta POD</span></div></div></div>
+    <div class="section-desc" id="loadsDesc">1 carga programada en curso ($2,250.00): Ryan Transportation Load #6624687 (Franklin, KY → Chicopee, MA · Pick Lun 30-Nov 08:00 / Del 1–2 Dic). Trucker Tools tracking obligatorio.<div style="margin-top:8px;padding:10px 12px;border-radius:12px;background:rgba(235,87,87,0.14);border:1px solid rgba(235,87,87,0.45);color:#fca5a5;font-size:12.5px;"><b>⚠️ Recordatorio BOL Final de Entrega:</b> Faltan 1 (Ryan Transportation) por subir firmados al entregar.</div></div>
+    <div id="loadsList"><div class="row-item"><div><div class="row-title">Ryan Transportation — Load #6624687 (Franklin, KY → Chicopee, MA)</div><div class="row-sub">Berry Plastics (103 J.L. Farmer Rd, Franklin KY) → Cardinal Health (2 Ludlow Park, Chicopee MA) · 1,026 mi carg. + 161 mi vacías desde London KY ($2.19/mi carg. · $1.90/mi tot) · BOL BG1271846326 · Driver Daniel (25%)</div></div><div class="row-right"><div class="row-amount">$2,250.00</div><span class="tag miss">En curso · Falta POD</span></div></div></div>
   </div>
 
   <!-- Diésel de la Semana -->
   <div class="section-card">
     <div class="section-header">
       <div class="section-title">⛽ Diésel (Greenlane y Mudflap)</div>
-      <span style="font-weight:800;color:#2dd4a0;" id="dieselHeaderAmt">$514.31</span>
+      <span style="font-weight:800;color:#2dd4a0;" id="dieselHeaderAmt">$0.00</span>
     </div>
     <div class="section-desc" id="dieselDesc">Recibos PDF finales verificados y archivados en <b>Valtrix fuel</b> y <b>Valtrix</b>.</div>
-    <div id="dieselList"><div class="row-item"><div><div class="row-title">23-Nov · Mudflap · TA Edinburg #235 (Edinburg, TX)</div><div class="row-sub">47.684 gal ($4.69/gal · Ahorro $14.63) · +361 mi desde Mont Belvieu TX · Processed Mudflap · Tx T298530839422</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$223.74</div><span class="tag ok">Processed</span></div></div>
-<div class="row-item"><div><div class="row-title">24-Nov · Mudflap · TA Dallas South #150 (Dallas, TX)</div><div class="row-sub">Galones pendientes · +484 mi desde Edinburg TX · Discount Pending (Provisional) · Tx T80111829060</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$290.57</div><span class="tag prov">Provisional</span></div></div></div>
+    <div id="dieselList"><div class="empty-state"><b>$0.00 en Diésel registrado en Semana 49 aún.</b><br/>Los recibos de Greenlane y Mudflap que entren a <b>valtrixtransport@gmail.com</b> se archivarán aquí automáticamente.</div></div>
   </div>
 
   <div class="section-card" id="noJsFallback">
     <div class="section-header">
       <div class="section-title">📂 Historial Detallado (Modo Vista Previa)</div>
-      <span class="tag ok">Sem 47 – 45</span>
+      <span class="tag ok">Sem 48 – 45</span>
     </div>
     <div class="section-desc">
       Si tu visor de Drive bloquea botones interactivos, toca cada semana abajo para ver sus cargas y tanqueos (o abre el archivo con <b>Chrome</b>).
     </div>
     <details style="margin-bottom:10px;background:#181e1c;border:1px solid #232b29;border-radius:12px;padding:10px 12px;">
+    <summary style="cursor:pointer;font-weight:800;color:#2dd4a0;font-size:14px;">Semana 48 (24–30 nov · Cerrada) · Bruto $2,550.00 · Diésel -$991.82 · Neta $660.58</summary>
+    <div style="margin-top:8px;font-size:12px;color:#9ca8a4;">1 carga ($2,550.00 · 1/1 POD OK · Pagada OTR VALT1-75 · Driver Daniel 25%) + 4 diésel Mudflap ($991.82 · 204.669 gal) · $0 gastos</div>
+    <div style="margin-top:10px;font-weight:700;font-size:12px;color:#fff;">📦 Cargas (1)</div><div class="row-item"><div><div class="row-title">NCC Logistics — Load #166843 (McAllen, TX → London, KY)</div><div class="row-sub">ABC Technologies (McAllen TX) → ABC Kentucky (London KY) · ~1,350 mi carg. + ~60 mi vacías ($1.89/mi carg. · $1.81/mi tot) · POD firmado 25-Nov en Drive · Pagado OTR VALT1-75 ($2,474.88 neto)</div></div><div class="row-right"><div class="row-amount">$2,550.00</div><span class="tag ok">POD OK · Pagado OTR</span></div></div>
+    <div style="margin-top:10px;font-weight:700;font-size:12px;color:#fff;">⛽ Tanqueos Diésel (4 · 204.669 gal)</div><div class="row-item"><div><div class="row-title">23-Nov · Mudflap · TA Edinburg #235 (Edinburg, TX)</div><div class="row-sub">47.684 gal ($4.69/gal · Ahorro $14.63) · +361 mi desde Mont Belvieu TX · Processed Mudflap · Tx T298530839422</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$223.74</div><span class="tag ok">Processed</span></div></div><div class="row-item"><div><div class="row-title">24-Nov · Mudflap · TA Dallas South #150 (Dallas, TX)</div><div class="row-sub">54.834 gal ($4.75/gal · Ahorro $30.00 · Bajó -$30 vs prov) · +484 mi desde Edinburg TX · Processed Mudflap · Tx T80111829060</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$260.57</div><span class="tag ok">Processed</span></div></div><div class="row-item"><div><div class="row-title">24-Nov · Mudflap · TA Denmark #245 (Denmark, TN)</div><div class="row-sub">54.177 gal ($4.98/gal · Ahorro $9.75) · +529 mi desde Dallas TX · Processed Mudflap (Tarjeta ••••1439)</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$269.75</div><span class="tag ok">Processed</span></div></div><div class="row-item"><div><div class="row-title">29-Nov · Mudflap · London Travel Plaza (London, KY)</div><div class="row-sub">47.974 gal ($4.96/gal · Ahorro $35.64) · ~330 mi prov. desde Denmark TN · PDF Final en Drive · Tx T990266337088</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$237.76</div><span class="tag ok">PDF Final</span></div></div>
+  </details>
+<details style="margin-bottom:10px;background:#181e1c;border:1px solid #232b29;border-radius:12px;padding:10px 12px;">
     <summary style="cursor:pointer;font-weight:800;color:#2dd4a0;font-size:14px;">Semana 47 (17–23 nov · Cerrada) · Bruto $2,900.00 · Diésel -$916.70 · Neta $962.50</summary>
     <div style="margin-top:8px;font-size:12px;color:#9ca8a4;">2 cargas ($2,900.00 · 2/2 POD OK · Driver Daniel 25%) + 4 diésel Mudflap ($916.70) · $0 gastos</div>
     <div style="margin-top:10px;font-weight:700;font-size:12px;color:#fff;">📦 Cargas (2)</div><div class="row-item"><div><div class="row-title">Paragon Global Logistics — Load #1565</div><div class="row-sub">Milestone Cabinetry (Orlando, FL) → Irmo, SC · Pagado OTR VALT1-73 ($481.25 neto, 20-Nov) · ~461 mi tot · Driver Daniel (25%)</div></div><div class="row-right"><div class="row-amount">$500.00</div><span class="tag ok">POD OK · Pagado OTR</span></div></div><div class="row-item"><div><div class="row-title">TQL — PO #39242089 (Greenville, SC → Brownsville, TX)</div><div class="row-sub">GE Vernova Shipment #202679393 · 1,289 mi carg. + 91 mi vacías ($1.86/mi carg. · $1.74/mi tot) · Pagado OTR VALT1-74 ($2,329.00 neto, 23-Nov)</div></div><div class="row-right"><div class="row-amount">$2,400.00</div><span class="tag ok">POD Firmado</span></div></div>
@@ -751,7 +758,7 @@
 
   <script>
     function safeGet(k) { try { return window.localStorage ? window.localStorage.getItem(k) : null; } catch (e) { return null; } }
-    function safeSet(k, v) { try { if (window.localStorage) window.safeSet(k, v); } catch (e) {} }
+    function safeSet(k, v) { try { if (window.localStorage) window.localStorage.setItem(k, v); } catch (e) {} }
 
     const DEFAULT_BASE = 259862;
     let savedBase = parseInt(safeGet("valtrix_oil_base") || "0", 10);
@@ -762,7 +769,7 @@
     let oilBase = savedBase;
     let oilTarget = oilBase + 15000;
 
-    const DEFAULT_ODO = 264935;
+    const DEFAULT_ODO = 267482;
     let savedOdo = parseInt(safeGet("valtrix_current_odo") || "0", 10);
     if (isNaN(savedOdo) || savedOdo < DEFAULT_ODO) {
       savedOdo = DEFAULT_ODO;
@@ -771,12 +778,43 @@
     let currentOdo = savedOdo;
 
     const WEEKS = {
+      49: {
+        num: 49,
+        shortSub: "1–7 dic · En curso",
+        longDates: "Martes 1 dic → Lunes 7 dic 2026 · En curso (Driver Daniel 25% · 0/1 POD · $0 diésel)",
+        netLabel: "NETA EN CURSO SEMANA 49 (ANTES DE DIÉSEL)",
+        caption: "1 carga ($2,250.00 · Falta POD · Driver Daniel 25%) + $0 diésel · $0 gastos",
+        driverName: "Daniel",
+        driverPct: 25,
+        orlandoExtra: "Conductor activo (25% · Vacaciones Orlando) · Truck 001",
+        gross: 2250.00,
+        orlando: 562.50,
+        henry: 157.50,
+        factoring: 72.00,
+        diesel: 0.00,
+        gallons: 0.000,
+        other: 0.00,
+        net: 1458.00,
+        rpmText: "$2.19/mi cargada (1,026 mi) · $1.90/mi total con vacías (1,187 mi) · $1.23/mi libre antes de diésel",
+        loadsNote: "1 carga programada en curso ($2,250.00): Ryan Transportation Load #6624687 (Franklin, KY → Chicopee, MA · Pick Lun 30-Nov 08:00 / Del 1–2 Dic). Trucker Tools tracking obligatorio.",
+        loads: [
+          {
+            title: "Ryan Transportation — Load #6624687 (Franklin, KY → Chicopee, MA)",
+            sub: "Berry Plastics (103 J.L. Farmer Rd, Franklin KY) → Cardinal Health (2 Ludlow Park, Chicopee MA) · 1,026 mi carg. + 161 mi vacías desde London KY ($2.19/mi carg. · $1.90/mi tot) · BOL BG1271846326 · Driver Daniel (25%)",
+            amount: 2250.00,
+            tag: "En curso · Falta POD",
+            podMissing: true
+          }
+        ],
+        expenses: [],
+        fuels: []
+      },
       48: {
         num: 48,
-        shortSub: "24–30 nov · En curso",
-        longDates: "Martes 24 nov → Lunes 30 nov 2026 · En curso (Driver Daniel 25% · 0/1 POD · 2 Diésel: 1 firme + 1 prov.)",
-        netLabel: "NETA EN CURSO SEMANA 48 (CON 2 DIÉSEL)",
-        caption: "1 carga ($2,550.00 · Falta POD · Driver Daniel 25%) + 2 diésel Mudflap ($514.31: 1 firme + 1 prov.) · $0 gastos",
+        shortSub: "24–30 nov · Cerrada",
+        longDates: "Martes 24 nov → Lunes 30 nov 2026 · Cerrada (Driver Daniel 25% · 1/1 POD · Pagada OTR · 4/4 Diésel Firmes)",
+        netLabel: "NETA CERRADA SEMANA 48 (4/4 DIÉSEL FIRMES)",
+        caption: "1 carga ($2,550.00 · 1/1 POD OK · Pagada OTR VALT1-75 · Driver Daniel 25%) + 4 diésel Mudflap ($991.82 · 204.669 gal) · $0 gastos",
         driverName: "Daniel",
         driverPct: 25,
         orlandoExtra: "Conductor activo (25% · Vacaciones Orlando) · Truck 001",
@@ -784,19 +822,19 @@
         orlando: 637.50,
         henry: 178.50,
         factoring: 81.60,
-        diesel: 514.31,
-        gallons: 47.684,
+        diesel: 991.82,
+        gallons: 204.669,
         other: 0.00,
-        net: 1138.09,
-        rpmText: "$1.89/mi cargada (~1,350 mi prov.) · $1.81/mi total con vacías (~1,410 mi prov.) · $0.81/mi libre Valtrix · $0.36/mi diésel",
-        loadsNote: "1 carga en curso ($2,550.00): NCC Logistics Load #166843 (McAllen, TX → London, KY · Pick 23-Nov / Del 25-Nov). ⚠️ Trucker Tools reportó tracking interrumpido ayer 23-Nov 16:18 — confirmar Location Services en Always.",
+        net: 660.58,
+        rpmText: "$1.89/mi cargada (~1,350 mi prov.) · $1.81/mi total con vacías (~1,410 mi prov.) · $0.47/mi libre Valtrix · $0.70/mi costo diésel",
+        loadsNote: "1 carga cerrada ($2,550.00 · 1/1 POD OK · 1/1 PAGADA OTR): NCC Logistics Load #166843 (McAllen, TX → London, KY) · POD firmado 25-Nov en Drive · Pagado OTR VALT1-75 ($2,474.88 neto).",
         loads: [
           {
             title: "NCC Logistics — Load #166843 (McAllen, TX → London, KY)",
-            sub: "ABC Technologies (5001 Tanya Ave, McAllen TX) → ABC Kentucky (145 Corporate Dr, London KY) · ~1,350 mi carg. + ~60 mi vacías desde Brownsville ($1.89/mi carg. · $1.81/mi tot · prov.) · Driver Daniel (25%)",
+            sub: "ABC Technologies (5001 Tanya Ave, McAllen TX) → ABC Kentucky (145 Corporate Dr, London KY) · ~1,350 mi carg. + ~60 mi vacías desde Brownsville ($1.89/mi carg. · $1.81/mi tot · prov.) · POD firmado 25-Nov en Drive · Pagado OTR VALT1-75 ($2,474.88 neto) · Driver Daniel (25%)",
             amount: 2550.00,
-            tag: "En curso · Falta POD",
-            podMissing: true
+            tag: "POD OK · Pagado OTR",
+            podMissing: false
           }
         ],
         expenses: [],
@@ -810,10 +848,24 @@
           },
           {
             title: "24-Nov · Mudflap · TA Dallas South #150 (Dallas, TX)",
-            sub: "Galones pendientes · +484 mi desde Edinburg TX · Discount Pending (Provisional) · Tx T80111829060",
-            amount: 290.57,
-            tag: "Provisional",
-            ok: false
+            sub: "54.834 gal ($4.75/gal · Ahorro $30.00 · Bajó -$30.00 vs prov) · +484 mi desde Edinburg TX · Processed Mudflap · Tx T80111829060",
+            amount: 260.57,
+            tag: "Processed",
+            ok: true
+          },
+          {
+            title: "24-Nov · Mudflap · TA Denmark #245 (Denmark, TN)",
+            sub: "54.177 gal ($4.98/gal · Ahorro $9.75) · +529 mi desde Dallas TX · Processed Mudflap (Tarjeta ••••1439)",
+            amount: 269.75,
+            tag: "Processed",
+            ok: true
+          },
+          {
+            title: "29-Nov · Mudflap · London Travel Plaza (London, KY)",
+            sub: "47.974 gal ($4.96/gal · Ahorro $35.64) · ~330 mi prov. desde Denmark TN · PDF Final en Drive · Tx T990266337088",
+            amount: 237.76,
+            tag: "PDF Final",
+            ok: true
           }
         ]
       },
@@ -1139,7 +1191,7 @@
       }
     };
 
-    let activeWeek = 48;
+    let activeWeek = 49;
 
     function fmt(n) {
       return "$" + Number(n).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -1160,7 +1212,7 @@
     }
 
     function renderMatrix() {
-      const order = [48, 47, 46, 45, 44, 43, 42, 41, 40];
+      const order = [49, 48, 47, 46, 45, 44, 43, 42, 41, 40];
       let totGross = 0, totOrl = 0, totHen = 0, totFac = 0, totDie = 0, totGas = 0, totNet = 0;
 
       const rowsHtml = order.map(w => {
@@ -1175,7 +1227,7 @@
 
         return `
           <tr class="${w === activeWeek ? 'active-row' : ''}" onclick="selectWeek(${w})" style="cursor:pointer;">
-            <td>Sem ${w} ${w === 48 ? '🟢' : ''}</td>
+            <td>Sem ${w} ${w === 49 ? '🟢' : ''}</td>
             <td>${fmt(d.gross)}</td>
             <td style="color:var(--teal-conductor)">-${fmt(d.orlando)}</td>
             <td style="color:var(--amber-dispatcher)">-${fmt(d.henry)}</td>
@@ -1189,7 +1241,7 @@
 
       const totalRow = `
         <tr class="total-row">
-          <td>TOTAL (9 Sem)</td>
+          <td>TOTAL (10 Sem)</td>
           <td>${fmt(totGross)}</td>
           <td>-${fmt(totOrl)}</td>
           <td>-${fmt(totHen)}</td>
@@ -1208,7 +1260,7 @@
       renderMatrix();
 
       const grid = document.getElementById("weekGrid");
-      grid.innerHTML = [48, 47, 46, 45, 44, 43, 42, 41, 40].map(w => {
+      grid.innerHTML = [49, 48, 47, 46, 45, 44, 43, 42, 41, 40].map(w => {
         const item = WEEKS[w];
         return `
           <button class="week-btn ${w === activeWeek ? 'active' : ''}" onclick="selectWeek(${w})">
