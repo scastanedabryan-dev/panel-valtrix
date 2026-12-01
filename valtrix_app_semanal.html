@@ -630,7 +630,7 @@
   <div class="oil-card">
     <div class="section-header">
       <div class="section-title">🛢️ Cambio de Aceite · Truck 001</div>
-      <span class="oil-pill" id="oilPill">✅ Faltan 7,380 mi</span>
+      <span class="oil-pill" id="oilPill">✅ Faltan 5,941 mi</span>
     </div>
     <div class="section-desc" id="oilDescText">
       Cambio completado el <b>07-Nov-2026</b> en <b>TA Truck Service #305 (Petro San Antonio, TX · WO #2611005238)</b> a las <b>259,862 mi</b>.
@@ -646,17 +646,17 @@
         <div class="v" style="color:#2dd4a0;" id="odoTargetVal">274,862 mi</div>
       </div>
       <div class="kpi-box">
-        <div class="k">ODÓMETRO REGISTRADO (24-NOV)</div>
-        <div class="v" id="odoEstVal">267,482 mi</div>
+        <div class="k">ODÓMETRO REGISTRADO (01-DIC)</div>
+        <div class="v" id="odoEstVal">268,921 mi</div>
       </div>
       <div class="kpi-box">
         <div class="k">MILLAS RESTANTES</div>
-        <div class="v" style="color:#2dd4a0;" id="odoRemVal">7,380 mi</div>
+        <div class="v" style="color:#2dd4a0;" id="odoRemVal">5,941 mi</div>
       </div>
     </div>
 
     <div class="oil-progress-bg">
-      <div class="oil-progress-fill" id="oilFill" style="width:50.8%;"></div>
+      <div class="oil-progress-fill" id="oilFill" style="width:60.4%;"></div>
     </div>
 
     <div class="oil-input-row">
@@ -769,7 +769,7 @@
     let oilBase = savedBase;
     let oilTarget = oilBase + 15000;
 
-    const DEFAULT_ODO = 267482;
+    const DEFAULT_ODO = 268921;
     let savedOdo = parseInt(safeGet("valtrix_current_odo") || "0", 10);
     if (isNaN(savedOdo) || savedOdo < DEFAULT_ODO) {
       savedOdo = DEFAULT_ODO;
