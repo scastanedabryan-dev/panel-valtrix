@@ -528,12 +528,12 @@
 
   <div class="status-pill">
     <span class="status-dot"></span>
-    <span>En vivo · 7 dic 2026 · Sem 49 CERRADA (6/6 POD · 4/6 Pag. OTR · $9,290 bruto · 10 diésel $1,935.92 [1 prov.] · 4 gastos $193.05 · Neta $4,368.75) · Sem 50 ABIERTA (08–14 dic)</span>
+    <span>En vivo · 7 dic 2026 · Sem 50 EN CURSO (1 carga $3,000 · M2 #5904344 · 0/1 POD · $0 diésel · Neta $1,944.00) · Sem 49 CERRADA 6/6 Pag. OTR ($4,368.75 neta · 1 prov. Killeen TX)</span>
   </div>
 
   <!-- Grid de Semanas 50 a 40 -->
-  <div class="week-grid" id="weekGrid"><button class="week-btn " onclick="selectWeek(50)"><span class="w-title">Semana 50</span><span class="w-sub">8–14 dic · Abierta</span></button>
-<button class="week-btn active" onclick="selectWeek(49)"><span class="w-title">Semana 49</span><span class="w-sub">1–7 dic · Cerrada</span></button>
+  <div class="week-grid" id="weekGrid"><button class="week-btn active" onclick="selectWeek(50)"><span class="w-title">Semana 50</span><span class="w-sub">8–14 dic · En curso</span></button>
+<button class="week-btn " onclick="selectWeek(49)"><span class="w-title">Semana 49</span><span class="w-sub">1–7 dic · Cerrada</span></button>
 <button class="week-btn " onclick="selectWeek(48)"><span class="w-title">Semana 48</span><span class="w-sub">24–30 nov · Cerrada</span></button>
 <button class="week-btn " onclick="selectWeek(47)"><span class="w-title">Semana 47</span><span class="w-sub">17–23 nov · Cerrada</span></button>
 <button class="week-btn " onclick="selectWeek(46)"><span class="w-title">Semana 46</span><span class="w-sub">10–16 nov · Cerrada</span></button>
@@ -553,40 +553,40 @@
   <!-- Tarjeta Hero Principal -->
   <div class="hero-card">
     <div class="hero-glow"></div>
-    <div class="hero-kicker" id="heroKicker">SEMANA 49 — PANEL PARA BRYAN Y KAREN</div>
-    <div class="hero-dates" id="heroDates">Martes 1 dic → Lunes 7 dic 2026 · Cerrada (Driver Daniel 25% · 6/6 POD OK · 4/6 Pag. OTR · 10 Diésel [1 prov. Killeen TX] · 4 Gastos)</div>
+    <div class="hero-kicker" id="heroKicker">SEMANA 50 — PANEL PARA BRYAN Y KAREN</div>
+    <div class="hero-dates" id="heroDates">Martes 8 dic → Lunes 14 dic 2026 · En curso (Driver Daniel 25% · 1 carga · 0/1 POD · 0 Diésel · 0 Gastos)</div>
 
     <div class="hero-center">
-      <div class="hero-net-label" id="heroNetLabel">NETA CERRADA SEMANA 49 (10 DIÉSEL + 4 GASTOS)</div>
-      <div class="hero-net-val" id="heroNetVal">$4,368<span class="cents">.75</span></div>
-      <div class="hero-net-caption" id="heroNetCaption">6 cargas ($9,290.00 · 6/6 POD OK · 4/6 Pag. OTR · Henry -$245 Reckart+GTZ) + 10 diésel ($1,935.92 · 1 prov. Killeen TX) + 4 gastos ($193.05)</div>
+      <div class="hero-net-label" id="heroNetLabel">NETA EN CURSO SEMANA 50 (ANTES DE DIÉSEL)</div>
+      <div class="hero-net-val" id="heroNetVal">$1,944<span class="cents">.00</span></div>
+      <div class="hero-net-caption" id="heroNetCaption">1 carga ($3,000.00 · M2 #5904344 · Falta POD · Henry -$210) + 0 diésel ($0.00) + 0 gastos ($0.00)</div>
     </div>
 
     <div class="rpm-banner" id="rpmBanner">
-      <div class="rpm-left" id="rpmBannerText">🛣️ <b>A cómo nos sale la milla:</b> $2.83/mi cargada (3,287 mi) · $2.66/mi total con vacías (3,497 mi) · $1.86/mi antes diésel · $1.25/mi libre Valtrix · $0.55/mi diésel</div>
+      <div class="rpm-left" id="rpmBannerText">🛣️ <b>A cómo nos sale la milla:</b> $2.27/mi cargada (1,319 mi) · $2.19/mi total con vacías (1,371 mi) · $1.42/mi libre antes diésel · $0.00/mi diésel</div>
     </div>
 
     <div class="kpi-grid">
       <div class="kpi-box">
         <div class="k">BRUTO</div>
-        <div class="v" id="kpiGross">$9,290.00</div>
+        <div class="v" id="kpiGross">$3,000.00</div>
       </div>
       <div class="kpi-box">
         <div class="k">DIÉSEL</div>
-        <div class="v" id="kpiDiesel">$1,935.92</div>
+        <div class="v" id="kpiDiesel">$0.00</div>
       </div>
       <div class="kpi-box">
         <div class="k">GALONES</div>
-        <div class="v" id="kpiGal">357.865 gal</div>
+        <div class="v" id="kpiGal">0.000 gal</div>
       </div>
       <div class="kpi-box">
         <div class="k">GASTOS SEM.</div>
-        <div class="v" style="color:#a78bfa;" id="kpiExpenses">$193.05</div>
+        <div class="v" style="color:#a78bfa;" id="kpiExpenses">$0.00</div>
       </div>
     </div>
 
-    <div class="split-bar" id="splitBar"><div class="split-seg" style="width:24.2%;background:var(--teal-conductor)"></div><div class="split-seg" style="width:2.6%;background:var(--amber-dispatcher)"></div><div class="split-seg" style="width:3.2%;background:var(--coral-factoring)"></div><div class="split-seg" style="width:20.8%;background:var(--gray-diesel)"></div><div class="split-seg" style="width:2.1%;background:var(--purple-gastos)"></div><div class="split-seg" style="width:47.1%;background:#ffffff"></div></div>
-    <div class="legend" id="splitLegend"><div class="legend-item"><span class="dot" style="background:var(--teal-conductor)"></span>Conductor 25%</div><div class="legend-item"><span class="dot" style="background:var(--amber-dispatcher)"></span>Dispatcher 7%</div><div class="legend-item"><span class="dot" style="background:var(--coral-factoring)"></span>Factoring 3.2%</div><div class="legend-item"><span class="dot" style="background:var(--gray-diesel)"></span>Diésel</div><div class="legend-item"><span class="dot" style="background:var(--purple-gastos)"></span>Gastos ($193.05)</div><div class="legend-item"><span class="dot" style="background:#ffffff"></span>Neta</div></div>
+    <div class="split-bar" id="splitBar"><div class="split-seg" style="width:25%;background:var(--teal-conductor)"></div><div class="split-seg" style="width:7%;background:var(--amber-dispatcher)"></div><div class="split-seg" style="width:3.2%;background:var(--coral-factoring)"></div><div class="split-seg" style="width:0%;background:var(--gray-diesel)"></div><div class="split-seg" style="width:64.8%;background:#ffffff"></div></div>
+    <div class="legend" id="splitLegend"><div class="legend-item"><span class="dot" style="background:var(--teal-conductor)"></span>Conductor 25%</div><div class="legend-item"><span class="dot" style="background:var(--amber-dispatcher)"></span>Dispatcher 7%</div><div class="legend-item"><span class="dot" style="background:var(--coral-factoring)"></span>Factoring 3.2%</div><div class="legend-item"><span class="dot" style="background:var(--gray-diesel)"></span>Diésel</div><div class="legend-item"><span class="dot" style="background:#ffffff"></span>Neta</div></div>
   </div>
 
   <!-- MATRIZ MAESTRA VALTRIX (Resúmenes de todas las semanas en un solo lugar) -->
@@ -612,8 +612,8 @@
             <th>Neta Valtrix</th>
           </tr>
         </thead>
-        <tbody id="matrixBody"><tr class="" onclick="selectWeek(50)" style="cursor:pointer;"><td>Sem 50 🟢</td><td>$0.00</td><td style="color:var(--teal-conductor)">-$0.00</td><td style="color:var(--amber-dispatcher)">-$0.00</td><td style="color:var(--coral-factoring)">-$0.00</td><td style="color:var(--gray-diesel)">-$0.00</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$0.00</td></tr>
-<tr class="active-row" onclick="selectWeek(49)" style="cursor:pointer;"><td>Sem 49 ✅</td><td>$9,290.00</td><td style="color:var(--teal-conductor)">-$2,250.00</td><td style="color:var(--amber-dispatcher)">-$245.00</td><td style="color:var(--coral-factoring)">-$297.28</td><td style="color:var(--gray-diesel)">-$1,935.92</td><td style="color:var(--purple-gastos)">-$193.05</td><td style="color:#2dd4a0;font-weight:800;">$4,368.75</td></tr>
+        <tbody id="matrixBody"><tr class="active-row" onclick="selectWeek(50)" style="cursor:pointer;"><td>Sem 50 🟢</td><td>$3,000.00</td><td style="color:var(--teal-conductor)">-$750.00</td><td style="color:var(--amber-dispatcher)">-$210.00</td><td style="color:var(--coral-factoring)">-$96.00</td><td style="color:var(--gray-diesel)">-$0.00</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$1,944.00</td></tr>
+<tr class="" onclick="selectWeek(49)" style="cursor:pointer;"><td>Sem 49 ✅</td><td>$9,290.00</td><td style="color:var(--teal-conductor)">-$2,250.00</td><td style="color:var(--amber-dispatcher)">-$245.00</td><td style="color:var(--coral-factoring)">-$297.28</td><td style="color:var(--gray-diesel)">-$1,935.92</td><td style="color:var(--purple-gastos)">-$193.05</td><td style="color:#2dd4a0;font-weight:800;">$4,368.75</td></tr>
 <tr class="" onclick="selectWeek(48)" style="cursor:pointer;"><td>Sem 48 </td><td>$2,550.00</td><td style="color:var(--teal-conductor)">-$637.50</td><td style="color:var(--amber-dispatcher)">-$178.50</td><td style="color:var(--coral-factoring)">-$81.60</td><td style="color:var(--gray-diesel)">-$754.06</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$898.34</td></tr>
 <tr class="" onclick="selectWeek(47)" style="cursor:pointer;"><td>Sem 47 </td><td>$2,900.00</td><td style="color:var(--teal-conductor)">-$725.00</td><td style="color:var(--amber-dispatcher)">-$203.00</td><td style="color:var(--coral-factoring)">-$92.80</td><td style="color:var(--gray-diesel)">-$916.70</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$962.50</td></tr>
 <tr class="" onclick="selectWeek(46)" style="cursor:pointer;"><td>Sem 46 </td><td>$8,750.00</td><td style="color:var(--teal-conductor)">-$2,210.00</td><td style="color:var(--amber-dispatcher)">-$595.00</td><td style="color:var(--coral-factoring)">-$280.00</td><td style="color:var(--gray-diesel)">-$2,514.30</td><td style="color:var(--purple-gastos)">-$166.42</td><td style="color:#2dd4a0;font-weight:800;">$2,984.28</td></tr>
@@ -623,7 +623,7 @@
 <tr class="" onclick="selectWeek(42)" style="cursor:pointer;"><td>Sem 42 </td><td>$4,489.62</td><td style="color:var(--teal-conductor)">-$962.00</td><td style="color:var(--amber-dispatcher)">-$259.00</td><td style="color:var(--coral-factoring)">-$134.56</td><td style="color:var(--gray-diesel)">-$1,327.19</td><td style="color:var(--purple-gastos)">-$284.62</td><td style="color:#2dd4a0;font-weight:800;">$1,522.25</td></tr>
 <tr class="" onclick="selectWeek(41)" style="cursor:pointer;"><td>Sem 41 </td><td>$9,040.00</td><td style="color:var(--teal-conductor)">-$2,314.00</td><td style="color:var(--amber-dispatcher)">-$357.00</td><td style="color:var(--coral-factoring)">-$289.28</td><td style="color:var(--gray-diesel)">-$2,302.22</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$3,777.50</td></tr>
 <tr class="" onclick="selectWeek(40)" style="cursor:pointer;"><td>Sem 40 </td><td>$8,700.00</td><td style="color:var(--teal-conductor)">-$2,262.00</td><td style="color:var(--amber-dispatcher)">-$609.00</td><td style="color:var(--coral-factoring)">-$278.40</td><td style="color:var(--gray-diesel)">-$1,932.39</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$3,618.21</td></tr>
-<tr class="total-row"><td>TOTAL (11 Sem)</td><td>$63,819.62</td><td>-$15,988.50</td><td>-$3,692.50</td><td>-$2,034.72</td><td>-$17,331.16</td><td>-$1,037.73</td><td style="color:#2dd4a0;">$23,735.01</td></tr></tbody>
+<tr class="total-row"><td>TOTAL (11 Sem)</td><td>$66,819.62</td><td>-$16,738.50</td><td>-$3,902.50</td><td>-$2,130.72</td><td>-$17,331.16</td><td>-$1,037.73</td><td style="color:#2dd4a0;">$25,679.01</td></tr></tbody>
       </table>
     </div>
   </div>
@@ -672,12 +672,17 @@
   <div class="section-card">
     <div class="section-header">
       <div class="section-title">🧾 Gastos por Semana (Agente 4)</div>
-      <span style="font-weight:800;color:#a78bfa;" id="gastosHeaderAmt">$193.05</span>
+      <span style="font-weight:800;color:#a78bfa;" id="gastosHeaderAmt">$0.00</span>
     </div>
     <div class="section-desc">
       Carpeta Drive: <b>Gastos por Semana</b>. Todo gasto exige recibo enviado a <b>valtrixtransport@gmail.com</b> o al chat.
     </div>
-    <div id="expensesList"><div class="row-item"><div><div class="row-title">02-Dic · NTTA — Peaje Texas (ZipCash #1295426845)</div><div class="row-sub">North Texas Tollway Authority · Cuenta #2036888824 · Payment ID VO000000239551838 · Recibo archivado en Gastos por Semana</div></div><div class="row-right"><div class="row-amount" style="color:var(--purple-gastos)">-$7.88</div><span class="tag ok">Recibo OK</span></div></div><div class="row-item"><div><div class="row-title">02-Dic · PA Turnpike — Peaje Pennsylvania (Inv #155495858-1)</div><div class="row-sub">Toll By Plate (Placa GA-GTM421 · Cuenta #22957552) · Factura $120.60 con descuento E-ZPass → Pagado $60.00 · Soporte archivado en Drive</div></div><div class="row-right"><div class="row-amount" style="color:var(--purple-gastos)">-$60.00</div><span class="tag ok">Recibo OK</span></div></div><div class="row-item"><div><div class="row-title">04-Dic · O'Reilly Auto Parts (High Point, NC) — Luces SYL 9007SU</div><div class="row-sub">Inv #1381-455565 (15:30) · SYL 9007SU/2BP Capsule ($61.99 + $4.18 tax) · Débito ••••0148 · Recibo archivado en Gastos por Semana</div></div><div class="row-right"><div class="row-amount" style="color:var(--purple-gastos)">-$66.17</div><span class="tag ok">Recibo OK</span></div></div><div class="row-item"><div><div class="row-title">07-Dic · DAT Solutions — Load Board TE Standard (Inv #INV-13714094)</div><div class="row-sub">Suscripción mensual Acct #0002448162 · Pagado 07-Dic tarjeta ••••4500 (P-9687503) · PDF archivado en Gastos por Semana</div></div><div class="row-right"><div class="row-amount" style="color:var(--purple-gastos)">-$59.00</div><span class="tag ok">PDF en Drive</span></div></div></div>
+    <div id="expensesList">
+          <div class="empty-state">
+            <b>$0.00 en Gastos Operativos en Semana 50.</b><br/>
+            Cuando tengas un recibo de cambio de aceite, peaje, escala, reparación o deducción, mándalo a <b>valtrixtransport@gmail.com</b> o súbelo al chat.
+          </div>
+        </div>
   </div>
 
   <!-- Desglose Contable -->
@@ -687,44 +692,88 @@
     </div>
     <div class="section-desc">Regla general: 25% Daniel (Sem 47+, Reckart s/ base $2,200 · $0 sobre $290 extra) / 26% Orlando (histórico) y 7% Henry sobre cargas despachadas por él (Reckart $2,200 base + GlobalTranz $1,300 en Sem 49); 3.2% factoring sobre el bruto total.</div>
     <div id="breakdownList">
-<div class="row-item"><div><div class="row-title">Ingreso Bruto</div><div class="row-sub">A cómo sale la milla: $2.83/mi cargada (3,287 mi) · $2.66/mi total con vacías (3,497 mi) · $1.86/mi antes diésel · $1.25/mi libre Valtrix · $0.55/mi diésel</div></div><div class="row-right"><div class="row-amount">$9,290.00</div></div></div>
-<div class="row-item"><div><div class="row-title">Daniel (25%)</div><div class="row-sub">Conductor activo (25% sobre $9,000 base · $0 s/ $290 extra Reckart · Vacaciones Orlando) · Truck 001</div></div><div class="row-right"><div class="row-amount" style="color:var(--teal-conductor)">-$2,250.00</div></div></div>
-<div class="row-item"><div><div class="row-title">Henry Abbets (7% Reckart + GlobalTranz)</div><div class="row-sub">7% sobre $3,500 (Reckart $2,200 base + GTZ $1,300 · $0 s/ $290 extra y 4 cargas propias)</div></div><div class="row-right"><div class="row-amount" style="color:var(--amber-dispatcher)">-$245.00</div></div></div>
-<div class="row-item"><div><div class="row-title">Factoring (3.2%)</div><div class="row-sub">Sobre el bruto total ($9,290.00)</div></div><div class="row-right"><div class="row-amount" style="color:var(--coral-factoring)">-$297.28</div></div></div>
-<div class="row-item"><div><div class="row-title">Diésel (357.865+ gal · 10 recargas)</div><div class="row-sub">8 Mudflap firmes ($1,555.92) + 1 prov. Killeen TX ($200.00) + 1 Cash Exxon NJ ($180.00) · Ahorro $191.39</div></div><div class="row-right"><div class="row-amount" style="color:var(--gray-diesel)">-$1,935.92</div></div></div>
-<div class="row-item"><div><div class="row-title">Gastos por Semana (Agente 4)</div><div class="row-sub">2 peajes (NTTA $7.88 + PA Turnpike $60.00) + Luces O'Reilly ($66.17) + DAT Load Board ($59.00)</div></div><div class="row-right"><div class="row-amount" style="color:var(--purple-gastos)">-$193.05</div></div></div>
-<div class="row-item"><div><div class="row-title" style="color:#2dd4a0;font-size:17px;">NETO VALTRIX</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0;font-size:20px;">$4,368.75</div></div></div></div>
+        <div class="row-item">
+          <div><div class="row-title">Ingreso Bruto</div><div class="row-sub">A cómo sale la milla: $2.27/mi cargada (1,319 mi) · $2.19/mi total con vacías (1,371 mi) · $1.42/mi libre antes diésel · $0.00/mi diésel</div></div>
+          <div class="row-right"><div class="row-amount">$3,000.00</div></div>
+        </div>
+        <div class="row-item">
+          <div><div class="row-title">Daniel (25%)</div><div class="row-sub">Conductor activo (25% · Vacaciones Orlando) · Truck 001</div></div>
+          <div class="row-right"><div class="row-amount" style="color:var(--teal-conductor)">-$750.00</div></div>
+        </div>
+        <div class="row-item">
+          <div><div class="row-title">Henry Abbets (7% M2 #5904344)</div><div class="row-sub">7% sobre $3,000.00 (Glitch Free Dispatch · M2 Logistics #5904344)</div></div>
+          <div class="row-right"><div class="row-amount" style="color:var(--amber-dispatcher)">-$210.00</div></div>
+        </div>
+        <div class="row-item">
+          <div><div class="row-title">Factoring (3.2%)</div><div class="row-sub">Sobre el bruto total ($3,000.00)</div></div>
+          <div class="row-right"><div class="row-amount" style="color:var(--coral-factoring)">-$96.00</div></div>
+        </div>
+        <div class="row-item">
+          <div><div class="row-title">Diésel (0.000 gal · 0 recargas)</div><div class="row-sub">Sin recargas en Sem 50 aún (Arrastre Sem 49: Killeen TX $200 prov.)</div></div>
+          <div class="row-right"><div class="row-amount" style="color:var(--gray-diesel)">-$0.00</div></div>
+        </div>
+        <div class="row-item">
+          <div><div class="row-title">Gastos por Semana (Agente 4)</div><div class="row-sub">Gastos operativos de la semana ($0.00 registrados aún)</div></div>
+          <div class="row-right"><div class="row-amount" style="color:var(--purple-gastos)">-$0.00</div></div>
+        </div>
+        <div class="row-item">
+          <div><div class="row-title" style="color:#2dd4a0;font-size:17px;">NETO VALTRIX</div></div>
+          <div class="row-right"><div class="row-amount" style="color:#2dd4a0;font-size:20px;">$1,944.00</div></div>
+        </div>
+      </div>
   </div>
 
   <!-- Cargas de la Semana -->
   <div class="section-card">
     <div class="section-header">
       <div class="section-title">📦 Cargas de la semana</div>
-      <span style="font-weight:800;color:#2dd4a0;" id="loadsHeaderCount">6 cargas</span>
+      <span style="font-weight:800;color:#2dd4a0;" id="loadsHeaderCount">1 carga</span>
     </div>
-    <div class="section-desc" id="loadsDesc">6 cargas cerradas ($9,290.00 · 6/6 POD OK · 4/6 Pagadas OTR VALT1-76 + VALT1-77): Reckart #2137259 ($2,490 · Entregada 07-Dic · POD Ken Costs) y GlobalTranz #33546159 ($1,300 · Entregada 06-Dic · POD en Drive) pendientes de facturar juntas en OTR ($3,790).</div>
-    <div id="loadsList"><div class="row-item"><div><div class="row-title">Ryan Transportation — Load #6624687 (Franklin, KY → Chicopee, MA)</div><div class="row-sub">Berry Plastics (Franklin KY) → Cardinal Health (Chicopee MA) · Entregada 02-Dic 08:28 · POD firmado en Drive · Pagada OTR VALT1-76 ($2,188.12 neto) · Sin dispatcher</div></div><div class="row-right"><div class="row-amount">$2,250.00</div><span class="tag ok">POD OK · Pagado OTR</span></div></div><div class="row-item"><div><div class="row-title">Trinity Logistics — Ref #10004631 (Partial · Lancaster, KY → Elizabethtown, PA)</div><div class="row-sub">DMI Logistics (Lancaster KY) → Designed Electrical Integrators (Elizabethtown PA) · Entregada 01-Dic 08:13 · POD firmado en Drive · Pagada OTR VALT1-76 ($778.00 neto) · Sin dispatcher</div></div><div class="row-right"><div class="row-amount">$800.00</div><span class="tag ok">POD OK · Pagado OTR</span></div></div><div class="row-item"><div><div class="row-title">HD Shipping Solutions — PRO #198906 (Partial · Harrisburg, PA → Auburn, MA)</div><div class="row-sub">EFW Warehousing (Harrisburg PA) → HD Pro Auburn (Auburn MA) · Entregada 02-Dic 07:21 · POD firmado en Drive · Pagada OTR VALT1-76 ($826.62 neto) · Sin dispatcher</div></div><div class="row-right"><div class="row-amount">$850.00</div><span class="tag ok">POD OK · Pagado OTR</span></div></div><div class="row-item"><div><div class="row-title">Ascent Global Logistics — Load #60437816 (Holyoke, MA → Mount Holly, NC)</div><div class="row-sub">Westside Finishing (Holyoke MA) → Space Age Electronics (Mount Holly NC) · Entregada 03-Dic 11:15 · POD firmado (Marquelle Kendrick) en Drive · Pagada OTR VALT1-77 ($1,543.00 neto, 04-Dic) · Sin dispatcher</div></div><div class="row-right"><div class="row-amount">$1,600.00</div><span class="tag ok">POD OK · Pagado OTR</span></div></div><div class="row-item"><div><div class="row-title">Reckart Logistics — Order #2137259 (Statesville, NC → Denton, TX) · Revisado $2,490</div><div class="row-sub">Kewaunee Scientific (Statesville NC) → UNT Science &amp; Tech (Denton TX) · Entregada 07-Dic · POD firmado (Ken Costs) en Drive · Daniel 25% (-$550) y Henry 7% (-$154) s/ base $2,200 · Pend. facturar OTR (junto a GTZ)</div></div><div class="row-right"><div class="row-amount">$2,490.00</div><span class="tag ok">POD Firmado OK</span></div></div><div class="row-item"><div><div class="row-title">GlobalTranz — Load #33546159 (Partial · Archdale, NC → Florence, TX)</div><div class="row-sub">Us Duct (Archdale NC) → Elevate Design Holdings (Florence TX) · Entregada 06-Dic · POD firmado en Drive · Ductwork 1,250 lbs · Daniel 25% (-$325) · Henry 7% (-$91) · Pend. facturar OTR (junto a Reckart)</div></div><div class="row-right"><div class="row-amount">$1,300.00</div><span class="tag ok">POD Firmado OK</span></div></div></div>
+    <div class="section-desc" id="loadsDesc">1 carga programada ($3,000.00 · 0/1 POD): M2 Logistics #5904344 (Mesquite, TX → Logan, UT · Pick 08-Dic 12:00 / Del 10-Dic 08:00–12:00 · 52 mi vacías + 1,319 mi cargadas GMaps = 1,371 mi).<div style="margin-top:8px;padding:10px 12px;border-radius:12px;background:rgba(235,87,87,0.14);border:1px solid rgba(235,87,87,0.45);color:#fca5a5;font-size:12.5px;"><b>⚠️ Recordatorio BOL Final de Entrega:</b> Falta 1 (M2 Logistics, Inc.) por subir firmado al entregar.</div></div>
+    <div id="loadsList">
+          <div class="row-item">
+            <div>
+              <div class="row-title">M2 Logistics, Inc. — Order #5904344 (Mesquite, TX → Logan, UT)</div>
+              <div class="row-sub">Rainstamp Mfg (Mesquite TX) → Timberline Exteriors (Logan UT) · Pick 08-Dic 12:00 / Del 10-Dic 08:00–12:00 · BOL #17787505 · 5,000 lbs Raingutter · 52 mi vac. (Denton→Mesquite) + 1,319 mi carg. = 1,371 mi GMaps ($2.27/mi carg. · $2.19/mi tot) · Henry 7% (-$210) · TruckerTools + 4 straps · RateCon en Drive</div>
+            </div>
+            <div class="row-right">
+              <div class="row-amount">$3,000.00</div>
+              <span class="tag miss">Falta POD</span>
+            </div>
+          </div>
+        </div>
   </div>
 
   <!-- Diésel de la Semana -->
   <div class="section-card">
     <div class="section-header">
       <div class="section-title">⛽ Diésel (Mudflap + Efectivo)</div>
-      <span style="font-weight:800;color:#2dd4a0;" id="dieselHeaderAmt">$1,935.92</span>
+      <span style="font-weight:800;color:#2dd4a0;" id="dieselHeaderAmt">$0.00</span>
     </div>
-    <div class="section-desc" id="dieselDesc">10 recargas ($1,935.92: 9 firmes $1,735.92 + 1 prov. Killeen TX $200.00 · 357.865+ gal · $4.85/gal prom. · ahorro Mudflap $191.39).</div>
-    <div id="dieselList"><div class="row-item"><div><div class="row-title">29-Nov · Mudflap · London Travel Plaza (London, KY)</div><div class="row-sub">47.974 gal ($4.96/gal · Ahorro $35.64) · 339 mi desde Denmark TN · Previo a carga Ryan #6624687 · PDF Final en Drive · Tx T990266337088</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$237.76</div><span class="tag ok">PDF Final</span></div></div><div class="row-item"><div><div class="row-title">30-Nov 17:15 · Mudflap · TA Hurricane #149 (Hurricane, WV)</div><div class="row-sub">52.798 gal ($4.83/gal · Ahorro $40.65) · +469 mi reales desde London KY vía Franklin/Lancaster (8.9 mpg) · Tx T314378303981</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$254.96</div><span class="tag ok">Processed</span></div></div><div class="row-item"><div><div class="row-title">01-Dic 13:38 · Mudflap · 7-Eleven #40280 (Wescosville, PA)</div><div class="row-sub">12.714 gal ($5.09/gal · Ahorro $10.31 · Bajó -$10.31 vs $75) · +490 mi reales desde Hurricane WV · Tx T538054933716</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$64.69</div><span class="tag ok">Processed</span></div></div><div class="row-item"><div><div class="row-title">01-Dic 13:48 · Mudflap · 7-Eleven #40280 (Wescosville, PA)</div><div class="row-sub">39.159 gal ($5.09/gal · Ahorro $31.76 · Liquidó de preaut. $1,400) · 0 mi misma estación · Tx T690088790219</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$199.24</div><span class="tag ok">Processed</span></div></div><div class="row-item"><div><div class="row-title">02-Dic 17:57 · Efectivo (Cash) · KRJ Exxon #38903 (Bernardsville, NJ)</div><div class="row-sub">30.005 gal ($5.999/gal · Pump #8) · 187 mi desde Holyoke MA (ruta Ascent #60437816 → NC) · Recibo en Drive</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$180.00</div><span class="tag ok">Cash · Recibo OK</span></div></div><div class="row-item"><div><div class="row-title">02-Dic 20:50 · Mudflap · TA Harrisburg #12 (Harrisburg, PA)</div><div class="row-sub">36.539 gal ($5.12/gal · Ahorro $35.66 · Bajó -$35.66 vs $222.85 prov.) · +130 mi desde Bernardsville NJ · Tx T865477371600</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$187.19</div><span class="tag ok">Processed</span></div></div><div class="row-item"><div><div class="row-title">03-Dic 17:33 · Mudflap · 7-Eleven #42737 (Claremont, NC)</div><div class="row-sub">50.043 gal ($4.72/gal · Ahorro $2.51) · +463 mi desde Harrisburg PA (en ruta Mount Holly NC → Denton TX) · Tx t_d9ylNA0WLoVHQg79P2X3GrVO</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$236.15</div><span class="tag ok">Processed</span></div></div><div class="row-item"><div><div class="row-title">05-Dic 13:10 · Mudflap · Circle K #2723687 (Bremen, GA)</div><div class="row-sub">43.716 gal ($4.33/gal · Ahorro $27.23 · Bajó -$110.88 vs $300 prov.) · +313 mi desde Claremont NC · Tx T534518648784</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$189.12</div><span class="tag ok">Processed</span></div></div><div class="row-item"><div><div class="row-title">05-Dic 21:05 · Mudflap · TA Express Grambling #567 (Grambling, LA)</div><div class="row-sub">44.917 gal ($4.16/gal · Ahorro $7.63) · +487 mi desde Bremen GA · Tx t_pE5ojQ6xDMVI5Gmdm29kMqOR</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$186.81</div><span class="tag ok">Processed</span></div></div><div class="row-item"><div><div class="row-title">06-Dic 14:35 · Mudflap · Circle K #2741557 (Killeen, TX)</div><div class="row-sub">Galones pendientes · Discount Pending (Provisional Mudflap) · +359 mi desde Grambling LA · Tx T466990510205</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$200.00</div><span class="tag prov">Provisional</span></div></div></div>
+    <div class="section-desc" id="dieselDesc">0 recargas registradas en Semana 50 aún. (Pendiente de arrastre Sem 49: Circle K Killeen TX $200.00 prov.).</div>
+    <div id="dieselList">
+          <div class="empty-state">
+            <b>$0.00 en Diésel registrado en Semana 50 aún.</b><br/>
+            Los recibos de Greenlane y Mudflap que entren a <b>valtrixtransport@gmail.com</b> se archivarán aquí automáticamente.
+          </div>
+        </div>
   </div>
 
   <div class="section-card" id="noJsFallback">
     <div class="section-header">
       <div class="section-title">📂 Historial Detallado (Modo Vista Previa)</div>
-      <span class="tag ok">Sem 48 – 45</span>
+      <span class="tag ok">Sem 49 – 45</span>
     </div>
     <div class="section-desc">
       Si tu visor de Drive bloquea botones interactivos, toca cada semana abajo para ver sus cargas y tanqueos (o abre el archivo con <b>Chrome</b>).
     </div>
     <details style="margin-bottom:10px;background:#181e1c;border:1px solid #232b29;border-radius:12px;padding:10px 12px;">
+    <summary style="cursor:pointer;font-weight:800;color:#2dd4a0;font-size:14px;">Semana 49 (1–7 dic · Cerrada) · Bruto $9,290.00 · Diésel -$1,935.92 · Neta $4,368.75</summary>
+    <div style="margin-top:8px;font-size:12px;color:#9ca8a4;">6 cargas ($9,290.00 · 6/6 POD OK · 6/6 Pag. OTR VALT1-76 + VALT1-77 + VALT1-78 · Driver Daniel 25%) + 10 diésel ($1,935.92 · 1 prov. Killeen TX) + 4 gastos ($193.05)</div>
+    <div style="margin-top:10px;font-weight:700;font-size:12px;color:#fff;">📦 Cargas (6)</div><div class="row-item"><div><div class="row-title">Ryan Transportation — Load #6624687 (Franklin, KY → Chicopee, MA)</div><div class="row-sub">Berry Plastics (Franklin KY) → Cardinal Health (Chicopee MA) · Entregada 02-Dic 08:28 · POD firmado en Drive · Pagada OTR VALT1-76 ($2,188.12 neto) · Sin dispatcher</div></div><div class="row-right"><div class="row-amount">$2,250.00</div><span class="tag ok">POD OK · Pagado OTR</span></div></div><div class="row-item"><div><div class="row-title">Trinity Logistics — Ref #10004631 (Partial · Lancaster, KY → Elizabethtown, PA)</div><div class="row-sub">DMI Logistics (Lancaster KY) → Designed Electrical Integrators (Elizabethtown PA) · Entregada 01-Dic 08:13 · POD firmado en Drive · Pagada OTR VALT1-76 ($778.00 neto) · Sin dispatcher</div></div><div class="row-right"><div class="row-amount">$800.00</div><span class="tag ok">POD OK · Pagado OTR</span></div></div><div class="row-item"><div><div class="row-title">HD Shipping Solutions — PRO #198906 (Partial · Harrisburg, PA → Auburn, MA)</div><div class="row-sub">EFW Warehousing (Harrisburg PA) → HD Pro Auburn (Auburn MA) · Entregada 02-Dic 07:21 · POD firmado en Drive · Pagada OTR VALT1-76 ($826.62 neto) · Sin dispatcher</div></div><div class="row-right"><div class="row-amount">$850.00</div><span class="tag ok">POD OK · Pagado OTR</span></div></div><div class="row-item"><div><div class="row-title">Ascent Global Logistics — Load #60437816 (Holyoke, MA → Mount Holly, NC)</div><div class="row-sub">Westside Finishing (Holyoke MA) → Space Age Electronics (Mount Holly NC) · Entregada 03-Dic 11:15 · POD firmado (Marquelle Kendrick) en Drive · Pagada OTR VALT1-77 ($1,543.00 neto, 04-Dic) · Sin dispatcher</div></div><div class="row-right"><div class="row-amount">$1,600.00</div><span class="tag ok">POD OK · Pagado OTR</span></div></div><div class="row-item"><div><div class="row-title">Reckart Logistics — Order #2137259 (Statesville, NC → Denton, TX) · Revisado $2,490</div><div class="row-sub">Kewaunee Scientific (Statesville NC) → UNT Science &amp; Tech (Denton TX) · Entregada 07-Dic · POD firmado (Ken Costs) en Drive · Daniel 25% (-$550) y Henry 7% (-$154) s/ base $2,200 · Pagada OTR VALT1-78 ($2,409.08 neto, 07-Dic)</div></div><div class="row-right"><div class="row-amount">$2,490.00</div><span class="tag ok">POD OK · Pagado OTR</span></div></div><div class="row-item"><div><div class="row-title">GlobalTranz — Load #33546159 (Partial · Archdale, NC → Florence, TX)</div><div class="row-sub">Us Duct (Archdale NC) → Elevate Design Holdings (Florence TX) · Entregada 06-Dic · POD firmado en Drive · Ductwork 1,250 lbs · Daniel 25% (-$325) · Henry 7% (-$91) · Pagada OTR VALT1-78 ($1,257.75 neto, 07-Dic)</div></div><div class="row-right"><div class="row-amount">$1,300.00</div><span class="tag ok">POD OK · Pagado OTR</span></div></div>
+    <div style="margin-top:10px;font-weight:700;font-size:12px;color:#fff;">⛽ Tanqueos Diésel (10 · 357.865+ gal)</div><div class="row-item"><div><div class="row-title">29-Nov · Mudflap · London Travel Plaza (London, KY)</div><div class="row-sub">47.974 gal ($4.96/gal · Ahorro $35.64) · 339 mi desde Denmark TN · Previo a carga Ryan #6624687 · PDF Final en Drive · Tx T990266337088</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$237.76</div><span class="tag ok">PDF Final</span></div></div><div class="row-item"><div><div class="row-title">30-Nov 17:15 · Mudflap · TA Hurricane #149 (Hurricane, WV)</div><div class="row-sub">52.798 gal ($4.83/gal · Ahorro $40.65) · +469 mi reales desde London KY vía Franklin/Lancaster (8.9 mpg) · Tx T314378303981</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$254.96</div><span class="tag ok">Processed</span></div></div><div class="row-item"><div><div class="row-title">01-Dic 13:38 · Mudflap · 7-Eleven #40280 (Wescosville, PA)</div><div class="row-sub">12.714 gal ($5.09/gal · Ahorro $10.31 · Bajó -$10.31 vs $75) · +490 mi reales desde Hurricane WV · Tx T538054933716</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$64.69</div><span class="tag ok">Processed</span></div></div><div class="row-item"><div><div class="row-title">01-Dic 13:48 · Mudflap · 7-Eleven #40280 (Wescosville, PA)</div><div class="row-sub">39.159 gal ($5.09/gal · Ahorro $31.76 · Liquidó de preaut. $1,400) · 0 mi misma estación · Tx T690088790219</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$199.24</div><span class="tag ok">Processed</span></div></div><div class="row-item"><div><div class="row-title">02-Dic 17:57 · Efectivo (Cash) · KRJ Exxon #38903 (Bernardsville, NJ)</div><div class="row-sub">30.005 gal ($5.999/gal · Pump #8) · 187 mi desde Holyoke MA (ruta Ascent #60437816 → NC) · Recibo en Drive</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$180.00</div><span class="tag ok">Cash · Recibo OK</span></div></div><div class="row-item"><div><div class="row-title">02-Dic 20:50 · Mudflap · TA Harrisburg #12 (Harrisburg, PA)</div><div class="row-sub">36.539 gal ($5.12/gal · Ahorro $35.66 · Bajó -$35.66 vs $222.85 prov.) · +130 mi desde Bernardsville NJ · Tx T865477371600</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$187.19</div><span class="tag ok">Processed</span></div></div><div class="row-item"><div><div class="row-title">03-Dic 17:33 · Mudflap · 7-Eleven #42737 (Claremont, NC)</div><div class="row-sub">50.043 gal ($4.72/gal · Ahorro $2.51) · +463 mi desde Harrisburg PA (en ruta Mount Holly NC → Denton TX) · Tx t_d9ylNA0WLoVHQg79P2X3GrVO</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$236.15</div><span class="tag ok">Processed</span></div></div><div class="row-item"><div><div class="row-title">05-Dic 13:10 · Mudflap · Circle K #2723687 (Bremen, GA)</div><div class="row-sub">43.716 gal ($4.33/gal · Ahorro $27.23 · Bajó -$110.88 vs $300 prov.) · +313 mi desde Claremont NC · Tx T534518648784</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$189.12</div><span class="tag ok">Processed</span></div></div><div class="row-item"><div><div class="row-title">05-Dic 21:05 · Mudflap · TA Express Grambling #567 (Grambling, LA)</div><div class="row-sub">44.917 gal ($4.16/gal · Ahorro $7.63) · +487 mi desde Bremen GA · Tx t_pE5ojQ6xDMVI5Gmdm29kMqOR</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$186.81</div><span class="tag ok">Processed</span></div></div><div class="row-item"><div><div class="row-title">06-Dic 14:35 · Mudflap · Circle K #2741557 (Killeen, TX)</div><div class="row-sub">Galones pendientes · Discount Pending (Provisional Mudflap) · +359 mi desde Grambling LA · Tx T466990510205</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$200.00</div><span class="tag prov">Provisional</span></div></div>
+  </details>
+<details style="margin-bottom:10px;background:#181e1c;border:1px solid #232b29;border-radius:12px;padding:10px 12px;">
     <summary style="cursor:pointer;font-weight:800;color:#2dd4a0;font-size:14px;">Semana 48 (24–30 nov · Cerrada) · Bruto $2,550.00 · Diésel -$754.06 · Neta $898.34</summary>
     <div style="margin-top:8px;font-size:12px;color:#9ca8a4;">1 carga ($2,550.00 · 1/1 POD OK · Pagada OTR VALT1-75 · Driver Daniel 25%) + 3 diésel Mudflap ($754.06 · 156.695 gal) · $0 gastos</div>
     <div style="margin-top:10px;font-weight:700;font-size:12px;color:#fff;">📦 Cargas (1)</div><div class="row-item"><div><div class="row-title">NCC Logistics — Load #166843 (McAllen, TX → London, KY)</div><div class="row-sub">ABC Technologies (McAllen TX) → ABC Kentucky (London KY) · ~1,350 mi carg. + ~60 mi vacías ($1.89/mi carg. · $1.81/mi tot) · POD firmado 25-Nov en Drive · Pagado OTR VALT1-75 ($2,474.88 neto)</div></div><div class="row-right"><div class="row-amount">$2,550.00</div><span class="tag ok">POD OK · Pagado OTR</span></div></div>
@@ -782,39 +831,47 @@
     const WEEKS = {
       50: {
         num: 50,
-        shortSub: "8–14 dic · Abierta",
-        longDates: "Martes 8 dic → Lunes 14 dic 2026 · Abierta (Driver Daniel 25% · Carpetas listas en Drive · Esperando primera carga)",
-        netLabel: "SEMANA 50 ABIERTA (08 – 14 DIC 2026)",
-        caption: "Carpetas y hoja semanal creadas en Drive · Sin cargas, diésel ni gastos registrados aún",
+        shortSub: "8–14 dic · En curso",
+        longDates: "Martes 8 dic → Lunes 14 dic 2026 · En curso (Driver Daniel 25% · 1 carga · 0/1 POD · 0 Diésel · 0 Gastos)",
+        netLabel: "NETA EN CURSO SEMANA 50 (ANTES DE DIÉSEL)",
+        caption: "1 carga ($3,000.00 · M2 #5904344 · Falta POD · Henry -$210) + 0 diésel ($0.00) + 0 gastos ($0.00)",
         driverName: "Daniel",
         driverPct: 25,
         orlandoExtra: "Conductor activo (25% · Vacaciones Orlando) · Truck 001",
-        henryTitle: "Henry Abbets (7%)",
-        henrySub: "Glitch Free Dispatch (7% sobre cargas despachadas por Henry)",
+        henryTitle: "Henry Abbets (7% M2 #5904344)",
+        henrySub: "7% sobre $3,000.00 (Glitch Free Dispatch · M2 Logistics #5904344)",
         dieselTitle: "Diésel (0.000 gal · 0 recargas)",
-        dieselSub: "Greenlane + Mudflap + Efectivo",
-        otherSub: "Gastos operativos de la semana",
-        gross: 0.00,
-        orlando: 0.00,
-        henry: 0.00,
-        factoring: 0.00,
+        dieselSub: "Sin recargas en Sem 50 aún (Arrastre Sem 49: Killeen TX $200 prov.)",
+        otherSub: "Gastos operativos de la semana ($0.00 registrados aún)",
+        gross: 3000.00,
+        orlando: 750.00,
+        henry: 210.00,
+        factoring: 96.00,
         diesel: 0.00,
         gallons: 0.000,
         other: 0.00,
-        net: 0.00,
-        rpmText: "",
-        loadsNote: "Semana 50 abierta (08 Dic – 14 Dic 2026). Sin cargas confirmadas aún.",
-        dieselDesc: "0 recargas registradas en Semana 50 aún.",
-        loads: [],
+        net: 1944.00,
+        rpmText: "$2.27/mi cargada (1,319 mi) · $2.19/mi total con vacías (1,371 mi) · $1.42/mi libre antes diésel · $0.00/mi diésel",
+        loadsNote: "1 carga programada ($3,000.00 · 0/1 POD): M2 Logistics #5904344 (Mesquite, TX → Logan, UT · Pick 08-Dic 12:00 / Del 10-Dic 08:00–12:00 · 52 mi vacías + 1,319 mi cargadas GMaps = 1,371 mi).",
+        dieselDesc: "0 recargas registradas en Semana 50 aún. (Pendiente de arrastre Sem 49: Circle K Killeen TX $200.00 prov.).",
+        loads: [
+          {
+            title: "M2 Logistics, Inc. — Order #5904344 (Mesquite, TX → Logan, UT)",
+            sub: "Rainstamp Mfg (Mesquite TX) → Timberline Exteriors (Logan UT) · Pick 08-Dic 12:00 / Del 10-Dic 08:00–12:00 · BOL #17787505 · 5,000 lbs Raingutter · 52 mi vac. (Denton→Mesquite) + 1,319 mi carg. = 1,371 mi GMaps ($2.27/mi carg. · $2.19/mi tot) · Henry 7% (-$210) · TruckerTools + 4 straps · RateCon en Drive",
+            amount: 3000.00,
+            tag: "Falta POD",
+            podMissing: true
+          }
+        ],
         expenses: [],
         fuels: []
       },
       49: {
         num: 49,
         shortSub: "1–7 dic · Cerrada",
-        longDates: "Martes 1 dic → Lunes 7 dic 2026 · Cerrada (Driver Daniel 25% · 6/6 POD OK · 4/6 Pag. OTR · 10 Diésel [1 prov. Killeen TX] · 4 Gastos)",
+        longDates: "Martes 1 dic → Lunes 7 dic 2026 · Cerrada (Driver Daniel 25% · 6/6 POD OK · 6/6 Pag. OTR · 10 Diésel [1 prov. Killeen TX] · 4 Gastos)",
         netLabel: "NETA CERRADA SEMANA 49 (10 DIÉSEL + 4 GASTOS)",
-        caption: "6 cargas ($9,290.00 · 6/6 POD OK · 4/6 Pag. OTR · Henry -$245 Reckart+GTZ) + 10 diésel ($1,935.92 · 1 prov. Killeen TX) + 4 gastos ($193.05)",
+        caption: "6 cargas ($9,290.00 · 6/6 POD OK · 6/6 Pag. OTR · Henry -$245 Reckart+GTZ) + 10 diésel ($1,935.92 · 1 prov. Killeen TX) + 4 gastos ($193.05)",
         driverName: "Daniel",
         driverPct: 25,
         orlandoExtra: "Conductor activo (25% sobre $9,000 base · $0 s/ $290 extra Reckart · Vacaciones Orlando) · Truck 001",
@@ -832,7 +889,7 @@
         other: 193.05,
         net: 4368.75,
         rpmText: "$2.83/mi cargada (3,287 mi) · $2.66/mi total con vacías (3,497 mi) · $1.86/mi antes diésel · $1.25/mi libre Valtrix · $0.55/mi diésel",
-        loadsNote: "6 cargas cerradas ($9,290.00 · 6/6 POD OK · 4/6 Pagadas OTR VALT1-76 + VALT1-77): Reckart #2137259 ($2,490 · Entregada 07-Dic · POD Ken Costs) y GlobalTranz #33546159 ($1,300 · Entregada 06-Dic · POD en Drive) pendientes de facturar juntas en OTR ($3,790).",
+        loadsNote: "6 cargas cerradas ($9,290.00 · 6/6 POD OK · 6/6 Pagadas OTR VALT1-76 + VALT1-77 + VALT1-78): Reckart #2137259 ($2,490 · Entregada 07-Dic · POD Ken Costs) y GlobalTranz #33546159 ($1,300 · Entregada 06-Dic · POD en Drive) pagadas juntas en OTR VALT1-78 ($3,661.83 neto).",
         dieselDesc: "10 recargas ($1,935.92: 9 firmes $1,735.92 + 1 prov. Killeen TX $200.00 · 357.865+ gal · $4.85/gal prom. · ahorro Mudflap $191.39).",
         loads: [
           {
@@ -865,16 +922,16 @@
           },
           {
             title: "Reckart Logistics — Order #2137259 (Statesville, NC → Denton, TX) · Revisado $2,490",
-            sub: "Kewaunee Scientific (Statesville NC) → UNT Science & Tech (Denton TX) · Entregada 07-Dic · POD firmado (Ken Costs) en Drive · Daniel 25% (-$550) y Henry 7% (-$154) s/ base $2,200 · Pend. facturar OTR (junto a GTZ)",
+            sub: "Kewaunee Scientific (Statesville NC) → UNT Science & Tech (Denton TX) · Entregada 07-Dic · POD firmado (Ken Costs) en Drive · Daniel 25% (-$550) y Henry 7% (-$154) s/ base $2,200 · Pagada OTR VALT1-78 ($2,409.08 neto, 07-Dic)",
             amount: 2490.00,
-            tag: "POD Firmado OK",
+            tag: "POD OK · Pagado OTR",
             podMissing: false
           },
           {
             title: "GlobalTranz — Load #33546159 (Partial · Archdale, NC → Florence, TX)",
-            sub: "Us Duct (Archdale NC) → Elevate Design Holdings (Florence TX) · Entregada 06-Dic · POD firmado en Drive · Ductwork 1,250 lbs · Daniel 25% (-$325) · Henry 7% (-$91) · Pend. facturar OTR (junto a Reckart)",
+            sub: "Us Duct (Archdale NC) → Elevate Design Holdings (Florence TX) · Entregada 06-Dic · POD firmado en Drive · Ductwork 1,250 lbs · Daniel 25% (-$325) · Henry 7% (-$91) · Pagada OTR VALT1-78 ($1,257.75 neto, 07-Dic)",
             amount: 1300.00,
-            tag: "POD Firmado OK",
+            tag: "POD OK · Pagado OTR",
             podMissing: false
           }
         ],
@@ -1356,7 +1413,7 @@
       }
     };
 
-    let activeWeek = 49;
+    let activeWeek = 50;
 
     function fmt(n) {
       return "$" + Number(n).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
