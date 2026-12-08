@@ -528,7 +528,7 @@
 
   <div class="status-pill">
     <span class="status-dot"></span>
-    <span>En vivo · 8 dic 2026 · Sem 50 EN CURSO (2 cargas $4,000 · M2 + MFW · 0/2 POD · $0 diésel · Neta $2,592.00 · Ticket $497 pend.) · Sem 49 CERRADA 100% FIRME ($4,361.34 neta)</span>
+    <span>En vivo · 8 dic 2026 · Sem 50 EN CURSO (2 cargas $4,000 · M2 + MFW · 0/2 POD · $0 diésel · Gasto $150 aporte ticket [saldo Daniel $347] · Neta $2,442.00) · Sem 49 CERRADA 100% FIRME ($4,361.34 neta)</span>
   </div>
 
   <!-- Grid de Semanas 50 a 40 -->
@@ -554,16 +554,16 @@
   <div class="hero-card">
     <div class="hero-glow"></div>
     <div class="hero-kicker" id="heroKicker">SEMANA 50 — PANEL PARA BRYAN Y KAREN</div>
-    <div class="hero-dates" id="heroDates">Martes 8 dic → Lunes 14 dic 2026 · En curso (Driver Daniel 25% · 2 cargas comb. · 0/2 POD · 0 Diésel · Ticket $497 pend. asignar)</div>
+    <div class="hero-dates" id="heroDates">Martes 8 dic → Lunes 14 dic 2026 · En curso (Driver Daniel 25% · 2 cargas comb. · 0/2 POD · 0 Diésel · Aporte ticket $150 · Saldo Daniel $347)</div>
 
     <div class="hero-center">
       <div class="hero-net-label" id="heroNetLabel">NETA EN CURSO SEMANA 50 (ANTES DE DIÉSEL)</div>
-      <div class="hero-net-val" id="heroNetVal">$2,592<span class="cents">.00</span></div>
-      <div class="hero-net-caption" id="heroNetCaption">2 cargas comb. ($4,000.00 · M2 + MFW · 0/2 POD · Henry -$280) + 0 diésel ($0.00) · Ticket Mesquite $497 pend. asignar</div>
+      <div class="hero-net-val" id="heroNetVal">$2,442<span class="cents">.00</span></div>
+      <div class="hero-net-caption" id="heroNetCaption">2 cargas comb. ($4,000.00 · M2 + MFW · 0/2 POD · Henry -$280) + 0 diésel ($0.00) + aporte ticket ($150.00 · saldo Daniel $347)</div>
     </div>
 
     <div class="rpm-banner" id="rpmBanner">
-      <div class="rpm-left" id="rpmBannerText">🛣️ <b>A cómo nos sale la milla:</b> $3.04/mi cargada (1,314 mi) · $2.93/mi total con vacías (1,366 mi) · $1.90/mi libre antes diésel · $0.00/mi diésel</div>
+      <div class="rpm-left" id="rpmBannerText">🛣️ <b>A cómo nos sale la milla:</b> $3.04/mi cargada (1,314 mi) · $2.93/mi total con vacías (1,366 mi) · $1.79/mi libre antes diésel · $0.00/mi diésel</div>
     </div>
 
     <div class="kpi-grid">
@@ -581,12 +581,12 @@
       </div>
       <div class="kpi-box">
         <div class="k">GASTOS SEM.</div>
-        <div class="v" style="color:#a78bfa;" id="kpiExpenses">$0.00</div>
+        <div class="v" style="color:#a78bfa;" id="kpiExpenses">$150.00</div>
       </div>
     </div>
 
-    <div class="split-bar" id="splitBar"><div class="split-seg" style="width:25%;background:var(--teal-conductor)"></div><div class="split-seg" style="width:7%;background:var(--amber-dispatcher)"></div><div class="split-seg" style="width:3.2%;background:var(--coral-factoring)"></div><div class="split-seg" style="width:0%;background:var(--gray-diesel)"></div><div class="split-seg" style="width:64.8%;background:#ffffff"></div></div>
-    <div class="legend" id="splitLegend"><div class="legend-item"><span class="dot" style="background:var(--teal-conductor)"></span>Conductor 25%</div><div class="legend-item"><span class="dot" style="background:var(--amber-dispatcher)"></span>Dispatcher 7%</div><div class="legend-item"><span class="dot" style="background:var(--coral-factoring)"></span>Factoring 3.2%</div><div class="legend-item"><span class="dot" style="background:var(--gray-diesel)"></span>Diésel</div><div class="legend-item"><span class="dot" style="background:#ffffff"></span>Neta</div></div>
+    <div class="split-bar" id="splitBar"><div class="split-seg" style="width:25%;background:var(--teal-conductor)"></div><div class="split-seg" style="width:7%;background:var(--amber-dispatcher)"></div><div class="split-seg" style="width:3.2%;background:var(--coral-factoring)"></div><div class="split-seg" style="width:0%;background:var(--gray-diesel)"></div><div class="split-seg" style="width:3.75%;background:var(--purple-gastos)"></div><div class="split-seg" style="width:61.05%;background:#ffffff"></div></div>
+    <div class="legend" id="splitLegend"><div class="legend-item"><span class="dot" style="background:var(--teal-conductor)"></span>Conductor 25%</div><div class="legend-item"><span class="dot" style="background:var(--amber-dispatcher)"></span>Dispatcher 7%</div><div class="legend-item"><span class="dot" style="background:var(--coral-factoring)"></span>Factoring 3.2%</div><div class="legend-item"><span class="dot" style="background:var(--gray-diesel)"></span>Diésel</div><div class="legend-item"><span class="dot" style="background:var(--purple-gastos)"></span>Gastos ($150.00)</div><div class="legend-item"><span class="dot" style="background:#ffffff"></span>Neta</div></div>
   </div>
 
   <!-- MATRIZ MAESTRA VALTRIX (Resúmenes de todas las semanas en un solo lugar) -->
@@ -612,7 +612,7 @@
             <th>Neta Valtrix</th>
           </tr>
         </thead>
-        <tbody id="matrixBody"><tr class="active-row" onclick="selectWeek(50)" style="cursor:pointer;"><td>Sem 50 🟢</td><td>$4,000.00</td><td style="color:var(--teal-conductor)">-$1,000.00</td><td style="color:var(--amber-dispatcher)">-$280.00</td><td style="color:var(--coral-factoring)">-$128.00</td><td style="color:var(--gray-diesel)">-$0.00</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$2,592.00</td></tr>
+        <tbody id="matrixBody"><tr class="active-row" onclick="selectWeek(50)" style="cursor:pointer;"><td>Sem 50 🟢</td><td>$4,000.00</td><td style="color:var(--teal-conductor)">-$1,000.00</td><td style="color:var(--amber-dispatcher)">-$280.00</td><td style="color:var(--coral-factoring)">-$128.00</td><td style="color:var(--gray-diesel)">-$0.00</td><td style="color:var(--purple-gastos)">-$150.00</td><td style="color:#2dd4a0;font-weight:800;">$2,442.00</td></tr>
 <tr class="" onclick="selectWeek(49)" style="cursor:pointer;"><td>Sem 49 ✅</td><td>$9,290.00</td><td style="color:var(--teal-conductor)">-$2,250.00</td><td style="color:var(--amber-dispatcher)">-$245.00</td><td style="color:var(--coral-factoring)">-$297.28</td><td style="color:var(--gray-diesel)">-$1,943.33</td><td style="color:var(--purple-gastos)">-$193.05</td><td style="color:#2dd4a0;font-weight:800;">$4,361.34</td></tr>
 <tr class="" onclick="selectWeek(48)" style="cursor:pointer;"><td>Sem 48 </td><td>$2,550.00</td><td style="color:var(--teal-conductor)">-$637.50</td><td style="color:var(--amber-dispatcher)">-$178.50</td><td style="color:var(--coral-factoring)">-$81.60</td><td style="color:var(--gray-diesel)">-$754.06</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$898.34</td></tr>
 <tr class="" onclick="selectWeek(47)" style="cursor:pointer;"><td>Sem 47 </td><td>$2,900.00</td><td style="color:var(--teal-conductor)">-$725.00</td><td style="color:var(--amber-dispatcher)">-$203.00</td><td style="color:var(--coral-factoring)">-$92.80</td><td style="color:var(--gray-diesel)">-$916.70</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$962.50</td></tr>
@@ -623,7 +623,7 @@
 <tr class="" onclick="selectWeek(42)" style="cursor:pointer;"><td>Sem 42 </td><td>$4,489.62</td><td style="color:var(--teal-conductor)">-$962.00</td><td style="color:var(--amber-dispatcher)">-$259.00</td><td style="color:var(--coral-factoring)">-$134.56</td><td style="color:var(--gray-diesel)">-$1,327.19</td><td style="color:var(--purple-gastos)">-$284.62</td><td style="color:#2dd4a0;font-weight:800;">$1,522.25</td></tr>
 <tr class="" onclick="selectWeek(41)" style="cursor:pointer;"><td>Sem 41 </td><td>$9,040.00</td><td style="color:var(--teal-conductor)">-$2,314.00</td><td style="color:var(--amber-dispatcher)">-$357.00</td><td style="color:var(--coral-factoring)">-$289.28</td><td style="color:var(--gray-diesel)">-$2,302.22</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$3,777.50</td></tr>
 <tr class="" onclick="selectWeek(40)" style="cursor:pointer;"><td>Sem 40 </td><td>$8,700.00</td><td style="color:var(--teal-conductor)">-$2,262.00</td><td style="color:var(--amber-dispatcher)">-$609.00</td><td style="color:var(--coral-factoring)">-$278.40</td><td style="color:var(--gray-diesel)">-$1,932.39</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$3,618.21</td></tr>
-<tr class="total-row"><td>TOTAL (11 Sem)</td><td>$67,819.62</td><td>-$16,988.50</td><td>-$3,972.50</td><td>-$2,162.72</td><td>-$17,338.57</td><td>-$1,037.73</td><td style="color:#2dd4a0;">$26,319.60</td></tr></tbody>
+<tr class="total-row"><td>TOTAL (11 Sem)</td><td>$67,819.62</td><td>-$16,988.50</td><td>-$3,972.50</td><td>-$2,162.72</td><td>-$17,338.57</td><td>-$1,187.73</td><td style="color:#2dd4a0;">$26,169.60</td></tr></tbody>
       </table>
     </div>
   </div>
@@ -672,7 +672,7 @@
   <div class="section-card">
     <div class="section-header">
       <div class="section-title">🧾 Gastos por Semana (Agente 4)</div>
-      <span style="font-weight:800;color:#a78bfa;" id="gastosHeaderAmt">$0.00</span>
+      <span style="font-weight:800;color:#a78bfa;" id="gastosHeaderAmt">$150.00</span>
     </div>
     <div class="section-desc">
       Carpeta Drive: <b>Gastos por Semana</b>. Todo gasto exige recibo enviado a <b>valtrixtransport@gmail.com</b> o al chat.
@@ -680,12 +680,22 @@
     <div id="expensesList">
           <div class="row-item">
             <div>
-              <div class="row-title">08-Dic · National Parking Enforcement — Ticket Inmovilización Mesquite, TX (Receipt #5279)</div>
-              <div class="row-sub">200 US 80, Mesquite TX · Placa GTM421 (No Parking · 03:09–04:02) · Liberado a Daniel G Perez (Visa 614783) · Recibo en Drive · PENDIENTE definir si asume Valtrix o deducción a Daniel (aún no descontado del neto)</div>
+              <div class="row-title">08-Dic · Aporte Valtrix — Ticket Inmovilización Mesquite, TX (Receipt #5279)</div>
+              <div class="row-sub">Apoyo empresa $150.00 sobre ticket de $497.00 (National Parking Enforcement · 200 US 80, Mesquite TX · GTM421) · Recibo archivado en Drive</div>
             </div>
             <div class="row-right">
-              <div class="row-amount" style="color:#f87171">-$497.00</div>
-              <span class="tag miss">Pend. ¿Valtrix/Daniel?</span>
+              <div class="row-amount" style="color:#a78bfa">-$150.00</div>
+              <span class="tag ok">Recibo OK · Gasto Valtrix</span>
+            </div>
+          </div>
+          <div class="row-item">
+            <div>
+              <div class="row-title">08-Dic · Saldo por Descontar a Daniel — Ticket Mesquite, TX ($497 - $150)</div>
+              <div class="row-sub">Saldo a pagar por Daniel ($347.00 · no afecta neto Valtrix) · Karen definirá el viernes 11-Dic si se descuenta en 2 ($173.50) o 3 ($115.67) semanas</div>
+            </div>
+            <div class="row-right">
+              <div class="row-amount" style="color:#f87171">-$347.00</div>
+              <span class="tag miss">Saldo Daniel · Def. Vie 11-Dic</span>
             </div>
           </div>
         </div>
@@ -699,11 +709,11 @@
     <div class="section-desc">Regla general: 25% Daniel (Sem 47+, Reckart s/ base $2,200 · $0 sobre $290 extra) / 26% Orlando (histórico) y 7% Henry sobre cargas despachadas por él (Reckart $2,200 base + GlobalTranz $1,300 en Sem 49); 3.2% factoring sobre el bruto total.</div>
     <div id="breakdownList">
         <div class="row-item">
-          <div><div class="row-title">Ingreso Bruto</div><div class="row-sub">A cómo sale la milla: $3.04/mi cargada (1,314 mi) · $2.93/mi total con vacías (1,366 mi) · $1.90/mi libre antes diésel · $0.00/mi diésel</div></div>
+          <div><div class="row-title">Ingreso Bruto</div><div class="row-sub">A cómo sale la milla: $3.04/mi cargada (1,314 mi) · $2.93/mi total con vacías (1,366 mi) · $1.79/mi libre antes diésel · $0.00/mi diésel</div></div>
           <div class="row-right"><div class="row-amount">$4,000.00</div></div>
         </div>
         <div class="row-item">
-          <div><div class="row-title">Daniel (25%)</div><div class="row-sub">Conductor activo (25% · Vacaciones Orlando) · Truck 001</div></div>
+          <div><div class="row-title">Daniel (25%)</div><div class="row-sub">Conductor activo (25% · Saldo ticket Mesquite $347.00 por descontar en 2–3 sem; Karen define vie 11-Dic) · Truck 001</div></div>
           <div class="row-right"><div class="row-amount" style="color:var(--teal-conductor)">-$1,000.00</div></div>
         </div>
         <div class="row-item">
@@ -719,12 +729,12 @@
           <div class="row-right"><div class="row-amount" style="color:var(--gray-diesel)">-$0.00</div></div>
         </div>
         <div class="row-item">
-          <div><div class="row-title">Gastos por Semana (Agente 4)</div><div class="row-sub">Ticket Mesquite TX $497.00 en Drive (pend. confirmar si va a Valtrix o deducción a Daniel — sin descontar aún)</div></div>
-          <div class="row-right"><div class="row-amount" style="color:var(--purple-gastos)">-$0.00</div></div>
+          <div><div class="row-title">Gastos por Semana (Agente 4)</div><div class="row-sub">Aporte Valtrix $150.00 s/ ticket Mesquite TX ($497.00 total · saldo $347.00 a cargo de Daniel en 2–3 cuotas)</div></div>
+          <div class="row-right"><div class="row-amount" style="color:var(--purple-gastos)">-$150.00</div></div>
         </div>
         <div class="row-item">
           <div><div class="row-title" style="color:#2dd4a0;font-size:17px;">NETO VALTRIX</div></div>
-          <div class="row-right"><div class="row-amount" style="color:#2dd4a0;font-size:20px;">$2,592.00</div></div>
+          <div class="row-right"><div class="row-amount" style="color:#2dd4a0;font-size:20px;">$2,442.00</div></div>
         </div>
       </div>
   </div>
@@ -848,26 +858,26 @@
       50: {
         num: 50,
         shortSub: "8–14 dic · En curso",
-        longDates: "Martes 8 dic → Lunes 14 dic 2026 · En curso (Driver Daniel 25% · 2 cargas comb. · 0/2 POD · 0 Diésel · Ticket $497 pend. asignar)",
+        longDates: "Martes 8 dic → Lunes 14 dic 2026 · En curso (Driver Daniel 25% · 2 cargas comb. · 0/2 POD · 0 Diésel · Aporte ticket $150 · Saldo Daniel $347)",
         netLabel: "NETA EN CURSO SEMANA 50 (ANTES DE DIÉSEL)",
-        caption: "2 cargas comb. ($4,000.00 · M2 + MFW · 0/2 POD · Henry -$280) + 0 diésel ($0.00) · Ticket Mesquite $497 pend. asignar",
+        caption: "2 cargas comb. ($4,000.00 · M2 + MFW · 0/2 POD · Henry -$280) + 0 diésel ($0.00) + aporte ticket ($150.00 · saldo Daniel $347)",
         driverName: "Daniel",
         driverPct: 25,
-        orlandoExtra: "Conductor activo (25% · Vacaciones Orlando) · Truck 001",
+        orlandoExtra: "Conductor activo (25% · Saldo ticket Mesquite $347.00 por descontar en 2–3 sem; Karen define vie 11-Dic) · Truck 001",
         henryTitle: "Henry Abbets (7% M2 + MFW)",
         henrySub: "7% sobre $4,000.00 (Glitch Free Dispatch · M2 #5904344 -$210 + MFW #MFW370884 -$70)",
         dieselTitle: "Diésel (0.000 gal · 0 recargas)",
         dieselSub: "Sin recargas en Sem 50 aún (Sem 49 10/10 firmes)",
-        otherSub: "Ticket Mesquite TX $497.00 en Drive (pend. confirmar si va a Valtrix o deducción a Daniel — sin descontar aún)",
+        otherSub: "Aporte Valtrix $150.00 s/ ticket Mesquite TX ($497.00 total · saldo $347.00 a cargo de Daniel en 2–3 cuotas)",
         gross: 4000.00,
         orlando: 1000.00,
         henry: 280.00,
         factoring: 128.00,
         diesel: 0.00,
         gallons: 0.000,
-        other: 0.00,
-        net: 2592.00,
-        rpmText: "$3.04/mi cargada (1,314 mi) · $2.93/mi total con vacías (1,366 mi) · $1.90/mi libre antes diésel · $0.00/mi diésel",
+        other: 150.00,
+        net: 2442.00,
+        rpmText: "$3.04/mi cargada (1,314 mi) · $2.93/mi total con vacías (1,366 mi) · $1.79/mi libre antes diésel · $0.00/mi diésel",
         loadsNote: "2 cargas combinadas en corredor TX→CO→UT ($4,000.00 · 0/2 POD): M2 #5904344 (Cargada 08-Dic) + Co-load MyFreightWorld #MFW370884 (PU 08-Dic 17:00 → Del 09-Dic 08:00 · +0 mi desvío neto · 1,366 mi totales GMaps).",
         dieselDesc: "0 recargas registradas en Semana 50 aún.",
         loads: [
@@ -888,10 +898,17 @@
         ],
         expenses: [
           {
-            title: "08-Dic · National Parking Enforcement — Ticket Inmovilización Mesquite, TX (Receipt #5279)",
-            sub: "200 US 80, Mesquite TX · Placa GTM421 (No Parking · 03:09–04:02) · Liberado a Daniel G Perez (Visa 614783) · Recibo en Drive · PENDIENTE definir si asume Valtrix o deducción a Daniel (aún no descontado del neto)",
-            amount: 497.00,
-            tag: "Pend. ¿Valtrix/Daniel?",
+            title: "08-Dic · Aporte Valtrix — Ticket Inmovilización Mesquite, TX (Receipt #5279)",
+            sub: "Apoyo empresa $150.00 sobre ticket de $497.00 (National Parking Enforcement · 200 US 80, Mesquite TX · GTM421) · Recibo archivado en Drive",
+            amount: 150.00,
+            tag: "Recibo OK · Gasto Valtrix",
+            miss: false
+          },
+          {
+            title: "08-Dic · Saldo por Descontar a Daniel — Ticket Mesquite, TX ($497 - $150)",
+            sub: "Saldo a pagar por Daniel ($347.00 · no afecta neto Valtrix) · Karen definirá el viernes 11-Dic si se descuenta en 2 ($173.50) o 3 ($115.67) semanas",
+            amount: 347.00,
+            tag: "Saldo Daniel · Def. Vie 11-Dic",
             miss: true
           }
         ],
