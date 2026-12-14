@@ -555,7 +555,7 @@
   <div class="hero-card">
     <div class="hero-glow"></div>
     <div class="hero-kicker" id="heroKicker">SEMANA 50 — PANEL PARA BRYAN Y KAREN</div>
-    <div class="hero-dates" id="heroDates">Martes 8 dic → Lunes 14 dic 2026 · Cerrada (Driver Daniel 25% · 3/3 POD OK · Todo pagado · GTZ pago conf. 15-Dic · 7 Diésel $1,359.66 [1 prov.] · 9/9 Gastos $863.10)</div>
+    <div class="hero-dates" id="heroDates">Martes 8 dic → Lunes 14 dic 2026 · Cerrada (Driver Daniel 25% · 3/3 POD OK · M2+MFW pagadas · GTZ pago conf. 15-Dic · 7 Diésel $1,359.66 [1 prov.] · 9/9 Gastos $863.10 · Descontar $97 ticket Daniel)</div>
 
     <div class="hero-center">
       <div class="hero-net-label" id="heroNetLabel">NETA CERRADA SEMANA 50 (3/3 POD · 7 DIÉSEL + $863.10 GASTOS)</div>
@@ -772,12 +772,12 @@
           </div>
           <div class="row-item">
             <div>
-              <div class="row-title">08-Dic · Ticket Mesquite Daniel ($347.00) — Liquidado 100%</div>
-              <div class="row-sub">Ticket $497 - $150 Valtrix = $347 Daniel · $250 descontados Sem 49 + $97 descontados Sem 50 → saldo $0 (no afecta neto Valtrix)</div>
+              <div class="row-title">08-Dic · Resto Ticket Mesquite a Descontar a Daniel ($97.00)</div>
+              <div class="row-sub">Ticket $497 - $150 Valtrix = $347 Daniel · Ya descontados $250 en pago Sem 49 → falta descontar $97.00 en pago Sem 50 (pago neto Daniel $1,703.00 · no afecta neto Valtrix)</div>
             </div>
             <div class="row-right">
-              <div class="row-amount" style="color:#a78bfa">-$0.00</div>
-              <span class="tag ok">Saldado 100%</span>
+              <div class="row-amount" style="color:#f87171">-$97.00</div>
+              <span class="tag miss">Descontar $97 Sem 50</span>
             </div>
           </div>
         </div>
@@ -795,7 +795,7 @@
           <div class="row-right"><div class="row-amount">$7,200.00</div></div>
         </div>
         <div class="row-item">
-          <div><div class="row-title">Daniel (25%)</div><div class="row-sub">Conductor activo (25% · Pagado · Ticket Mesquite $497 liquidado 100% [$150 Valtrix + $250 Sem 49 + $97 Sem 50 = saldo $0]) · Truck 001</div></div>
+          <div><div class="row-title">Daniel (25%)</div><div class="row-sub">Conductor activo (25% · Falta descontar últimos $97.00 del ticket Mesquite #5279 → pago neto a Daniel $1,703.00) · Truck 001</div></div>
           <div class="row-right"><div class="row-amount" style="color:var(--teal-conductor)">-$1,800.00</div></div>
         </div>
         <div class="row-item">
@@ -1058,12 +1058,12 @@
       50: {
         num: 50,
         shortSub: "8–14 dic · Cerrada",
-        longDates: "Martes 8 dic → Lunes 14 dic 2026 · Cerrada (Driver Daniel 25% · 3/3 POD OK · Todo pagado · GTZ pago conf. 15-Dic · 7 Diésel $1,359.66 [1 prov.] · 9/9 Gastos $863.10)",
+        longDates: "Martes 8 dic → Lunes 14 dic 2026 · Cerrada (Driver Daniel 25% · 3/3 POD OK · M2+MFW pagadas · GTZ pago conf. 15-Dic · 7 Diésel $1,359.66 [1 prov.] · 9/9 Gastos $863.10 · Descontar $97 ticket Daniel)",
         netLabel: "NETA CERRADA SEMANA 50 (3/3 POD · 7 DIÉSEL + $863.10 GASTOS)",
         caption: "3 cargas ($7,200.00 · 3/3 POD OK · M2+MFW pagadas · GTZ pago conf. 15-Dic) + 7 diésel ($1,359.66: 6 liq. + 1 prov. Mitchell $300) + 9 gastos ($863.10 OK)",
         driverName: "Daniel",
         driverPct: 25,
-        orlandoExtra: "Conductor activo (25% · Pagado · Ticket Mesquite $497 liquidado 100% [$150 Valtrix + $250 Sem 49 + $97 Sem 50 = saldo $0]) · Truck 001",
+        orlandoExtra: "Conductor activo (25% · Falta descontar últimos $97.00 del ticket Mesquite #5279 → pago neto a Daniel $1,703.00) · Truck 001",
         henryTitle: "Henry Abbets (7% M2 + MFW + GTZ)",
         henrySub: "7% sobre $7,200.00 (Glitch Free Dispatch · M2 #5904344 -$210 + MFW #MFW370884 -$70 + GTZ #33577085 -$224)",
         dieselTitle: "Diésel (252.306 gal liq. · 7 recargas)",
@@ -1168,11 +1168,11 @@
             miss: false
           },
           {
-            title: "08-Dic · Ticket Mesquite Daniel ($347.00) — Liquidado 100%",
-            sub: "Ticket $497 - $150 Valtrix = $347 Daniel · $250 descontados Sem 49 + $97 descontados Sem 50 → saldo $0 (no afecta neto Valtrix)",
-            amount: 0.00,
-            tag: "Saldado 100%",
-            miss: false
+            title: "08-Dic · Resto Ticket Mesquite a Descontar a Daniel ($97.00)",
+            sub: "Ticket $497 - $150 Valtrix = $347 Daniel · Ya descontados $250 en pago Sem 49 → falta descontar $97.00 en pago Sem 50 (pago neto Daniel $1,703.00 · no afecta neto Valtrix)",
+            amount: 97.00,
+            tag: "Descontar $97 Sem 50",
+            miss: true
           }
         ],
         fuels: [
