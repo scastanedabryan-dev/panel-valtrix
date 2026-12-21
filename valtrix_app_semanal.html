@@ -528,11 +528,12 @@
 
   <div class="status-pill">
     <span class="status-dot"></span>
-    <span>En vivo · 18 dic 2026 · Sem 51 ABIERTA (3 cargas $7,700 · 2/3 Pagadas OTR VALT1-82 · ⚠️ Tracking Ryan #6683253 · Diésel neto $973.43 [Refund -$481.94] · 2 gastos $120.99 · Neta prov. $3,895.18) · Aceite HECHO 276,379 mi (próx. 291,379 mi) · Sem 50 CERRADA ($2,533.49)</span>
+    <span>En vivo · 21 dic 2026 · Sem 52 ABIERTA ($0.00 · Daniel en Manchester NH) · Sem 51 CERRANDO (3/3 POD OK · $7,700 · Diésel $1,566.94 [⚠️ Circle K $1] · Neta prov. $3,301.67 · Pend. OTR Ryan) · Odo 277,040 mi (⚠️ Warn Engine*/Throttle)</span>
   </div>
 
-  <!-- Grid de Semanas 51 a 40 -->
-  <div class="week-grid" id="weekGrid"><button class="week-btn active" onclick="selectWeek(51)"><span class="w-title">Semana 51</span><span class="w-sub">15–21 dic · Abierta</span></button>
+  <!-- Grid de Semanas 52 a 40 -->
+  <div class="week-grid" id="weekGrid"><button class="week-btn active" onclick="selectWeek(52)"><span class="w-title">Semana 52</span><span class="w-sub">22–28 dic · Abierta</span></button>
+<button class="week-btn " onclick="selectWeek(51)"><span class="w-title">Semana 51</span><span class="w-sub">15–21 dic · Cerrando</span></button>
 <button class="week-btn " onclick="selectWeek(50)"><span class="w-title">Semana 50</span><span class="w-sub">8–14 dic · Cerrada</span></button>
 <button class="week-btn " onclick="selectWeek(49)"><span class="w-title">Semana 49</span><span class="w-sub">1–7 dic · Cerrada</span></button>
 <button class="week-btn " onclick="selectWeek(48)"><span class="w-title">Semana 48</span><span class="w-sub">24–30 nov · Cerrada</span></button>
@@ -547,54 +548,54 @@
 
   <!-- Botón acceso rápido a la Matriz Consolidada -->
   <button class="matrix-toggle-btn" onclick="document.getElementById('matrixSection').scrollIntoView({behavior:'smooth'})">
-    <span>📋 Matriz / Resumen Histórico Valtrix (Sem 40 – 51)</span>
+    <span>📋 Matriz / Resumen Histórico Valtrix (Sem 40 – 52)</span>
     <span class="sub">Ver tabla ↓</span>
   </button>
 
   <!-- Tarjeta Hero Principal -->
   <div class="hero-card">
     <div class="hero-glow"></div>
-    <div class="hero-kicker" id="heroKicker">SEMANA 51 — PANEL PARA BRYAN Y KAREN</div>
-    <div class="hero-dates" id="heroDates">Martes 15 dic → Lunes 21 dic 2026 · Abierta (Driver Daniel 25% · 3 Cargas: 2/3 Pagadas OTR VALT1-82 + 1 Ryan #6683253 [Falta POD · ⚠️ Tracking] · $7,700 · Diésel neto $973.43 [5 rec. - Refund $481.94] · 2 Gastos $120.99 · Aceite OK 276,379 mi)</div>
+    <div class="hero-kicker" id="heroKicker">SEMANA 52 — PANEL PARA BRYAN Y KAREN</div>
+    <div class="hero-dates" id="heroDates">Martes 22 dic → Lunes 28 dic 2026 · Abierta (Driver Daniel 25% · Truck 001 GMT421 · En Manchester, NH tras entregar Ryan #6683253 · Aceite OK 277,040 mi · Revisar Warn Engine* / Throttle)</div>
 
     <div class="hero-center">
-      <div class="hero-net-label" id="heroNetLabel">NETA PROVISIONAL SEMANA 51 (DIÉSEL NETO $973.43 + $120.99 GASTOS)</div>
-      <div class="hero-net-val" id="heroNetVal">$3,895<span class="cents">.18</span></div>
-      <div class="hero-net-caption" id="heroNetCaption">3 cargas ($7,700.00 · 2/3 pagadas OTR VALT1-82 + Ryan #6683253 por recorrer 2,007 mi) + diésel neto ($973.43: 5 recargas - Refund $481.94) + 2 gastos ($120.99 OK)</div>
+      <div class="hero-net-label" id="heroNetLabel">NETA EN CURSO SEMANA 52 (ABIERTA)</div>
+      <div class="hero-net-val" id="heroNetVal">$0<span class="cents">.00</span></div>
+      <div class="hero-net-caption" id="heroNetCaption">0 cargas · $0.00 bruto · Cualquier carga recogida hoy lunes 21-Dic entra en Semana 52</div>
     </div>
 
-    <div class="rpm-banner" id="rpmBanner">
-      <div class="rpm-left" id="rpmBannerText">🛣️ <b>A cómo nos sale la milla:</b> $2.32/mi cargada (3,312 mi) · $2.18/mi total con vacías (3,532 mi) · $0.28/mi diésel actual (falta ruta TX→NH) · $1.10/mi libre prov.</div>
+    <div class="rpm-banner" id="rpmBanner" style="display:none;">
+      <div class="rpm-left" id="rpmBannerText"></div>
     </div>
 
     <div class="kpi-grid">
       <div class="kpi-box">
         <div class="k">BRUTO</div>
-        <div class="v" id="kpiGross">$7,700.00</div>
+        <div class="v" id="kpiGross">$0.00</div>
       </div>
       <div class="kpi-box">
         <div class="k">DIÉSEL</div>
-        <div class="v" id="kpiDiesel">$973.43</div>
+        <div class="v" id="kpiDiesel">$0.00</div>
       </div>
       <div class="kpi-box">
         <div class="k">GALONES</div>
-        <div class="v" id="kpiGal">146.782 gal</div>
+        <div class="v" id="kpiGal">0.000 gal</div>
       </div>
       <div class="kpi-box">
         <div class="k">GASTOS SEM.</div>
-        <div class="v" style="color:#a78bfa;" id="kpiExpenses">$120.99</div>
+        <div class="v" style="color:#a78bfa;" id="kpiExpenses">$0.00</div>
       </div>
     </div>
 
-    <div class="split-bar" id="splitBar"><div class="split-seg" style="width:25%;background:var(--teal-conductor)"></div><div class="split-seg" style="width:7%;background:var(--amber-dispatcher)"></div><div class="split-seg" style="width:3.2%;background:var(--coral-factoring)"></div><div class="split-seg" style="width:12.6419%;background:var(--gray-diesel)"></div><div class="split-seg" style="width:1.5713%;background:var(--purple-gastos)"></div><div class="split-seg" style="width:50.5868%;background:#ffffff"></div></div>
-    <div class="legend" id="splitLegend"><div class="legend-item"><span class="dot" style="background:var(--teal-conductor)"></span>Conductor 25%</div><div class="legend-item"><span class="dot" style="background:var(--amber-dispatcher)"></span>Dispatcher 7%</div><div class="legend-item"><span class="dot" style="background:var(--coral-factoring)"></span>Factoring 3.2%</div><div class="legend-item"><span class="dot" style="background:var(--gray-diesel)"></span>Diésel</div><div class="legend-item"><span class="dot" style="background:var(--purple-gastos)"></span>Gastos ($120.99)</div><div class="legend-item"><span class="dot" style="background:#ffffff"></span>Neta</div></div>
+    <div class="split-bar" id="splitBar"><div class="split-seg" style="width:100%;background:#1e2624"></div></div>
+    <div class="legend" id="splitLegend"><div class="legend-item"><span class="dot" style="background:var(--teal-conductor)"></span>Conductor 25%</div><div class="legend-item"><span class="dot" style="background:var(--amber-dispatcher)"></span>Dispatcher 7%</div><div class="legend-item"><span class="dot" style="background:var(--coral-factoring)"></span>Factoring 3.2%</div><div class="legend-item"><span class="dot" style="background:var(--gray-diesel)"></span>Diésel</div><div class="legend-item"><span class="dot" style="background:#ffffff"></span>Neta</div></div>
   </div>
 
   <!-- MATRIZ MAESTRA VALTRIX (Resúmenes de todas las semanas en un solo lugar) -->
   <div class="matrix-card" id="matrixSection">
     <div class="section-header">
       <div class="section-title">📋 Matriz Maestra Valtrix (Resúmenes)</div>
-      <span class="tag ok">Sem 40 a 51</span>
+      <span class="tag ok">Sem 40 a 52</span>
     </div>
     <div class="section-desc">
       Toca cualquier fila para abrir el detalle completo de esa semana arriba.
@@ -613,7 +614,8 @@
             <th>Neta Valtrix</th>
           </tr>
         </thead>
-        <tbody id="matrixBody"><tr class="active-row" onclick="selectWeek(51)" style="cursor:pointer;"><td>Sem 51 🟢</td><td>$7,700.00</td><td style="color:var(--teal-conductor)">-$1,925.00</td><td style="color:var(--amber-dispatcher)">-$539.00</td><td style="color:var(--coral-factoring)">-$246.40</td><td style="color:var(--gray-diesel)">-$973.43</td><td style="color:var(--purple-gastos)">-$120.99</td><td style="color:#2dd4a0;font-weight:800;">$3,895.18</td></tr>
+        <tbody id="matrixBody"><tr class="active-row" onclick="selectWeek(52)" style="cursor:pointer;"><td>Sem 52 🟢</td><td>$0.00</td><td style="color:var(--teal-conductor)">-$0.00</td><td style="color:var(--amber-dispatcher)">-$0.00</td><td style="color:var(--coral-factoring)">-$0.00</td><td style="color:var(--gray-diesel)">-$0.00</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$0.00</td></tr>
+<tr class="" onclick="selectWeek(51)" style="cursor:pointer;"><td>Sem 51 🟡</td><td>$7,700.00</td><td style="color:var(--teal-conductor)">-$1,925.00</td><td style="color:var(--amber-dispatcher)">-$539.00</td><td style="color:var(--coral-factoring)">-$246.40</td><td style="color:var(--gray-diesel)">-$1,566.94</td><td style="color:var(--purple-gastos)">-$120.99</td><td style="color:#2dd4a0;font-weight:800;">$3,301.67</td></tr>
 <tr class="" onclick="selectWeek(50)" style="cursor:pointer;"><td>Sem 50 ✅</td><td>$7,200.00</td><td style="color:var(--teal-conductor)">-$1,800.00</td><td style="color:var(--amber-dispatcher)">-$504.00</td><td style="color:var(--coral-factoring)">-$230.40</td><td style="color:var(--gray-diesel)">-$1,269.01</td><td style="color:var(--purple-gastos)">-$863.10</td><td style="color:#2dd4a0;font-weight:800;">$2,533.49</td></tr>
 <tr class="" onclick="selectWeek(49)" style="cursor:pointer;"><td>Sem 49 ✅</td><td>$9,290.00</td><td style="color:var(--teal-conductor)">-$2,250.00</td><td style="color:var(--amber-dispatcher)">-$245.00</td><td style="color:var(--coral-factoring)">-$297.28</td><td style="color:var(--gray-diesel)">-$1,943.33</td><td style="color:var(--purple-gastos)">-$193.05</td><td style="color:#2dd4a0;font-weight:800;">$4,361.34</td></tr>
 <tr class="" onclick="selectWeek(48)" style="cursor:pointer;"><td>Sem 48 </td><td>$2,550.00</td><td style="color:var(--teal-conductor)">-$637.50</td><td style="color:var(--amber-dispatcher)">-$178.50</td><td style="color:var(--coral-factoring)">-$81.60</td><td style="color:var(--gray-diesel)">-$754.06</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$898.34</td></tr>
@@ -625,7 +627,7 @@
 <tr class="" onclick="selectWeek(42)" style="cursor:pointer;"><td>Sem 42 </td><td>$4,489.62</td><td style="color:var(--teal-conductor)">-$962.00</td><td style="color:var(--amber-dispatcher)">-$259.00</td><td style="color:var(--coral-factoring)">-$134.56</td><td style="color:var(--gray-diesel)">-$1,327.19</td><td style="color:var(--purple-gastos)">-$284.62</td><td style="color:#2dd4a0;font-weight:800;">$1,522.25</td></tr>
 <tr class="" onclick="selectWeek(41)" style="cursor:pointer;"><td>Sem 41 </td><td>$9,040.00</td><td style="color:var(--teal-conductor)">-$2,314.00</td><td style="color:var(--amber-dispatcher)">-$357.00</td><td style="color:var(--coral-factoring)">-$289.28</td><td style="color:var(--gray-diesel)">-$2,302.22</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$3,777.50</td></tr>
 <tr class="" onclick="selectWeek(40)" style="cursor:pointer;"><td>Sem 40 </td><td>$8,700.00</td><td style="color:var(--teal-conductor)">-$2,262.00</td><td style="color:var(--amber-dispatcher)">-$609.00</td><td style="color:var(--coral-factoring)">-$278.40</td><td style="color:var(--gray-diesel)">-$1,932.39</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$3,618.21</td></tr>
-<tr class="total-row"><td>TOTAL (12 Sem)</td><td>$78,719.62</td><td>-$19,713.50</td><td>-$4,735.50</td><td>-$2,511.52</td><td>-$19,581.01</td><td>-$2,021.82</td><td style="color:#2dd4a0;">$30,156.27</td></tr></tbody>
+<tr class="total-row"><td>TOTAL (13 Sem)</td><td>$78,719.62</td><td>-$19,713.50</td><td>-$4,735.50</td><td>-$2,511.52</td><td>-$20,174.52</td><td>-$2,021.82</td><td style="color:#2dd4a0;">$29,562.76</td></tr></tbody>
       </table>
     </div>
   </div>
@@ -634,10 +636,10 @@
   <div class="oil-card">
     <div class="section-header">
       <div class="section-title">🛢️ Cambio de Aceite · Truck 001</div>
-      <span class="oil-pill" id="oilPill">✅ Faltan 15,000 mi</span>
+      <span class="oil-pill" id="oilPill">✅ Faltan 14,339 mi</span>
     </div>
     <div class="section-desc" id="oilDescText">
-      Cambio completado el <b>16-Dic-2026</b> en <b>Love's / Speedco #719 (Troy, TX · WO #4011611630 · mano de obra $105.99)</b> a las <b>276,379 mi</b> (insumos Mobil Delvac 5Gal $96.59 + 3 filtros Astleford $299.35 comprados el 14-Dic en MN). Próximo cambio (+15,000 mi): <b>291,379 mi</b>. Testigo <b>Warn Engine*</b> sigue activo en tablero (revisar).
+      Cambio completado el <b>16-Dic-2026</b> en <b>Love's / Speedco #719 (Troy, TX · WO #4011611630 · mano de obra $105.99)</b> a las <b>276,379 mi</b> (insumos Mobil Delvac 5Gal $96.59 + 3 filtros Astleford $299.35 comprados el 14-Dic en MN). Próximo cambio (+15,000 mi): <b>291,379 mi</b>. Foto tablero <b>19-Dic</b>: <b>277,040 mi</b> (+661 mi · ⚠️ testigo <b>Warn Engine* / Throttle</b> activo, revisar en NH).
     </div>
 
     <div class="kpi-grid" style="margin-bottom:10px;">
@@ -650,17 +652,17 @@
         <div class="v" style="color:#2dd4a0;" id="odoTargetVal">291,379 mi</div>
       </div>
       <div class="kpi-box">
-        <div class="k">ODÓMETRO REGISTRADO (16-DIC)</div>
-        <div class="v" id="odoEstVal">276,379 mi</div>
+        <div class="k">ODÓMETRO REGISTRADO (19-DIC)</div>
+        <div class="v" id="odoEstVal">277,040 mi</div>
       </div>
       <div class="kpi-box">
         <div class="k">MILLAS RESTANTES</div>
-        <div class="v" style="color:#2dd4a0;" id="odoRemVal">15,000 mi</div>
+        <div class="v" style="color:#2dd4a0;" id="odoRemVal">14,339 mi</div>
       </div>
     </div>
 
     <div class="oil-progress-bg">
-      <div class="oil-progress-fill" id="oilFill" style="width:1.0%;"></div>
+      <div class="oil-progress-fill" id="oilFill" style="width:4.4%;"></div>
     </div>
 
     <div class="oil-input-row">
@@ -674,31 +676,15 @@
   <div class="section-card">
     <div class="section-header">
       <div class="section-title">🧾 Gastos por Semana (Agente 4)</div>
-      <span style="font-weight:800;color:#a78bfa;" id="gastosHeaderAmt">$120.99</span>
+      <span style="font-weight:800;color:#a78bfa;" id="gastosHeaderAmt">$0.00</span>
     </div>
     <div class="section-desc">
       Carpeta Drive: <b>Gastos por Semana</b>. Todo gasto exige recibo enviado a <b>valtrixtransport@gmail.com</b> o al chat.
     </div>
     <div id="expensesList">
-          <div class="row-item">
-            <div>
-              <div class="row-title">15-Dic · E-ZPass New York — Peaje NYSTA (Toll Bill #20113790318)</div>
-              <div class="row-sub">Cuenta xxxxxx0140 (Karen Aroca · pago aplicado $15.00 s/ factura $26.24 placa GA GTM421 del 24-Sep · saldo cta $42.68) · Confirmación y factura archivadas en Drive</div>
-            </div>
-            <div class="row-right">
-              <div class="row-amount" style="color:#a78bfa">-$15.00</div>
-              <span class="tag ok">Recibo OK · Gasto Valtrix</span>
-            </div>
-          </div>
-          <div class="row-item">
-            <div>
-              <div class="row-title">16-Dic · Love's / Speedco #719 (Troy, TX) — Mano de Obra Cambio de Aceite (WO #4011611630)</div>
-              <div class="row-sub">Labor $89.00 + Fees $16.99 (Bay 2 · Ticket #8032965 · Inv #71810 · Debit ••••0148 · Odo 276,379 mi / WO 276,406 mi · insumos comprados 14-Dic en MN) · Recibo en Drive</div>
-            </div>
-            <div class="row-right">
-              <div class="row-amount" style="color:#a78bfa">-$105.99</div>
-              <span class="tag ok">Recibo OK · Gasto Valtrix</span>
-            </div>
+          <div class="empty-state">
+            <b>$0.00 en Gastos Operativos en Semana 52.</b><br/>
+            Cuando tengas un recibo de cambio de aceite, peaje, escala, reparación o deducción, mándalo a <b>valtrixtransport@gmail.com</b> o súbelo al chat.
           </div>
         </div>
   </div>
@@ -711,32 +697,32 @@
     <div class="section-desc">Regla general: 25% Daniel (Sem 47+, Reckart s/ base $2,200 · $0 sobre $290 extra) / 26% Orlando (histórico) y 7% Henry sobre cargas despachadas por él (Reckart $2,200 base + GlobalTranz $1,300 en Sem 49); 3.2% factoring sobre el bruto total.</div>
     <div id="breakdownList">
         <div class="row-item">
-          <div><div class="row-title">Ingreso Bruto</div><div class="row-sub">A cómo sale la milla: $2.32/mi cargada (3,312 mi) · $2.18/mi total con vacías (3,532 mi) · $0.28/mi diésel actual (falta ruta TX→NH) · $1.10/mi libre prov.</div></div>
-          <div class="row-right"><div class="row-amount">$7,700.00</div></div>
+          <div><div class="row-title">Ingreso Bruto</div><div class="row-sub">Total RateCons de la semana</div></div>
+          <div class="row-right"><div class="row-amount">$0.00</div></div>
         </div>
         <div class="row-item">
           <div><div class="row-title">Daniel (25%)</div><div class="row-sub">Conductor activo (25%) · Truck 001 (GMT421)</div></div>
-          <div class="row-right"><div class="row-amount" style="color:var(--teal-conductor)">-$1,925.00</div></div>
+          <div class="row-right"><div class="row-amount" style="color:var(--teal-conductor)">-$0.00</div></div>
         </div>
         <div class="row-item">
-          <div><div class="row-title">Henry Abbets (7% TQL + Armstrong + Ryan)</div><div class="row-sub">7% sobre $7,700.00 (Glitch Free Dispatch · TQL #39599899 -$168 + Armstrong #4933968-1 -$98 + Ryan #6683253 -$273)</div></div>
-          <div class="row-right"><div class="row-amount" style="color:var(--amber-dispatcher)">-$539.00</div></div>
+          <div><div class="row-title">Henry Abbets (7%)</div><div class="row-sub">Glitch Free Dispatch · 7% sobre cargas despachadas</div></div>
+          <div class="row-right"><div class="row-amount" style="color:var(--amber-dispatcher)">-$0.00</div></div>
         </div>
         <div class="row-item">
-          <div><div class="row-title">Factoring (3.2%)</div><div class="row-sub">Sobre el bruto total ($7,700.00)</div></div>
-          <div class="row-right"><div class="row-amount" style="color:var(--coral-factoring)">-$246.40</div></div>
+          <div><div class="row-title">Factoring (3.2%)</div><div class="row-sub">Sobre el bruto total</div></div>
+          <div class="row-right"><div class="row-amount" style="color:var(--coral-factoring)">-$0.00</div></div>
         </div>
         <div class="row-item">
-          <div><div class="row-title">Diésel (146.782 gal liq. · 5 recargas - 1 refund)</div><div class="row-sub">Mudflap neto $973.43: 3 liq. $568.35 (146.782 gal · $3.87/gal · ahorro $91.27) + Woody's $692.26 - Refund $481.94 (= $210.32 neto) + Allsup's Coleman TX $194.76 prov. · Falta diésel ruta TX→NH (~2,007 mi)</div></div>
-          <div class="row-right"><div class="row-amount" style="color:var(--gray-diesel)">-$973.43</div></div>
+          <div><div class="row-title">Diésel (0.000 gal · 0 recargas)</div><div class="row-sub">Sin recargas registradas en Semana 52 aún</div></div>
+          <div class="row-right"><div class="row-amount" style="color:var(--gray-diesel)">-$0.00</div></div>
         </div>
         <div class="row-item">
-          <div><div class="row-title">Gastos por Semana (Agente 4)</div><div class="row-sub">2/2 recibos OK ($120.99: E-ZPass NY $15.00 + Love's/Speedco #719 mano de obra cambio aceite $105.99)</div></div>
-          <div class="row-right"><div class="row-amount" style="color:var(--purple-gastos)">-$120.99</div></div>
+          <div><div class="row-title">Gastos por Semana (Agente 4)</div><div class="row-sub">0 gastos operativos registrados en Semana 52</div></div>
+          <div class="row-right"><div class="row-amount" style="color:var(--purple-gastos)">-$0.00</div></div>
         </div>
         <div class="row-item">
           <div><div class="row-title" style="color:#2dd4a0;font-size:17px;">NETO VALTRIX</div></div>
-          <div class="row-right"><div class="row-amount" style="color:#2dd4a0;font-size:20px;">$3,895.18</div></div>
+          <div class="row-right"><div class="row-amount" style="color:#2dd4a0;font-size:20px;">$0.00</div></div>
         </div>
       </div>
   </div>
@@ -745,39 +731,13 @@
   <div class="section-card">
     <div class="section-header">
       <div class="section-title">📦 Cargas de la semana</div>
-      <span style="font-weight:800;color:#2dd4a0;" id="loadsHeaderCount">3 cargas</span>
+      <span style="font-weight:800;color:#2dd4a0;" id="loadsHeaderCount">0 cargas</span>
     </div>
-    <div class="section-desc" id="loadsDesc">3 cargas en Sem 51 ($7,700.00 · 2/3 POD OK y pagadas OTR VALT1-82 [$3,671.50 neto 17-Dic] · 1 programada pendiente de POD · 3,532 mi GMaps = 220 vac. + 3,312 carg.): TQL PO #39599899 y Armstrong #4933968-1 pagadas · Ryan #6683253 programada Abilene TX → Manchester NH · ⚠️ Alerta Trucker Tools (17-Dic 18:33): Tracking Interrupted en Ryan #6683253 (reactivar Location = Always para evitar hold -$100).<div style="margin-top:8px;padding:10px 12px;border-radius:12px;background:rgba(235,87,87,0.14);border:1px solid rgba(235,87,87,0.45);color:#fca5a5;font-size:12.5px;"><b>⚠️ Recordatorio BOL Final de Entrega:</b> Faltan 1 (Ryan Transportation) por subir firmados al entregar.</div></div>
+    <div class="section-desc" id="loadsDesc">Semana 52 recién abierta (Mar 22 Dic – Lun 28 Dic 2026). Daniel quedó vacío hoy en Manchester, NH; cualquier nueva carga recogida hoy lunes entra aquí.</div>
     <div id="loadsList">
-          <div class="row-item">
-            <div>
-              <div class="row-title">TQL — PO #39599899 (Hudson, WI → Killeen, TX)</div>
-              <div class="row-sub">Entregada 16-Dic en Firehouse Subs 10545 (Killeen TX) · POD firmado por Baldemar Rios Jr en Drive (BOL #128716 · 1,935 lbs, 6 pcs) · PAGADA OTR VALT1-82 el 17-Dic ($2,322.00 tras -$78 desc. · $3,671.50 neto conjunto c/ Armstrong tras -$5 ACH) · 40 vac. + 1,112 carg. = 1,152 mi GMaps ($2.16/mi carg. · $2.08/mi tot.) · Henry 7% (-$168)</div>
-            </div>
-            <div class="row-right">
-              <div class="row-amount">$2,400.00</div>
-              <span class="tag ok">POD OK · Pagado OTR</span>
-            </div>
-          </div>
-          <div class="row-item">
-            <div>
-              <div class="row-title">Armstrong Transport — Load #4933968-1 (Co-Load · Sigourney, IA → Crockett, TX)</div>
-              <div class="row-sub">Entregada 16-Dic en Midcoast Medical Center (Crockett TX) · POD firmado por Hugo Velazquez en Drive (Order #IA2332388 · 2 plts / 20 rolls / 3,921 lbs) · PAGADA OTR VALT1-82 el 17-Dic ($1,354.50 tras -$45.50 desc. · $3,671.50 neto conjunto c/ TQL tras -$5 ACH) · +193 mi desvío co-load ($7.25/mi extra) · Henry 7% (-$98)</div>
-            </div>
-            <div class="row-right">
-              <div class="row-amount">$1,400.00</div>
-              <span class="tag ok">POD OK · Pagado OTR</span>
-            </div>
-          </div>
-          <div class="row-item">
-            <div>
-              <div class="row-title">Ryan Transportation — Load #6683253 (Abilene, TX → Manchester, NH)</div>
-              <div class="row-sub">BOL #2026278 · PU 18-Dic 08:00 Veolia (617 FM 2404, Abilene TX · Pedro Perez 917-371-0487, llamar antes) → DEL 21-Dic 09:00–14:00 JS (1 Sundial Ave, Manchester NH · 603-666-6606 x0, unmanned facility, llamar antes) · 7 pcs / 5,000 lbs · Liftgate + pallet jack + driver assist · FOTOS OBLIGATORIAS de cada pieza amarrada a la pared aprobadas por Ethan Offutt (eoffutt@ryanrts.com / 913-934-5144) antes de salir · ⚠️ ALERTA Trucker Tools 17-Dic 18:33: Tracking Interrupted (confirmar Location = Always con Daniel para evitar hold -$100) · 180 vac. + 2,007 carg. = 2,187 mi GMaps ($1.94/mi carg. · $1.78/mi tot. · $1.16/mi libre ant. diésel) · Henry 7% (-$273) · Facturar a carrierbilling@ryantrans.com</div>
-            </div>
-            <div class="row-right">
-              <div class="row-amount">$3,900.00</div>
-              <span class="tag miss">Programada · Falta POD</span>
-            </div>
+          <div class="empty-state">
+            <b>$0.00 en Cargas registradas en Semana 52 aún.</b><br/>
+            Los RateCons y PODs que entren a <b>valtrixtransport@gmail.com</b> o Drive aparecerán aquí automáticamente.
           </div>
         </div>
   </div>
@@ -786,69 +746,13 @@
   <div class="section-card">
     <div class="section-header">
       <div class="section-title">⛽ Diésel (Mudflap + Efectivo)</div>
-      <span style="font-weight:800;color:#2dd4a0;" id="dieselHeaderAmt">$973.43</span>
+      <span style="font-weight:800;color:#2dd4a0;" id="dieselHeaderAmt">$0.00</span>
     </div>
-    <div class="section-desc" id="dieselDesc">5 recargas - 1 reembolso Mudflap en Sem 51 ($973.43 neto: 3 liquidadas $568.35 / 146.782 gal / prom. $3.87/gal / ahorro $91.27 + 2 pendientes $887.02 - Refund $481.94 [deja Woody's en $210.32 neto] · ~1,456 mi reales entre estaciones). ⚠️ Falta el diésel del viaje Abilene TX → Manchester NH (2,007 mi ≈ $980–$1,060 est.).</div>
+    <div class="section-desc" id="dieselDesc">0 recargas registradas en Semana 52 aún ($0.00 · 0.000 gal).</div>
     <div id="dieselList">
-          <div class="row-item">
-            <div>
-              <div class="row-title">14-Dic 17:25 · Mudflap · TA Hudson #526 (Hudson, WI)</div>
-              <div class="row-sub">49.112 gal ($3.98/gal vs $5.05 retail · Ahorro $52.30 · Odo 274,837 mi · trasladada de Sem 50 por co-load Armstrong) · +324 mi desde Mitchell SD · 713 Hwy 12 · Tx t_7GndRMpxpM1Im4pOK2bgX1QO</div>
-            </div>
-            <div class="row-right">
-              <div class="row-amount" style="color:#2dd4a0">-$195.66</div>
-              <span class="tag ok">Processed</span>
-            </div>
-          </div>
-          <div class="row-item">
-            <div>
-              <div class="row-title">15-Dic 14:53 · Mudflap · Casey's General Store #2550 (Osceola, IA)</div>
-              <div class="row-sub">51.402 gal ($3.83/gal · Ahorro $34.34 · bajó -$34.34 vs $231.26 prov.) · +313 mi desde TA Hudson #526 · 1706 Jeffreys Dr · ID T112779836070 · Tx t_mbqrOynxAQVUgyJAlxMYQzJ5</div>
-            </div>
-            <div class="row-right">
-              <div class="row-amount" style="color:#2dd4a0">-$196.92</div>
-              <span class="tag ok">Processed</span>
-            </div>
-          </div>
-          <div class="row-item">
-            <div>
-              <div class="row-title">15-Dic 23:19 · Mudflap · Allsup's #2508 (Wagoner, OK)</div>
-              <div class="row-sub">46.268 gal ($3.80/gal · Ahorro $4.63 · bajó -$4.63 vs $180.40 prov.) · +402 mi desde Casey's #2550 (715 mi acum.) · 1604 S Dewey Ave · ID T354508495080 · Tx t_pE5ojQ6xDMVI54NZn29kMqOR</div>
-            </div>
-            <div class="row-right">
-              <div class="row-amount" style="color:#2dd4a0">-$175.77</div>
-              <span class="tag ok">Processed</span>
-            </div>
-          </div>
-          <div class="row-item">
-            <div>
-              <div class="row-title">16-Dic 08:26 · Mudflap · Woody's Diesel Express (Centerville, TX)</div>
-              <div class="row-sub">Galones pendientes (Discount Pending · con el Refund -$481.94 del 18-Dic queda en $210.32 neto; vigilar clearing final) · +368 mi desde Allsup's #2508 · 1021 W St Mary St · ID T212964104887 · Tx t_Xjnl95qBZNET18pLwBGz0ObR</div>
-            </div>
-            <div class="row-right">
-              <div class="row-amount" style="color:#2dd4a0">-$692.26</div>
-              <span class="tag prov">Provisional</span>
-            </div>
-          </div>
-          <div class="row-item">
-            <div>
-              <div class="row-title">17-Dic 23:41 · Mudflap · Allsup's #2154 (Coleman, TX)</div>
-              <div class="row-sub">Galones pendientes (Discount Pending · recarga previa al PU en Abilene TX, a 52 mi de Veolia) · +373 mi reales desde Centerville TX vía Crockett/Killeen/Troy (~1,456 mi acum. Sem 51) · 1501 N Neches St · ID T7797438528 · Tx t_ZJYr8GkWmgziwkdDwx5qjXyQ</div>
-            </div>
-            <div class="row-right">
-              <div class="row-amount" style="color:#2dd4a0">-$194.76</div>
-              <span class="tag prov">Provisional</span>
-            </div>
-          </div>
-          <div class="row-item">
-            <div>
-              <div class="row-title">18-Dic 01:56 · Mudflap · Ajuste / Refund (Preautorización Woody's)</div>
-              <div class="row-sub">Reembolso acreditado en tarjeta ••••1439 · $692.26 (Woody's Centerville TX) - $481.94 = $210.32 neto real · Monitorear que no duplique al liquidar Woody's · Tx cr_5gxB3bXeAgZCQavBqOProwWA</div>
-            </div>
-            <div class="row-right">
-              <div class="row-amount" style="color:#4ade80">+$481.94</div>
-              <span class="tag ok">Refund OK</span>
-            </div>
+          <div class="empty-state">
+            <b>$0.00 en Diésel registrado en Semana 52 aún.</b><br/>
+            Los recibos de Greenlane y Mudflap que entren a <b>valtrixtransport@gmail.com</b> se archivarán aquí automáticamente.
           </div>
         </div>
   </div>
@@ -856,11 +760,32 @@
   <div class="section-card" id="noJsFallback">
     <div class="section-header">
       <div class="section-title">📂 Historial Detallado (Modo Vista Previa)</div>
-      <span class="tag ok">Sem 50–45</span>
+      <span class="tag ok">Sem 51–45</span>
     </div>
     <div class="section-desc">
       Si tu visor de Drive bloquea botones interactivos, toca cada semana abajo para ver sus cargas y tanqueos (o abre el archivo con <b>Chrome</b>).
     </div>
+    <details open style="margin-bottom:10px;background:#181e1c;border:1px solid #232b29;border-radius:12px;padding:10px 12px;">
+    <summary style="cursor:pointer;font-weight:800;color:#facc15;font-size:14px;">Semana 51 (15–21 dic · Cerrando · 3/3 POD OK) · Bruto $7,700.00 · Diésel -$1,566.94 · Neta prov. $3,301.67</summary>
+    <div style="margin-top:8px;font-size:12px;color:#9ca8a4;">3/3 cargas entregadas ($7,700.00 · 3/3 POD OK · 2/3 Pagadas OTR VALT1-82 · Pend. OTR Ryan #6683253 · Driver Daniel 25% -$1,925 · Henry -$539 · Fact. -$246.40) + 9 recargas - 1 Refund ($1,566.94 neto · 285.556 gal liq. · ⚠️ Circle K Staunton VA $1.00 prov.) + 2 gastos ($120.99 OK)</div>
+    <div style="margin-top:10px;font-weight:700;font-size:12px;color:#fff;">📦 Cargas (3 · 3/3 POD OK)</div>
+    <div class="row-item"><div><div class="row-title">TQL — PO #39599899 (Hudson, WI → Killeen, TX)</div><div class="row-sub">Entregada 16-Dic en Firehouse Subs 10545 (Killeen TX) · POD firmado por Baldemar Rios Jr · PAGADA OTR VALT1-82 ($2,322.00 tras -$78 desc.) · 1,152 mi GMaps · Henry 7% (-$168)</div></div><div class="row-right"><div class="row-amount">$2,400.00</div><span class="tag ok">POD OK · Pagado OTR</span></div></div>
+    <div class="row-item"><div><div class="row-title">Armstrong Transport — Load #4933968-1 (Co-Load · Sigourney, IA → Crockett, TX)</div><div class="row-sub">Entregada 16-Dic en Midcoast Medical Center (Crockett TX) · POD firmado por Hugo Velazquez · PAGADA OTR VALT1-82 ($1,354.50 tras -$45.50 desc.) · +193 mi desvío · Henry 7% (-$98)</div></div><div class="row-right"><div class="row-amount">$1,400.00</div><span class="tag ok">POD OK · Pagado OTR</span></div></div>
+    <div class="row-item"><div><div class="row-title">Ryan Transportation — Load #6683253 (Abilene, TX → Manchester, NH)</div><div class="row-sub">Entregada 21-Dic en RX Monitoring Services / JS (1 Sundial Ave Ste 117, Manchester NH) · POD BOL #2026278 y Packing Slip (172 cajas) firmados por Erik Kindseth en Drive · RateCon FINAL limpio $3,900.00 SIN Tracking Hold (21-Dic 09:49 ET) · FALTA subir a OTR Capital · 2,187 mi GMaps · Henry 7% (-$273)</div></div><div class="row-right"><div class="row-amount">$3,900.00</div><span class="tag ok">POD OK · Pend. OTR</span></div></div>
+    <div style="margin-top:10px;font-weight:700;font-size:12px;color:#fff;">⛽ Tanqueos Diésel (9 recargas - 1 Refund · 285.556 gal liq. · 3,135 mi)</div>
+    <div class="row-item"><div><div class="row-title">14-Dic 17:25 · Mudflap · TA Hudson #526 (Hudson, WI)</div><div class="row-sub">49.112 gal ($3.98/gal · Ahorro $52.30 · Odo 274,837 mi) · +324 mi desde Mitchell SD · Tx t_7GndRMpxpM1Im4pOK2bgX1QO</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$195.66</div><span class="tag ok">Processed</span></div></div>
+    <div class="row-item"><div><div class="row-title">15-Dic 14:53 · Mudflap · Casey's General Store #2550 (Osceola, IA)</div><div class="row-sub">51.402 gal ($3.83/gal · Ahorro $34.34) · +313 mi · ID T112779836070</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$196.92</div><span class="tag ok">Processed</span></div></div>
+    <div class="row-item"><div><div class="row-title">15-Dic 23:19 · Mudflap · Allsup's #2508 (Wagoner, OK)</div><div class="row-sub">46.268 gal ($3.80/gal · Ahorro $4.63) · +402 mi · ID T354508495080</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$175.77</div><span class="tag ok">Processed</span></div></div>
+    <div class="row-item"><div><div class="row-title">16-Dic 08:26 · Mudflap · Woody's Diesel Express (Centerville, TX)</div><div class="row-sub">Discount Pending · con Refund -$481.94 queda en $210.32 neto · +368 mi · ID T212964104887</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$692.26</div><span class="tag prov">Provisional</span></div></div>
+    <div class="row-item"><div><div class="row-title">17-Dic 23:41 · Mudflap · Allsup's #2154 (Coleman, TX)</div><div class="row-sub">43.289 gal ($4.40/gal · Ahorro $4.33 · bajó -$4.33 vs $194.76 prov.) · +224 mi dir. · ID T7797438528</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$190.43</div><span class="tag ok">Processed</span></div></div>
+    <div class="row-item"><div><div class="row-title">18-Dic 01:56 · Mudflap · Ajuste / Refund (Preautorización Woody's)</div><div class="row-sub">Reembolso acreditado en ••••1439 · $692.26 - $481.94 = $210.32 neto · Tx cr_5gxB3bXeAgZCQavBqOProwWA</div></div><div class="row-right"><div class="row-amount" style="color:#4ade80">+$481.94</div><span class="tag ok">Refund OK</span></div></div>
+    <div class="row-item"><div><div class="row-title">19-Dic 13:24 · Mudflap · TA Prescott #224 (Prescott, AR)</div><div class="row-sub">48.325 gal ($4.27/gal · Ahorro $20.78) · +407 mi d/ Coleman TX · ID T895983828359</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$206.30</div><span class="tag ok">Processed</span></div></div>
+    <div class="row-item"><div><div class="row-title">19-Dic 23:32 · Mudflap · Speedway #45922 (Lebanon, TN)</div><div class="row-sub">47.160 gal ($4.00/gal · Ahorro $2.36) · +466 mi d/ Prescott AR · ID T614989782381</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$188.59</div><span class="tag ok">Processed</span></div></div>
+    <div class="row-item"><div><div class="row-title">20-Dic 17:00 · Mudflap · Circle K #2723713 (Staunton, VA)</div><div class="row-sub">⚠️ Preautorización $1.00 (subirá ~$200–$225 al liquidar) · +484 mi d/ Lebanon TN · ID T59277685527</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$1.00</div><span class="tag prov">Provisional</span></div></div>
+    <div class="row-item"><div><div class="row-title">21-Dic 02:12 · Mudflap · Diesel Express (North Haven, CT)</div><div class="row-sub">Discount Pending · a 167 mi de Manchester NH · +471 mi d/ Staunton VA · ID T98460217871</div></div><div class="row-right"><div class="row-amount" style="color:#2dd4a0">-$201.95</div><span class="tag prov">Provisional</span></div></div>
+    <div style="margin-top:10px;font-weight:700;font-size:12px;color:#fff;">🧾 Gastos (2/2 OK = $120.99)</div>
+    <div class="row-item"><div><div class="row-title">15-Dic E-ZPass NY ($15.00) + 16-Dic Love's/Speedco #719 Cambio de Aceite ($105.99)</div><div class="row-sub">Recibos archivados en Drive · Próximo cambio aceite: 291,379 mi (faltan 14,339 mi desde 277,040 mi)</div></div><div class="row-right"><div class="row-amount" style="color:#a78bfa">-$120.99</div><span class="tag ok">2/2 OK</span></div></div>
+  </details>
     <details style="margin-bottom:10px;background:#181e1c;border:1px solid #232b29;border-radius:12px;padding:10px 12px;">
     <summary style="cursor:pointer;font-weight:800;color:#2dd4a0;font-size:14px;">Semana 50 (8–14 dic · Cerrada 100%) · Bruto $7,200.00 · Diésel -$1,269.01 · Neta $2,533.49</summary>
     <div style="margin-top:8px;font-size:12px;color:#9ca8a4;">3 cargas ($7,200.00 · 3/3 POD OK · 3/3 Pagadas OTR VALT1-79/80/81 · Driver Daniel 25% -$1,800 [descontar $97 ticket Mesquite = $1,703 neto] · Henry -$504 · Fact. -$230.40) + 7/7 diésel liq. ($1,269.01 · 306.166 gal · TA Hudson 14-Dic en Sem 51) + 9 gastos ($863.10 OK)</div>
@@ -921,7 +846,7 @@
     let oilBase = savedBase;
     let oilTarget = oilBase + 15000;
 
-    const DEFAULT_ODO = 276379;
+    const DEFAULT_ODO = 277040;
     let savedOdo = parseInt(safeGet("valtrix_current_odo") || "0", 10);
     if (isNaN(savedOdo) || savedOdo < DEFAULT_ODO) {
       savedOdo = DEFAULT_ODO;
@@ -930,31 +855,60 @@
     let currentOdo = savedOdo;
 
     const WEEKS = {
+      52: {
+        num: 52,
+        shortSub: "22–28 dic · Abierta",
+        longDates: "Martes 22 dic → Lunes 28 dic 2026 · Abierta (Driver Daniel 25% · Truck 001 GMT421 · En Manchester, NH tras entregar Ryan #6683253 · Aceite OK 277,040 mi · Revisar Warn Engine* / Throttle)",
+        netLabel: "NETA EN CURSO SEMANA 52 (ABIERTA)",
+        caption: "0 cargas · $0.00 bruto · Cualquier carga recogida hoy lunes 21-Dic entra en Semana 52",
+        driverName: "Daniel",
+        driverPct: 25,
+        orlandoExtra: "Conductor activo (25%) · Truck 001 (GMT421)",
+        henryTitle: "Henry Abbets (7%)",
+        henrySub: "Glitch Free Dispatch · 7% sobre cargas despachadas",
+        dieselTitle: "Diésel (0.000 gal · 0 recargas)",
+        dieselSub: "Sin recargas registradas en Semana 52 aún",
+        otherSub: "0 gastos operativos registrados en Semana 52",
+        gross: 0.00,
+        orlando: 0.00,
+        henry: 0.00,
+        factoring: 0.00,
+        diesel: 0.00,
+        gallons: 0.000,
+        other: 0.00,
+        net: 0.00,
+        rpmText: "",
+        loadsNote: "Semana 52 recién abierta (Mar 22 Dic – Lun 28 Dic 2026). Daniel quedó vacío hoy en Manchester, NH; cualquier nueva carga recogida hoy lunes entra aquí.",
+        dieselDesc: "0 recargas registradas en Semana 52 aún ($0.00 · 0.000 gal).",
+        loads: [],
+        expenses: [],
+        fuels: []
+      },
       51: {
         num: 51,
-        shortSub: "15–21 dic · Abierta",
-        longDates: "Martes 15 dic → Lunes 21 dic 2026 · Abierta (Driver Daniel 25% · 3 Cargas: 2/3 Pagadas OTR VALT1-82 + 1 Ryan #6683253 [Falta POD · ⚠️ Tracking] · $7,700 · Diésel neto $973.43 [5 rec. - Refund $481.94] · 2 Gastos $120.99 · Aceite OK 276,379 mi)",
-        netLabel: "NETA PROVISIONAL SEMANA 51 (DIÉSEL NETO $973.43 + $120.99 GASTOS)",
-        caption: "3 cargas ($7,700.00 · 2/3 pagadas OTR VALT1-82 + Ryan #6683253 por recorrer 2,007 mi) + diésel neto ($973.43: 5 recargas - Refund $481.94) + 2 gastos ($120.99 OK)",
+        shortSub: "15–21 dic · Cerrando",
+        longDates: "Martes 15 dic → Lunes 21 dic 2026 · Cerrando (Driver Daniel 25% · 3/3 Entregadas · 3/3 POD OK · 2/3 Pagadas OTR VALT1-82 · Pend. OTR Ryan #6683253 · Diésel $1,566.94 [⚠️ Circle K $1.00 prov.] · 2 Gastos $120.99 · Odo 277,040 mi)",
+        netLabel: "NETA PROVISIONAL SEMANA 51 (3/3 POD OK · PEND. OTR RYAN Y 3 DIÉSEL)",
+        caption: "3 cargas entregadas ($7,700.00 · 3/3 POD OK · 2/3 pag. OTR VALT1-82) + diésel neto ($1,566.94: 9 rec. - Refund $481.94 · ⚠️ Circle K $1.00) + 2 gastos ($120.99 OK)",
         driverName: "Daniel",
         driverPct: 25,
         orlandoExtra: "Conductor activo (25%) · Truck 001 (GMT421)",
         henryTitle: "Henry Abbets (7% TQL + Armstrong + Ryan)",
         henrySub: "7% sobre $7,700.00 (Glitch Free Dispatch · TQL #39599899 -$168 + Armstrong #4933968-1 -$98 + Ryan #6683253 -$273)",
-        dieselTitle: "Diésel (146.782 gal liq. · 5 recargas - 1 refund)",
-        dieselSub: "Mudflap neto $973.43: 3 liq. $568.35 (146.782 gal · $3.87/gal · ahorro $91.27) + Woody's $692.26 - Refund $481.94 (= $210.32 neto) + Allsup's Coleman TX $194.76 prov. · Falta diésel ruta TX→NH (~2,007 mi)",
+        dieselTitle: "Diésel (285.556 gal liq. · 9 recargas - 1 refund)",
+        dieselSub: "Mudflap neto $1,566.94: 6 liq. $1,153.67 (285.556 gal · $4.04/gal · ahorro $118.74) + 3 pend. $895.21 (Woody's $692.26 + ⚠️ Circle K Staunton VA $1.00 + Diesel Express CT $201.95) - Refund $481.94 · 3,135 mi entre estaciones",
         otherSub: "2/2 recibos OK ($120.99: E-ZPass NY $15.00 + Love's/Speedco #719 mano de obra cambio aceite $105.99)",
         gross: 7700.00,
         orlando: 1925.00,
         henry: 539.00,
         factoring: 246.40,
-        diesel: 973.43,
-        gallons: 146.782,
+        diesel: 1566.94,
+        gallons: 285.556,
         other: 120.99,
-        net: 3895.18,
-        rpmText: "$2.32/mi cargada (3,312 mi) · $2.18/mi total con vacías (3,532 mi) · $0.28/mi diésel actual (falta ruta TX→NH) · $1.10/mi libre prov.",
-        loadsNote: "3 cargas en Sem 51 ($7,700.00 · 2/3 POD OK y pagadas OTR VALT1-82 [$3,671.50 neto 17-Dic] · 1 programada pendiente de POD · 3,532 mi GMaps = 220 vac. + 3,312 carg.): TQL PO #39599899 y Armstrong #4933968-1 pagadas · Ryan #6683253 programada Abilene TX → Manchester NH · ⚠️ Alerta Trucker Tools (17-Dic 18:33): Tracking Interrupted en Ryan #6683253 (reactivar Location = Always para evitar hold -$100).",
-        dieselDesc: "5 recargas - 1 reembolso Mudflap en Sem 51 ($973.43 neto: 3 liquidadas $568.35 / 146.782 gal / prom. $3.87/gal / ahorro $91.27 + 2 pendientes $887.02 - Refund $481.94 [deja Woody's en $210.32 neto] · ~1,456 mi reales entre estaciones). ⚠️ Falta el diésel del viaje Abilene TX → Manchester NH (2,007 mi ≈ $980–$1,060 est.).",
+        net: 3301.67,
+        rpmText: "$2.32/mi cargada (3,312 mi) · $2.18/mi total con vacías (3,532 mi) · $0.44/mi diésel prov. (~$0.50/mi al liquidar Circle K) · $0.93/mi libre prov.",
+        loadsNote: "3/3 cargas entregadas en Sem 51 ($7,700.00 · 3/3 POD OK archivados · 2/3 pagadas OTR VALT1-82 [$3,671.50 neto] · 1/3 pendiente subir a OTR: Ryan #6683253 · 3,532 mi GMaps = 220 vac. + 3,312 carg.).",
+        dieselDesc: "9 recargas - 1 reembolso Mudflap en Sem 51 ($1,566.94 neto: 6 liquidadas $1,153.67 / 285.556 gal / prom. $4.04/gal / ahorro $118.74 + 3 pendientes $895.21 - Refund $481.94 · 3,135 mi GMaps entre estaciones). ⚠️ OJO: Circle K #2723713 (Staunton, VA) está en $1.00 de preautorización y subirá ~$200–$225 al liquidar (neta real estimada ~$3,075–$3,100).",
         loads: [
           {
             title: "TQL — PO #39599899 (Hudson, WI → Killeen, TX)",
@@ -972,10 +926,10 @@
           },
           {
             title: "Ryan Transportation — Load #6683253 (Abilene, TX → Manchester, NH)",
-            sub: "BOL #2026278 · PU 18-Dic 08:00 Veolia (617 FM 2404, Abilene TX · Pedro Perez 917-371-0487, llamar antes) → DEL 21-Dic 09:00–14:00 JS (1 Sundial Ave, Manchester NH · 603-666-6606 x0, unmanned facility, llamar antes) · 7 pcs / 5,000 lbs · Liftgate + pallet jack + driver assist · FOTOS OBLIGATORIAS de cada pieza amarrada a la pared aprobadas por Ethan Offutt (eoffutt@ryanrts.com / 913-934-5144) antes de salir · ⚠️ ALERTA Trucker Tools 17-Dic 18:33: Tracking Interrupted (confirmar Location = Always con Daniel para evitar hold -$100) · 180 vac. + 2,007 carg. = 2,187 mi GMaps ($1.94/mi carg. · $1.78/mi tot. · $1.16/mi libre ant. diésel) · Henry 7% (-$273) · Facturar a carrierbilling@ryantrans.com",
+            sub: "Entregada 21-Dic en RX Monitoring Services / JS (1 Sundial Ave Ste 117, Manchester NH) · POD BOL #2026278 y Packing Slip (172 cajas) firmados por Erik Kindseth y archivados en Drive · RateCon FINAL limpio $3,900.00 SIN Tracking Hold (21-Dic 09:49 ET) · Henry envió POD 09:44 ET · FALTA subir a OTR Capital / facturar a carrierbilling@ryantrans.com · 180 vac. + 2,007 carg. = 2,187 mi GMaps ($1.94/mi carg. · $1.78/mi tot.) · Henry 7% (-$273)",
             amount: 3900.00,
-            tag: "Programada · Falta POD",
-            podMissing: true
+            tag: "POD OK · Pend. OTR",
+            podMissing: false
           }
         ],
         expenses: [
@@ -1025,10 +979,10 @@
           },
           {
             title: "17-Dic 23:41 · Mudflap · Allsup's #2154 (Coleman, TX)",
-            sub: "Galones pendientes (Discount Pending · recarga previa al PU en Abilene TX, a 52 mi de Veolia) · +373 mi reales desde Centerville TX vía Crockett/Killeen/Troy (~1,456 mi acum. Sem 51) · 1501 N Neches St · ID T7797438528 · Tx t_ZJYr8GkWmgziwkdDwx5qjXyQ",
-            amount: 194.76,
-            tag: "Provisional",
-            ok: false
+            sub: "43.289 gal ($4.40/gal vs $4.50 retail · Ahorro $4.33 · bajó -$4.33 vs $194.76 prov.) · +224 mi dir. desde Centerville TX (+373 mi reales vía Crockett/Killeen/Troy) · 1501 N Neches St · ID T7797438528 · Tx t_ZJYr8GkWmgziwkdDwx5qjXyQ",
+            amount: 190.43,
+            tag: "Processed",
+            ok: true
           },
           {
             title: "18-Dic 01:56 · Mudflap · Ajuste / Refund (Preautorización Woody's)",
@@ -1036,6 +990,34 @@
             amount: -481.94,
             tag: "Refund OK",
             ok: true
+          },
+          {
+            title: "19-Dic 13:24 · Mudflap · TA Prescott #224 (Prescott, AR)",
+            sub: "48.325 gal ($4.27/gal vs $4.70 retail · Ahorro $20.78) · +407 mi desde Allsup's #2154 Coleman TX (406 mi d/ Abilene TX) · 1806 Hwy 371 West · ID T895983828359 · Tx t_vJorNj82vk7foY8bPW76OQa3",
+            amount: 206.30,
+            tag: "Processed",
+            ok: true
+          },
+          {
+            title: "19-Dic 23:32 · Mudflap · Speedway #45922 (Lebanon, TN)",
+            sub: "47.160 gal ($4.00/gal vs $4.05 retail · Ahorro $2.36 · ~9.9 mpg) · +466 mi desde TA Prescott #224 · 450 Highway 109 N · ID T614989782381 · Tx t_rbLkqKDBRRVSgYDdkBvOem9n",
+            amount: 188.59,
+            tag: "Processed",
+            ok: true
+          },
+          {
+            title: "20-Dic 17:00 · Mudflap · Circle K #2723713 (Staunton, VA)",
+            sub: "⚠️ Preautorización $1.00 (Discount Pending · subirá ~$200–$225 al liquidar tanque lleno) · +484 mi desde Speedway #45922 Lebanon TN · 313 Spring Field Ln · ID T59277685527 · Tx t_w3e1pYlWd54TGk7NnBXzmoj4",
+            amount: 1.00,
+            tag: "Provisional",
+            ok: false
+          },
+          {
+            title: "21-Dic 02:12 · Mudflap · Diesel Express (North Haven, CT)",
+            sub: "Galones pendientes (Discount Pending · a 167 mi de entrega Manchester NH) · +471 mi desde Circle K #2723713 Staunton VA (3,135 mi acum. Sem 51) · 11 Universal Dr · ID T98460217871 · Tx t_qn6D3XpxbDPS6pPjZWoy94LE",
+            amount: 201.95,
+            tag: "Provisional",
+            ok: false
           }
         ]
       },
@@ -1758,7 +1740,7 @@
       }
     };
 
-    let activeWeek = 51;
+    let activeWeek = 52;
 
     function fmt(n) {
       return "$" + Number(n).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -1778,7 +1760,7 @@
       document.getElementById("oilFill").style.width = pct.toFixed(1) + "%";
     }
 
-    const WEEK_ORDER = [51, 50, 49, 48, 47, 46, 45, 44, 43, 42, 41, 40];
+    const WEEK_ORDER = [52, 51, 50, 49, 48, 47, 46, 45, 44, 43, 42, 41, 40];
 
     function renderMatrix() {
       const order = WEEK_ORDER;
@@ -1794,7 +1776,7 @@
         totGas += d.other;
         totNet += d.net;
 
-        const badge = w === 51 ? '🟢' : ((w === 50 || w === 49) ? '✅' : '');
+        const badge = w === 52 ? '🟢' : (w === 51 ? '🟡' : ((w === 50 || w === 49) ? '✅' : ''));
         return `
           <tr class="${w === activeWeek ? 'active-row' : ''}" onclick="selectWeek(${w})" style="cursor:pointer;">
             <td>Sem ${w} ${badge}</td>
