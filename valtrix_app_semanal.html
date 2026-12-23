@@ -528,7 +528,7 @@
 
   <div class="status-pill">
     <span class="status-dot"></span>
-    <span>En vivo · 22 dic 2026 · Sem 52 EN CURSO (2 cargas $2,700 · VT/MA→MI 899 mi EE. UU. · $3.31/mi carg. · Neta ant. diésel $1,749.60 · 2/2 POD pend.) · Sem 51 CERRADA 100% (3/3 OTR · 9/9 diésel $1,693.87 · Neta $3,174.74) · Odo 277,040 mi (⚠️ Warn Engine*/Throttle)</span>
+    <span>En vivo · 23 dic 2026 · Sem 52 EN CURSO (2/2 entregadas y POD OK · $2,700 · Pend. OTR · Diésel $400.82 [1 pend.] · Neta $1,348.78 · Daniel vacío en Clinton Twp/Detroit MI) · Sem 51 CERRADA 100% ($3,174.74) · Odo 277,040 mi (⚠️ Warn Engine*/Throttle)</span>
   </div>
 
   <!-- Grid de Semanas 52 a 40 -->
@@ -556,16 +556,16 @@
   <div class="hero-card">
     <div class="hero-glow"></div>
     <div class="hero-kicker" id="heroKicker">SEMANA 52 — PANEL PARA BRYAN Y KAREN</div>
-    <div class="hero-dates" id="heroDates">Martes 22 dic → Lunes 28 dic 2026 · En curso (Driver Daniel 25% · Truck 001 GMT421 · 2 cargas co-load VT/MA→MI $2,700 · 899 mi EE. UU. · 2/2 POD pend. · ⚠️ Orden paradas por sello RXO)</div>
+    <div class="hero-dates" id="heroDates">Martes 22 dic → Lunes 28 dic 2026 · En curso (Driver Daniel 25% · Truck 001 GMT421 · 2/2 Entregadas y POD OK · Pend. subir a OTR · Diésel $400.82 [1 pend.] · Vacío en Clinton Twp/Detroit, MI)</div>
 
     <div class="hero-center">
-      <div class="hero-net-label" id="heroNetLabel">NETA EN CURSO SEMANA 52 (ANTES DE DIÉSEL · 2 CARGAS)</div>
-      <div class="hero-net-val" id="heroNetVal">$1,749<span class="cents">.60</span></div>
-      <div class="hero-net-caption" id="heroNetCaption">2 cargas en curso ($2,700.00 bruto · 0/2 POD · 899 mi GMaps EE. UU. = 83 vac. + 816 carg.) · $0.00 diésel aún</div>
+      <div class="hero-net-label" id="heroNetLabel">NETA EN CURSO SEMANA 52 (2/2 POD OK · PEND. OTR · 1 DIÉSEL PEND.)</div>
+      <div class="hero-net-val" id="heroNetVal">$1,348<span class="cents">.78</span></div>
+      <div class="hero-net-caption" id="heroNetCaption">2 cargas entregadas ($2,700.00 · 2/2 POD OK · pend. OTR · 899 mi EE. UU.) + 2 diésel ($400.82: 1 liq. + 1 pend.) · $0 gastos</div>
     </div>
 
     <div class="rpm-banner" id="rpmBanner" style="display:flex;">
-      <div class="rpm-left" id="rpmBannerText">A cómo sale la milla: $3.31/mi cargada (816 mi) · $3.00/mi total con vacías (899 mi EE. UU.) · $1.95/mi libre antes de diésel</div>
+      <div class="rpm-left" id="rpmBannerText">A cómo sale la milla: $3.31/mi cargada (816 mi) · $3.00/mi total con vacías (899 mi EE. UU.) · $0.45/mi diésel · $1.50/mi libre Valtrix</div>
     </div>
 
     <div class="kpi-grid">
@@ -575,11 +575,11 @@
       </div>
       <div class="kpi-box">
         <div class="k">DIÉSEL</div>
-        <div class="v" id="kpiDiesel">$0.00</div>
+        <div class="v" id="kpiDiesel">$400.82</div>
       </div>
       <div class="kpi-box">
         <div class="k">GALONES</div>
-        <div class="v" id="kpiGal">0.000 gal</div>
+        <div class="v" id="kpiGal">44.501 gal</div>
       </div>
       <div class="kpi-box">
         <div class="k">GASTOS SEM.</div>
@@ -587,7 +587,7 @@
       </div>
     </div>
 
-    <div class="split-bar" id="splitBar"><div class="split-seg" style="width:25%;background:var(--teal-conductor)"></div><div class="split-seg" style="width:7%;background:var(--amber-dispatcher)"></div><div class="split-seg" style="width:3.2%;background:var(--coral-factoring)"></div><div class="split-seg" style="width:0%;background:var(--gray-diesel)"></div><div class="split-seg" style="width:64.8%;background:#ffffff"></div></div>
+    <div class="split-bar" id="splitBar"><div class="split-seg" style="width:25%;background:var(--teal-conductor)"></div><div class="split-seg" style="width:7%;background:var(--amber-dispatcher)"></div><div class="split-seg" style="width:3.2%;background:var(--coral-factoring)"></div><div class="split-seg" style="width:14.845%;background:var(--gray-diesel)"></div><div class="split-seg" style="width:49.955%;background:#ffffff"></div></div>
     <div class="legend" id="splitLegend"><div class="legend-item"><span class="dot" style="background:var(--teal-conductor)"></span>Conductor 25%</div><div class="legend-item"><span class="dot" style="background:var(--amber-dispatcher)"></span>Dispatcher 7%</div><div class="legend-item"><span class="dot" style="background:var(--coral-factoring)"></span>Factoring 3.2%</div><div class="legend-item"><span class="dot" style="background:var(--gray-diesel)"></span>Diésel</div><div class="legend-item"><span class="dot" style="background:#ffffff"></span>Neta</div></div>
   </div>
 
@@ -614,7 +614,7 @@
             <th>Neta Valtrix</th>
           </tr>
         </thead>
-        <tbody id="matrixBody"><tr class="active-row" onclick="selectWeek(52)" style="cursor:pointer;"><td>Sem 52 🟢</td><td>$2,700.00</td><td style="color:var(--teal-conductor)">-$675.00</td><td style="color:var(--amber-dispatcher)">-$189.00</td><td style="color:var(--coral-factoring)">-$86.40</td><td style="color:var(--gray-diesel)">-$0.00</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$1,749.60</td></tr>
+        <tbody id="matrixBody"><tr class="active-row" onclick="selectWeek(52)" style="cursor:pointer;"><td>Sem 52 🟢</td><td>$2,700.00</td><td style="color:var(--teal-conductor)">-$675.00</td><td style="color:var(--amber-dispatcher)">-$189.00</td><td style="color:var(--coral-factoring)">-$86.40</td><td style="color:var(--gray-diesel)">-$400.82</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$1,348.78</td></tr>
 <tr class="" onclick="selectWeek(51)" style="cursor:pointer;"><td>Sem 51 ✅</td><td>$7,700.00</td><td style="color:var(--teal-conductor)">-$1,925.00</td><td style="color:var(--amber-dispatcher)">-$539.00</td><td style="color:var(--coral-factoring)">-$246.40</td><td style="color:var(--gray-diesel)">-$1,693.87</td><td style="color:var(--purple-gastos)">-$120.99</td><td style="color:#2dd4a0;font-weight:800;">$3,174.74</td></tr>
 <tr class="" onclick="selectWeek(50)" style="cursor:pointer;"><td>Sem 50 ✅</td><td>$7,200.00</td><td style="color:var(--teal-conductor)">-$1,800.00</td><td style="color:var(--amber-dispatcher)">-$504.00</td><td style="color:var(--coral-factoring)">-$230.40</td><td style="color:var(--gray-diesel)">-$1,269.01</td><td style="color:var(--purple-gastos)">-$863.10</td><td style="color:#2dd4a0;font-weight:800;">$2,533.49</td></tr>
 <tr class="" onclick="selectWeek(49)" style="cursor:pointer;"><td>Sem 49 ✅</td><td>$9,290.00</td><td style="color:var(--teal-conductor)">-$2,250.00</td><td style="color:var(--amber-dispatcher)">-$245.00</td><td style="color:var(--coral-factoring)">-$297.28</td><td style="color:var(--gray-diesel)">-$1,943.33</td><td style="color:var(--purple-gastos)">-$193.05</td><td style="color:#2dd4a0;font-weight:800;">$4,361.34</td></tr>
@@ -627,7 +627,7 @@
 <tr class="" onclick="selectWeek(42)" style="cursor:pointer;"><td>Sem 42 </td><td>$4,489.62</td><td style="color:var(--teal-conductor)">-$962.00</td><td style="color:var(--amber-dispatcher)">-$259.00</td><td style="color:var(--coral-factoring)">-$134.56</td><td style="color:var(--gray-diesel)">-$1,327.19</td><td style="color:var(--purple-gastos)">-$284.62</td><td style="color:#2dd4a0;font-weight:800;">$1,522.25</td></tr>
 <tr class="" onclick="selectWeek(41)" style="cursor:pointer;"><td>Sem 41 </td><td>$9,040.00</td><td style="color:var(--teal-conductor)">-$2,314.00</td><td style="color:var(--amber-dispatcher)">-$357.00</td><td style="color:var(--coral-factoring)">-$289.28</td><td style="color:var(--gray-diesel)">-$2,302.22</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$3,777.50</td></tr>
 <tr class="" onclick="selectWeek(40)" style="cursor:pointer;"><td>Sem 40 </td><td>$8,700.00</td><td style="color:var(--teal-conductor)">-$2,262.00</td><td style="color:var(--amber-dispatcher)">-$609.00</td><td style="color:var(--coral-factoring)">-$278.40</td><td style="color:var(--gray-diesel)">-$1,932.39</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$3,618.21</td></tr>
-<tr class="total-row"><td>TOTAL (13 Sem)</td><td>$81,419.62</td><td>-$20,388.50</td><td>-$4,924.50</td><td>-$2,597.92</td><td>-$20,301.45</td><td>-$2,021.82</td><td style="color:#2dd4a0;">$31,185.43</td></tr></tbody>
+<tr class="total-row"><td>TOTAL (13 Sem)</td><td>$81,419.62</td><td>-$20,388.50</td><td>-$4,924.50</td><td>-$2,597.92</td><td>-$20,702.27</td><td>-$2,021.82</td><td style="color:#2dd4a0;">$30,784.61</td></tr></tbody>
       </table>
     </div>
   </div>
@@ -697,7 +697,7 @@
     <div class="section-desc">Regla general: 25% Daniel (Sem 47+, Reckart s/ base $2,200 · $0 sobre $290 extra) / 26% Orlando (histórico) y 7% Henry sobre cargas despachadas por él (Reckart $2,200 base + GlobalTranz $1,300 en Sem 49); 3.2% factoring sobre el bruto total.</div>
     <div id="breakdownList">
         <div class="row-item">
-          <div><div class="row-title">Ingreso Bruto</div><div class="row-sub">A cómo sale la milla: $3.31/mi cargada (816 mi) · $3.00/mi total con vacías (899 mi EE. UU.) · $1.95/mi libre antes de diésel</div></div>
+          <div><div class="row-title">Ingreso Bruto</div><div class="row-sub">A cómo sale la milla: $3.31/mi cargada (816 mi) · $3.00/mi total con vacías (899 mi EE. UU.) · $0.45/mi diésel · $1.50/mi libre Valtrix</div></div>
           <div class="row-right"><div class="row-amount">$2,700.00</div></div>
         </div>
         <div class="row-item">
@@ -713,8 +713,8 @@
           <div class="row-right"><div class="row-amount" style="color:var(--coral-factoring)">-$86.40</div></div>
         </div>
         <div class="row-item">
-          <div><div class="row-title">Diésel (0.000 gal · 0 recargas)</div><div class="row-sub">Sin recargas registradas en Semana 52 aún</div></div>
-          <div class="row-right"><div class="row-amount" style="color:var(--gray-diesel)">-$0.00</div></div>
+          <div><div class="row-title">Diésel (44.501 gal liq. · 2 recargas: 1 liq., 1 pend.)</div><div class="row-sub">Mudflap $400.82: Speedway Albany NY $203.10 (44.501 gal · $4.56/gal · ahorro $46.06) + TA Kingsville OH $197.72 (Pending) · 553 mi entre estaciones</div></div>
+          <div class="row-right"><div class="row-amount" style="color:var(--gray-diesel)">-$400.82</div></div>
         </div>
         <div class="row-item">
           <div><div class="row-title">Gastos por Semana (Agente 4)</div><div class="row-sub">0 gastos operativos registrados en Semana 52</div></div>
@@ -722,7 +722,7 @@
         </div>
         <div class="row-item">
           <div><div class="row-title" style="color:#2dd4a0;font-size:17px;">NETO VALTRIX</div></div>
-          <div class="row-right"><div class="row-amount" style="color:#2dd4a0;font-size:20px;">$1,749.60</div></div>
+          <div class="row-right"><div class="row-amount" style="color:#2dd4a0;font-size:20px;">$1,348.78</div></div>
         </div>
       </div>
   </div>
@@ -733,26 +733,26 @@
       <div class="section-title">📦 Cargas de la semana</div>
       <span style="font-weight:800;color:#2dd4a0;" id="loadsHeaderCount">2 cargas</span>
     </div>
-    <div class="section-desc" id="loadsDesc">2 cargas co-load en curso en Sem 52 ($2,700.00 bruto · 0/2 POD · 899 mi GMaps 100% EE. UU. = 83 vac. + 816 carg. · ruta sin cruzar Canadá). ⚠️ ORDEN PARADAS por sello RXO: PU Brattleboro VT → PU Springfield MA (ponen sello) → DEL MGM Detroit MI (rompen sello) → DEL Clinton Twp MI (POD ≤20 min).<div style="margin-top:8px;padding:10px 12px;border-radius:12px;background:rgba(235,87,87,0.14);border:1px solid rgba(235,87,87,0.45);color:#fca5a5;font-size:12.5px;"><b>⚠️ Recordatorio BOL Final de Entrega:</b> Faltan 2 (L&amp;M Transportation, RXO) por subir firmados al entregar.</div></div>
+    <div class="section-desc" id="loadsDesc">2/2 cargas entregadas y 2/2 POD firmados archivados en Drive ($2,700.00 bruto · 899 mi GMaps 100% EE. UU. = 83 vac. + 816 carg.). Pendiente subir ambas a OTR Capital (corte navideño Jue 24-Dic 10 AM EST).</div>
     <div id="loadsList">
           <div class="row-item">
             <div>
               <div class="row-title">L&amp;M Transportation — Load #674396L (Brattleboro, VT → Clinton Township, MI)</div>
-              <div class="row-sub">PU 22-Dic FCFS 8AM–2PM Symbotic (47 Old Ferry Rd, Ref SYM2011637, 1 PLT FAK) → DEL 23-Dic FCFS 8AM–12PM Freer Tool &amp; Supply (44675 Morley Dr) · Base $1,200 + Tracking $50 + POD 20 min $50 · Firmado por Henry Abbets (11:52 ET) · Corregida a Truck 001 · Foto carga antes de salir, tracking y POD ≤20 min tras entrega · 83 vac. + 63 PU1→PU2 + 30 DEL1→DEL2 = 176 mi GMaps · Henry 7% (-$91)</div>
+              <div class="row-sub">Entregada 23-Dic en Freer Tool &amp; Supply (Clinton Twp, MI) · POD firmado por Jim Harder (12.23 · Seal #832042 · 1 PLT Robotic Parts, 1,115 lbs) · Enviado por Henry 11:07 ET y confirmado por Paulyn Jose (L&amp;M) 11:10 ET · Archivado en Drive · PENDIENTE subir a OTR Capital · Base $1,200 + Tracking $50 + POD $50 · 176 mi GMaps · Henry 7% (-$91)</div>
             </div>
             <div class="row-right">
               <div class="row-amount">$1,300.00</div>
-              <span class="tag miss">En curso · Falta POD</span>
+              <span class="tag ok">POD OK · Pend. OTR</span>
             </div>
           </div>
           <div class="row-item">
             <div>
               <div class="row-title">RXO — Load #25066627 / LZ25066627 (Co-Load · Springfield, MA → Detroit, MI)</div>
-              <div class="row-sub">PU 22-Dic 07:00–15:00 MGM Springfield (One MGM Way, Ref BM C11393200, 1 PLT / 517 lbs, 40×48×60, DO NOT STACK) → DEL 23-Dic 07:00–15:00 MGM Detroit (1777 3rd Ave) · eSignature Karen 22-Dic 10:54 ET · Henry 7% confirmado (-$98) · 723 mi GMaps 100% EE. UU. (I-90/I-80/Toledo; 629 mi cruza Canadá, NO usar) · ⚠️ Sello roto = no pago · foto sello c/24h ($500) · auto-tracking c/30m ($250) · NO side loading ($50) · docs 48h ($150)</div>
+              <div class="row-sub">Entregada 23-Dic en MGM Detroit (1777 3rd Ave, Detroit, MI) · POD BOL #C11393200 firmado (12/23/26 · 1 PLT, 517 lbs) · Enviado por Henry 09:51 ET · Archivado en Drive · PENDIENTE subir a OTR Capital · 723 mi GMaps 100% EE. UU. (I-90/I-80/Toledo) · Henry 7% (-$98)</div>
             </div>
             <div class="row-right">
               <div class="row-amount">$1,400.00</div>
-              <span class="tag miss">En curso · Falta POD</span>
+              <span class="tag ok">POD OK · Pend. OTR</span>
             </div>
           </div>
         </div>
@@ -762,13 +762,29 @@
   <div class="section-card">
     <div class="section-header">
       <div class="section-title">⛽ Diésel (Mudflap + Efectivo)</div>
-      <span style="font-weight:800;color:#2dd4a0;" id="dieselHeaderAmt">$0.00</span>
+      <span style="font-weight:800;color:#2dd4a0;" id="dieselHeaderAmt">$400.82</span>
     </div>
-    <div class="section-desc" id="dieselDesc">0 recargas registradas en Semana 52 aún ($0.00 · 0.000 gal).</div>
+    <div class="section-desc" id="dieselDesc">2 recargas Mudflap en Sem 52 ($400.82: 1 Processed $203.10 / 44.501 gal / $4.56/gal / ahorro $46.06 + 1 Discount Pending $197.72 · 553 mi GMaps entre estaciones desde North Haven CT).</div>
     <div id="dieselList">
-          <div class="empty-state">
-            <b>$0.00 en Diésel registrado en Semana 52 aún.</b><br/>
-            Los recibos de Greenlane y Mudflap que entren a <b>valtrixtransport@gmail.com</b> se archivarán aquí automáticamente.
+          <div class="row-item">
+            <div>
+              <div class="row-title">22-Dic 17:07 · Mudflap · Speedway #47394 (Albany, NY)</div>
+              <div class="row-sub">44.501 gal ($4.56/gal vs $5.60 retail · Ahorro $46.06) · +144 mi desde Diesel Express North Haven CT (Sem 51, I-91/I-90) · 351 Southern Blvd · ID T677973467151 · Tx t_d9ylNA0WLoVHQozV82X3GrVO</div>
+            </div>
+            <div class="row-right">
+              <div class="row-amount" style="color:#2dd4a0">-$203.10</div>
+              <span class="tag ok">Processed</span>
+            </div>
+          </div>
+          <div class="row-item">
+            <div>
+              <div class="row-title">23-Dic 00:58 · Mudflap · TA Kingsville #29 (Kingsville, OH)</div>
+              <div class="row-sub">Galones pendientes (Discount Pending · monto provisional) · +409 mi desde Speedway #47394 Albany NY (I-90 W · 553 mi acum. Sem 52) · 5551 St Rt 193 · ID T514965623172 · Tx t_Xjnl95qBZNET1degbBGz0ObR</div>
+            </div>
+            <div class="row-right">
+              <div class="row-amount" style="color:#2dd4a0">-$197.72</div>
+              <span class="tag prov">Provisional</span>
+            </div>
           </div>
         </div>
   </div>
@@ -873,46 +889,61 @@
       52: {
         num: 52,
         shortSub: "22–28 dic · En curso",
-        longDates: "Martes 22 dic → Lunes 28 dic 2026 · En curso (Driver Daniel 25% · Truck 001 GMT421 · 2 cargas co-load VT/MA→MI $2,700 · 899 mi EE. UU. · 2/2 POD pend. · ⚠️ Orden paradas por sello RXO)",
-        netLabel: "NETA EN CURSO SEMANA 52 (ANTES DE DIÉSEL · 2 CARGAS)",
-        caption: "2 cargas en curso ($2,700.00 bruto · 0/2 POD · 899 mi GMaps EE. UU. = 83 vac. + 816 carg.) · $0.00 diésel aún",
+        longDates: "Martes 22 dic → Lunes 28 dic 2026 · En curso (Driver Daniel 25% · Truck 001 GMT421 · 2/2 Entregadas y POD OK · Pend. subir a OTR · Diésel $400.82 [1 pend.] · Vacío en Clinton Twp/Detroit, MI)",
+        netLabel: "NETA EN CURSO SEMANA 52 (2/2 POD OK · PEND. OTR · 1 DIÉSEL PEND.)",
+        caption: "2 cargas entregadas ($2,700.00 · 2/2 POD OK · pend. OTR · 899 mi EE. UU.) + 2 diésel ($400.82: 1 liq. + 1 pend.) · $0 gastos",
         driverName: "Daniel",
         driverPct: 25,
         orlandoExtra: "Conductor activo (25% regla gral. s/ $2,700.00) · Truck 001 (GMT421)",
         henryTitle: "Henry Abbets (7%)",
         henrySub: "Glitch Free Dispatch · 7% sobre $2,700.00 (L&M #674396L -$91 + RXO #25066627 -$98)",
-        dieselTitle: "Diésel (0.000 gal · 0 recargas)",
-        dieselSub: "Sin recargas registradas en Semana 52 aún",
+        dieselTitle: "Diésel (44.501 gal liq. · 2 recargas: 1 liq., 1 pend.)",
+        dieselSub: "Mudflap $400.82: Speedway Albany NY $203.10 (44.501 gal · $4.56/gal · ahorro $46.06) + TA Kingsville OH $197.72 (Pending) · 553 mi entre estaciones",
         otherSub: "0 gastos operativos registrados en Semana 52",
         gross: 2700.00,
         orlando: 675.00,
         henry: 189.00,
         factoring: 86.40,
-        diesel: 0.00,
-        gallons: 0.000,
+        diesel: 400.82,
+        gallons: 44.501,
         other: 0.00,
-        net: 1749.60,
-        rpmText: "$3.31/mi cargada (816 mi) · $3.00/mi total con vacías (899 mi EE. UU.) · $1.95/mi libre antes de diésel",
-        loadsNote: "2 cargas co-load en curso en Sem 52 ($2,700.00 bruto · 0/2 POD · 899 mi GMaps 100% EE. UU. = 83 vac. + 816 carg. · ruta sin cruzar Canadá). ⚠️ ORDEN PARADAS por sello RXO: PU Brattleboro VT → PU Springfield MA (ponen sello) → DEL MGM Detroit MI (rompen sello) → DEL Clinton Twp MI (POD ≤20 min).",
-        dieselDesc: "0 recargas registradas en Semana 52 aún ($0.00 · 0.000 gal).",
+        net: 1348.78,
+        rpmText: "$3.31/mi cargada (816 mi) · $3.00/mi total con vacías (899 mi EE. UU.) · $0.45/mi diésel · $1.50/mi libre Valtrix",
+        loadsNote: "2/2 cargas entregadas y 2/2 POD firmados archivados en Drive ($2,700.00 bruto · 899 mi GMaps 100% EE. UU. = 83 vac. + 816 carg.). Pendiente subir ambas a OTR Capital (corte navideño Jue 24-Dic 10 AM EST).",
+        dieselDesc: "2 recargas Mudflap en Sem 52 ($400.82: 1 Processed $203.10 / 44.501 gal / $4.56/gal / ahorro $46.06 + 1 Discount Pending $197.72 · 553 mi GMaps entre estaciones desde North Haven CT).",
         loads: [
           {
             title: "L&M Transportation — Load #674396L (Brattleboro, VT → Clinton Township, MI)",
-            sub: "PU 22-Dic FCFS 8AM–2PM Symbotic (47 Old Ferry Rd, Ref SYM2011637, 1 PLT FAK) → DEL 23-Dic FCFS 8AM–12PM Freer Tool & Supply (44675 Morley Dr) · Base $1,200 + Tracking $50 + POD 20 min $50 · Firmado por Henry Abbets (11:52 ET) · Corregida a Truck 001 · Foto carga antes de salir, tracking y POD ≤20 min tras entrega · 83 vac. + 63 PU1→PU2 + 30 DEL1→DEL2 = 176 mi GMaps · Henry 7% (-$91)",
+            sub: "Entregada 23-Dic en Freer Tool & Supply (Clinton Twp, MI) · POD firmado por Jim Harder (12.23 · Seal #832042 · 1 PLT Robotic Parts, 1,115 lbs) · Enviado por Henry 11:07 ET y confirmado por Paulyn Jose (L&M) 11:10 ET · Archivado en Drive · PENDIENTE subir a OTR Capital · Base $1,200 + Tracking $50 + POD $50 · 176 mi GMaps · Henry 7% (-$91)",
             amount: 1300.00,
-            tag: "En curso · Falta POD",
-            podMissing: true
+            tag: "POD OK · Pend. OTR",
+            podMissing: false
           },
           {
             title: "RXO — Load #25066627 / LZ25066627 (Co-Load · Springfield, MA → Detroit, MI)",
-            sub: "PU 22-Dic 07:00–15:00 MGM Springfield (One MGM Way, Ref BM C11393200, 1 PLT / 517 lbs, 40×48×60, DO NOT STACK) → DEL 23-Dic 07:00–15:00 MGM Detroit (1777 3rd Ave) · eSignature Karen 22-Dic 10:54 ET · Henry 7% confirmado (-$98) · 723 mi GMaps 100% EE. UU. (I-90/I-80/Toledo; 629 mi cruza Canadá, NO usar) · ⚠️ Sello roto = no pago · foto sello c/24h ($500) · auto-tracking c/30m ($250) · NO side loading ($50) · docs 48h ($150)",
+            sub: "Entregada 23-Dic en MGM Detroit (1777 3rd Ave, Detroit, MI) · POD BOL #C11393200 firmado (12/23/26 · 1 PLT, 517 lbs) · Enviado por Henry 09:51 ET · Archivado en Drive · PENDIENTE subir a OTR Capital · 723 mi GMaps 100% EE. UU. (I-90/I-80/Toledo) · Henry 7% (-$98)",
             amount: 1400.00,
-            tag: "En curso · Falta POD",
-            podMissing: true
+            tag: "POD OK · Pend. OTR",
+            podMissing: false
           }
         ],
         expenses: [],
-        fuels: []
+        fuels: [
+          {
+            title: "22-Dic 17:07 · Mudflap · Speedway #47394 (Albany, NY)",
+            sub: "44.501 gal ($4.56/gal vs $5.60 retail · Ahorro $46.06) · +144 mi desde Diesel Express North Haven CT (Sem 51, I-91/I-90) · 351 Southern Blvd · ID T677973467151 · Tx t_d9ylNA0WLoVHQozV82X3GrVO",
+            amount: 203.10,
+            tag: "Processed",
+            ok: true
+          },
+          {
+            title: "23-Dic 00:58 · Mudflap · TA Kingsville #29 (Kingsville, OH)",
+            sub: "Galones pendientes (Discount Pending · monto provisional) · +409 mi desde Speedway #47394 Albany NY (I-90 W · 553 mi acum. Sem 52) · 5551 St Rt 193 · ID T514965623172 · Tx t_Xjnl95qBZNET1degbBGz0ObR",
+            amount: 197.72,
+            tag: "Provisional",
+            ok: false
+          }
+        ]
       },
       51: {
         num: 51,
