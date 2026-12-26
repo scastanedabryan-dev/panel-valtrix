@@ -86,6 +86,45 @@
       flex-shrink: 0;
     }
 
+    .year-tabs {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .year-tab {
+      background: #121917;
+      border: 1px solid #26302d;
+      border-radius: 14px;
+      padding: 11px 12px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      color: #d5dfdc;
+    }
+    .year-tab .y-title {
+      font-size: 15px;
+      font-weight: 900;
+      display: block;
+      letter-spacing: 0.4px;
+    }
+    .year-tab .y-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 2px;
+      display: block;
+    }
+    .year-tab.active {
+      background: linear-gradient(135deg, #1d7a58 0%, #14533c 100%);
+      border-color: #2dd4a0;
+      color: #ffffff;
+      box-shadow: 0 0 14px rgba(45, 212, 160, 0.22);
+    }
+    .year-tab.active .y-sub {
+      color: #d1fae5;
+      font-weight: 600;
+    }
+
     .week-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -531,6 +570,12 @@
     <span>En vivo · 26 dic 2026 · Sem 52 EN CURSO (3/3 entregadas y POD OK · $5,700 · 2/3 Pagadas OTR VALT1-84 + NXT Point pend. OTR · Diésel $965.63 [4 liq., 1 pend.] · Neta $2,727.97 · Daniel vacío en Houston TX) · Sem 51 CERRADA 100% ($3,174.74) · Odo 277,040 mi (⚠️ Warn Engine*/Throttle)</span>
   </div>
 
+  <!-- Selector de Año (2026 / 2027) -->
+  <div class="year-tabs" id="yearTabs">
+    <button class="year-tab active" onclick="selectYear(2026)"><span class="y-title">📅 2026</span><span class="y-sub">Sem 40–52 · Cierra 28 dic</span></button>
+    <button class="year-tab" onclick="selectYear(2027)"><span class="y-title">🚀 2027</span><span class="y-sub">Sem 1 · Desde 29 dic</span></button>
+  </div>
+
   <!-- Grid de Semanas 52 a 40 -->
   <div class="week-grid" id="weekGrid"><button class="week-btn active" onclick="selectWeek(52)"><span class="w-title">Semana 52</span><span class="w-sub">22–28 dic · En curso</span></button>
 <button class="week-btn " onclick="selectWeek(51)"><span class="w-title">Semana 51</span><span class="w-sub">15–21 dic · Cerrada</span></button>
@@ -548,14 +593,14 @@
 
   <!-- Botón acceso rápido a la Matriz Consolidada -->
   <button class="matrix-toggle-btn" onclick="document.getElementById('matrixSection').scrollIntoView({behavior:'smooth'})">
-    <span>📋 Matriz / Resumen Histórico Valtrix (Sem 40 – 52)</span>
+    <span id="matrixToggleLabel">📋 Matriz / Resumen 2026 (Sem 40 – 52)</span>
     <span class="sub">Ver tabla ↓</span>
   </button>
 
   <!-- Tarjeta Hero Principal -->
   <div class="hero-card">
     <div class="hero-glow"></div>
-    <div class="hero-kicker" id="heroKicker">SEMANA 52 — PANEL PARA BRYAN Y KAREN</div>
+    <div class="hero-kicker" id="heroKicker">SEMANA 52 (2026) — PANEL PARA BRYAN Y KAREN</div>
     <div class="hero-dates" id="heroDates">Martes 22 dic → Lunes 28 dic 2026 · En curso (Driver Daniel 25% · Truck 001 GMT421 · 3/3 Entregadas y POD OK · 2/3 Pagadas OTR VALT1-84 · NXT Point pend. facturación/OTR · Diésel $965.63 [1 pend.] · Vacío en Houston, TX)</div>
 
     <div class="hero-center">
@@ -594,8 +639,8 @@
   <!-- MATRIZ MAESTRA VALTRIX (Resúmenes de todas las semanas en un solo lugar) -->
   <div class="matrix-card" id="matrixSection">
     <div class="section-header">
-      <div class="section-title">📋 Matriz Maestra Valtrix (Resúmenes)</div>
-      <span class="tag ok">Sem 40 a 52</span>
+      <div class="section-title" id="matrixTitle">📋 Matriz Maestra Valtrix 2026</div>
+      <span class="tag ok" id="matrixRangeTag">Sem 40 a 52</span>
     </div>
     <div class="section-desc">
       Toca cualquier fila para abrir el detalle completo de esa semana arriba.
@@ -627,7 +672,7 @@
 <tr class="" onclick="selectWeek(42)" style="cursor:pointer;"><td>Sem 42 </td><td>$4,489.62</td><td style="color:var(--teal-conductor)">-$962.00</td><td style="color:var(--amber-dispatcher)">-$259.00</td><td style="color:var(--coral-factoring)">-$134.56</td><td style="color:var(--gray-diesel)">-$1,327.19</td><td style="color:var(--purple-gastos)">-$284.62</td><td style="color:#2dd4a0;font-weight:800;">$1,522.25</td></tr>
 <tr class="" onclick="selectWeek(41)" style="cursor:pointer;"><td>Sem 41 </td><td>$9,040.00</td><td style="color:var(--teal-conductor)">-$2,314.00</td><td style="color:var(--amber-dispatcher)">-$357.00</td><td style="color:var(--coral-factoring)">-$289.28</td><td style="color:var(--gray-diesel)">-$2,302.22</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$3,777.50</td></tr>
 <tr class="" onclick="selectWeek(40)" style="cursor:pointer;"><td>Sem 40 </td><td>$8,700.00</td><td style="color:var(--teal-conductor)">-$2,262.00</td><td style="color:var(--amber-dispatcher)">-$609.00</td><td style="color:var(--coral-factoring)">-$278.40</td><td style="color:var(--gray-diesel)">-$1,932.39</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$3,618.21</td></tr>
-<tr class="total-row"><td>TOTAL (13 Sem)</td><td>$84,419.62</td><td>-$21,138.50</td><td>-$5,134.50</td><td>-$2,693.92</td><td>-$21,267.08</td><td>-$2,021.82</td><td style="color:#2dd4a0;">$32,163.80</td></tr></tbody>
+<tr class="total-row"><td>TOTAL 2026 (13 Sem)</td><td>$84,419.62</td><td>-$21,138.50</td><td>-$5,134.50</td><td>-$2,693.92</td><td>-$21,267.08</td><td>-$2,021.82</td><td style="color:#2dd4a0;">$32,163.80</td></tr></tbody>
       </table>
     </div>
   </div>
@@ -1862,6 +1907,59 @@
       }
     };
 
+    const WEEKS_2027 = {
+      1: {
+        num: 1,
+        year: 2027,
+        shortSub: "29 dic–4 ene · Próxima",
+        longDates: "Martes 29 dic 2026 → Lunes 4 ene 2027 · Apertura 2027 (Driver Daniel 25% · Truck 001 GMT421 · Opción A: movimientos fechados 29–31 dic llevan etiqueta [Fiscal 2026] para cierre IRS)",
+        netLabel: "NETA SEMANA 1 · 2027 (SIN MOVIMIENTOS AÚN)",
+        caption: "0 cargas · $0.00 diésel · $0.00 gastos · Ciclo martes 29 dic → lunes 4 ene (corte fiscal 31 dic etiquetado [Fiscal 2026])",
+        driverName: "Daniel",
+        driverPct: 25,
+        orlandoExtra: "Conductor activo (25%) · Truck 001 (GMT421)",
+        henryTitle: "Henry Abbets (7%)",
+        henrySub: "Glitch Free Dispatch · 7% sobre cargas despachadas",
+        dieselTitle: "Diésel (0.000 gal · 0 recargas)",
+        dieselSub: "Mudflap + 8TK (antes Greenlane) · Sin recargas aún",
+        otherSub: "0 gastos operativos registrados en Semana 1 (2027)",
+        gross: 0.00,
+        orlando: 0.00,
+        henry: 0.00,
+        factoring: 0.00,
+        diesel: 0.00,
+        gallons: 0.000,
+        other: 0.00,
+        net: 0.00,
+        rpmText: "",
+        loadsNote: "Semana 1 de 2027 lista (Mar 29 dic 2026 – Lun 4 ene 2027). Cualquier carga recogida el Lun 28 dic o a partir del Mar 29 dic entra aquí; los depósitos OTR, tanqueos o pagos fechados 29–31 dic llevarán etiqueta [Fiscal 2026] para el CPA.",
+        dieselDesc: "0 recargas registradas en Semana 1 (2027). Los tanqueos fechados 29–31 dic se etiquetarán [Fiscal 2026] para deducción IRS 2026.",
+        loads: [],
+        expenses: [],
+        fuels: []
+      }
+    };
+
+    const YEARS = {
+      2026: {
+        year: 2026,
+        title: "📅 2026",
+        sub: "Sem 40–52 · Cierra 28 dic",
+        badge: "Sem 40 a 52",
+        order: [52, 51, 50, 49, 48, 47, 46, 45, 44, 43, 42, 41, 40],
+        weeks: WEEKS
+      },
+      2027: {
+        year: 2027,
+        title: "🚀 2027",
+        sub: "Sem 1 · Desde 29 dic",
+        badge: "Sem 1 (2027)",
+        order: [1],
+        weeks: WEEKS_2027
+      }
+    };
+    const YEAR_ORDER = [2026, 2027];
+    let activeYear = 2026;
     let activeWeek = 52;
 
     function fmt(n) {
@@ -1885,11 +1983,21 @@
     const WEEK_ORDER = [52, 51, 50, 49, 48, 47, 46, 45, 44, 43, 42, 41, 40];
 
     function renderMatrix() {
-      const order = WEEK_ORDER;
+      const yCfg = YEARS[activeYear];
+      const order = yCfg.order;
+      const wkMap = yCfg.weeks;
+
+      const mt = document.getElementById("matrixTitle");
+      if (mt) mt.textContent = `📋 Matriz Maestra Valtrix ${activeYear}`;
+      const mTag = document.getElementById("matrixRangeTag");
+      if (mTag) mTag.textContent = yCfg.badge;
+      const mBtn = document.getElementById("matrixToggleLabel");
+      if (mBtn) mBtn.textContent = `📋 Matriz / Resumen ${activeYear} (${yCfg.badge})`;
+
       let totGross = 0, totOrl = 0, totHen = 0, totFac = 0, totDie = 0, totGas = 0, totNet = 0;
 
       const rowsHtml = order.map(w => {
-        const d = WEEKS[w];
+        const d = wkMap[w];
         totGross += d.gross;
         totOrl += d.orlando;
         totHen += d.henry;
@@ -1898,7 +2006,7 @@
         totGas += d.other;
         totNet += d.net;
 
-        const badge = w === 52 ? '🟢' : ((w === 51 || w === 50 || w === 49) ? '✅' : '');
+        const badge = activeYear === 2026 ? (w === 52 ? '🟢' : ((w === 51 || w === 50 || w === 49) ? '✅' : '')) : (w === 1 ? '🚀' : '');
         return `
           <tr class="${w === activeWeek ? 'active-row' : ''}" onclick="selectWeek(${w})" style="cursor:pointer;">
             <td>Sem ${w} ${badge}</td>
@@ -1915,7 +2023,7 @@
 
       const totalRow = `
         <tr class="total-row">
-          <td>TOTAL (${order.length} Sem)</td>
+          <td>TOTAL ${activeYear} (${order.length} Sem)</td>
           <td>${fmt(totGross)}</td>
           <td>-${fmt(totOrl)}</td>
           <td>-${fmt(totHen)}</td>
@@ -1930,12 +2038,26 @@
     }
 
     function render() {
+      const yCfg = YEARS[activeYear];
       renderOilUI();
       renderMatrix();
 
+      const yTabs = document.getElementById("yearTabs");
+      if (yTabs) {
+        yTabs.innerHTML = YEAR_ORDER.map(y => {
+          const yc = YEARS[y];
+          return `
+            <button class="year-tab ${y === activeYear ? 'active' : ''}" onclick="selectYear(${y})">
+              <span class="y-title">${yc.title}</span>
+              <span class="y-sub">${yc.sub}</span>
+            </button>
+          `;
+        }).join("");
+      }
+
       const grid = document.getElementById("weekGrid");
-      grid.innerHTML = WEEK_ORDER.map(w => {
-        const item = WEEKS[w];
+      grid.innerHTML = yCfg.order.map(w => {
+        const item = yCfg.weeks[w];
         return `
           <button class="week-btn ${w === activeWeek ? 'active' : ''}" onclick="selectWeek(${w})">
             <span class="w-title">Semana ${w}</span>
@@ -1944,8 +2066,8 @@
         `;
       }).join("");
 
-      const d = WEEKS[activeWeek];
-      document.getElementById("heroKicker").textContent = `SEMANA ${d.num} — PANEL PARA BRYAN Y KAREN`;
+      const d = yCfg.weeks[activeWeek];
+      document.getElementById("heroKicker").textContent = `SEMANA ${d.num} (${activeYear}) — PANEL PARA BRYAN Y KAREN`;
       document.getElementById("heroDates").textContent = d.longDates;
       document.getElementById("heroNetLabel").textContent = d.netLabel;
       document.getElementById("heroNetCaption").textContent = d.caption || "";
@@ -2086,7 +2208,7 @@
         dieselEl.innerHTML = `
           <div class="empty-state">
             <b>$0.00 en Diésel registrado en Semana ${d.num} aún.</b><br/>
-            Los recibos de Greenlane y Mudflap que entren a <b>valtrixtransport@gmail.com</b> se archivarán aquí automáticamente.
+            Los recibos de 8TK (antes Greenlane) y Mudflap que entren a <b>valtrixtransport@gmail.com</b> se archivarán aquí automáticamente.
           </div>
         `;
       } else {
@@ -2103,6 +2225,16 @@
           </div>
         `).join("");
       }
+    }
+
+    function selectYear(y) {
+      if (!YEARS[y]) return;
+      activeYear = y;
+      activeWeek = YEARS[y].order[0];
+      const fb = document.getElementById("noJsFallback");
+      if (fb) fb.style.display = "none";
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     function selectWeek(w) {
@@ -2126,12 +2258,12 @@
     }
 
     function copiarWhatsApp() {
-      const d = WEEKS[activeWeek];
+      const d = YEARS[activeYear].weeks[activeWeek];
       const drvName = d.driverName || "Orlando";
       const drvPct = d.driverPct || 26;
       const rem = (oilBase + 15000) - currentOdo;
       const msg = [
-        `📊 *PANEL VALTRIX — SEMANA ${d.num}*`,
+        `📊 *PANEL VALTRIX ${activeYear} — SEMANA ${d.num}*`,
         `${d.longDates}`,
         `────────────────────`,
         `💰 *Bruto:* ${fmt(d.gross)}`,
