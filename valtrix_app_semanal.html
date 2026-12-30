@@ -567,7 +567,7 @@
 
   <div class="status-pill">
     <span class="status-dot"></span>
-    <span>En vivo · 30 dic 2026 · 2027 Sem 1 EN CURSO ($5,800 bruto · 2 cargas: 1/2 POD OK + PBL #2091 Carmel IN→Perris CA · 3 diésel $675.16 [falta diésel a CA] · Neta prov. $3,083.24) · 2026 CERRADO ($32,174.99 · pend. OTR NXT Point $3,000) · Odo 277,040 mi (⚠️ Warn Engine*/Throttle)</span>
+    <span>En vivo · 30 dic 2026 · 2027 Sem 1 EN CURSO ($5,800 bruto · 2 cargas: 1/2 POD OK + PBL #2091 Carmel IN→Perris CA · 3 diésel $675.16 [falta diésel a CA] · Neta prov. $3,083.24) · 2026 CERRADO ($32,174.99 · pend. OTR NXT Point $3,000) · Odo 282,111 mi (⚠️ Warn Engine*/Throttle)</span>
   </div>
 
   <!-- Selector de Año (2026 / 2027) -->
@@ -657,10 +657,10 @@
   <div class="oil-card">
     <div class="section-header">
       <div class="section-title">🛢️ Cambio de Aceite · Truck 001</div>
-      <span class="oil-pill" id="oilPill">✅ Faltan 14,339 mi</span>
+      <span class="oil-pill" id="oilPill">✅ Faltan 9,268 mi</span>
     </div>
     <div class="section-desc" id="oilDescText">
-      Cambio completado el <b>16-Dic-2026</b> en <b>Love's / Speedco #719 (Troy, TX · WO #4011611630 · mano de obra $105.99)</b> a las <b>276,379 mi</b> (insumos Mobil Delvac 5Gal $96.59 + 3 filtros Astleford $299.35 comprados el 14-Dic en MN). Próximo cambio (+15,000 mi): <b>291,379 mi</b>. Foto tablero <b>19-Dic</b>: <b>277,040 mi</b> (+661 mi · ⚠️ testigo <b>Warn Engine* / Throttle</b> activo, revisar en NH).
+      Cambio completado el <b>16-Dic-2026</b> en <b>Love's / Speedco #719 (Troy, TX · WO #4011611630 · mano de obra $105.99)</b> a las <b>276,379 mi</b> (insumos Mobil Delvac 5Gal $96.59 + 3 filtros Astleford $299.35 comprados el 14-Dic en MN). Próximo cambio (+15,000 mi): <b>291,379 mi</b>. Foto tablero <b>30-Dic</b>: <b>282,111 mi</b> (+5,732 mi desde cambio · +5,071 mi vs 19-Dic · ⚠️ testigo <b>Warn Engine* / Throttle</b> sigue activo, revisar antes del viaje a CA).
     </div>
 
     <div class="kpi-grid" style="margin-bottom:10px;">
@@ -673,17 +673,17 @@
         <div class="v" style="color:#2dd4a0;" id="odoTargetVal">291,379 mi</div>
       </div>
       <div class="kpi-box">
-        <div class="k">ODÓMETRO REGISTRADO (19-DIC)</div>
-        <div class="v" id="odoEstVal">277,040 mi</div>
+        <div class="k">ODÓMETRO REGISTRADO (30-DIC)</div>
+        <div class="v" id="odoEstVal">282,111 mi</div>
       </div>
       <div class="kpi-box">
         <div class="k">MILLAS RESTANTES</div>
-        <div class="v" style="color:#2dd4a0;" id="odoRemVal">14,339 mi</div>
+        <div class="v" style="color:#2dd4a0;" id="odoRemVal">9,268 mi</div>
       </div>
     </div>
 
     <div class="oil-progress-bg">
-      <div class="oil-progress-fill" id="oilFill" style="width:4.4%;"></div>
+      <div class="oil-progress-fill" id="oilFill" style="width:38.2%;"></div>
     </div>
 
     <div class="oil-input-row">
@@ -922,7 +922,7 @@
     let oilBase = savedBase;
     let oilTarget = oilBase + 15000;
 
-    const DEFAULT_ODO = 277040;
+    const DEFAULT_ODO = 282111;
     let savedOdo = parseInt(safeGet("valtrix_current_odo") || "0", 10);
     if (isNaN(savedOdo) || savedOdo < DEFAULT_ODO) {
       savedOdo = DEFAULT_ODO;
