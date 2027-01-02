@@ -567,13 +567,13 @@
 
   <div class="status-pill">
     <span class="status-dot"></span>
-    <span>En vivo · 30 dic 2026 · 2027 Sem 1 EN CURSO ($7,500 bruto · 3 cargas: 1/3 POD OK + Combo CA PBL #2091 + HD #210284 [$5,500] · 3 diésel $675.16 [falta diésel a CA] · Neta prov. $4,184.84) · 2026 CERRADO ($32,174.99 · pend. OTR NXT Point $3,000) · Odo 282,111 mi (⚠️ Warn Engine*/Throttle)</span>
+    <span>En vivo · 1 ene 2027 · 2027 Sem 1 EN CURSO ($7,500 bruto · 3 cargas: 1/3 POD OK + Combo CA en ruta · Diésel $824.06 [3 liq. + 1 prov. IN + 1 preaut. $1 MO] · Neta prov. $4,035.94) · 2026 CERRADO ($32,174.99 · pend. OTR NXT Point $3,000) · Odo 282,111 mi (⚠️ Warn Engine*/Throttle)</span>
   </div>
 
   <!-- Selector de Año (2026 / 2027) -->
   <div class="year-tabs" id="yearTabs">
     <button class="year-tab" onclick="selectYear(2026)"><span class="y-title">📅 2026</span><span class="y-sub">Sem 40–52 · Cerrado ($32,174.99)</span></button>
-    <button class="year-tab active" onclick="selectYear(2027)"><span class="y-title">🚀 2027</span><span class="y-sub">Sem 1 · En curso ($4,184.84 prov.)</span></button>
+    <button class="year-tab active" onclick="selectYear(2027)"><span class="y-title">🚀 2027</span><span class="y-sub">Sem 1 · En curso ($4,035.94 prov.)</span></button>
   </div>
 
   <!-- Grid de Semanas 52 a 40 -->
@@ -589,16 +589,16 @@
   <div class="hero-card">
     <div class="hero-glow"></div>
     <div class="hero-kicker" id="heroKicker">SEMANA 1 (2027) — PANEL PARA BRYAN Y KAREN</div>
-    <div class="hero-dates" id="heroDates">Martes 29 dic 2026 → Lunes 4 ene 2027 · En curso (Driver Daniel 25% · Truck 001 GMT421 · 3 Cargas: 1/3 POD OK + Combo CA PBL #2091 + HD #210284 PU 31-Dic→DEL 04-Ene · 3 Diésel $675.16 [falta diésel a CA] · Movs. 28–31 dic [Fiscal 2026])</div>
+    <div class="hero-dates" id="heroDates">Martes 29 dic 2026 → Lunes 4 ene 2027 · En curso (Driver Daniel 25% · Truck 001 GMT421 · 3 Cargas: 1/3 POD OK + Combo CA en ruta hacia CA · Diésel $824.06 [3 liq. + $266.37 prov. IN + preaut. $1 MO] · Movs. 28–31 dic [Fiscal 2026])</div>
 
     <div class="hero-center">
-      <div class="hero-net-label" id="heroNetLabel">NETA PROVISIONAL 2027 · SEMANA 1 (1/3 POD OK · FALTA DIÉSEL A CA)</div>
-      <div class="hero-net-val" id="heroNetVal">$4,184<span class="cents">.84</span></div>
-      <div class="hero-net-caption" id="heroNetCaption">3 cargas ($7,500.00 · 1/3 POD OK · 3,489 mi GMaps) + 3 diésel actuales ($675.16 · falta diésel combo a CA) · $0 gastos · Margen prov. 55.80%</div>
+      <div class="hero-net-label" id="heroNetLabel">NETA PROVISIONAL 2027 · SEMANA 1 (1/3 POD OK · 2 DIÉSEL PEND. + FALTA TRAMO A CA)</div>
+      <div class="hero-net-val" id="heroNetVal">$4,035<span class="cents">.94</span></div>
+      <div class="hero-net-caption" id="heroNetCaption">3 cargas ($7,500.00 · 1/3 POD OK · 3,489 mi GMaps) + diésel actual ($824.06 · 142.545 gal liq. + $266.37 prov. + preaut. $1 MO) · $0 gastos · Margen prov. 53.81%</div>
     </div>
 
     <div class="rpm-banner" id="rpmBanner" style="display:flex;">
-      <div class="rpm-left" id="rpmBannerText">🛣️ <b>A cómo nos sale la milla:</b> $2.24/mi cargada (3,352 mi) · $2.15/mi total con vacías (3,489 mi) · $1.39/mi antes de diésel · $1.20/mi libre prov. (falta diésel a CA)</div>
+      <div class="rpm-left" id="rpmBannerText">🛣️ <b>A cómo nos sale la milla:</b> $2.24/mi cargada (3,352 mi) · $2.15/mi total con vacías (3,489 mi) · $1.39/mi antes de diésel · $0.24/mi diésel · $1.16/mi libre prov.</div>
     </div>
 
     <div class="kpi-grid">
@@ -608,11 +608,11 @@
       </div>
       <div class="kpi-box">
         <div class="k">DIÉSEL</div>
-        <div class="v" id="kpiDiesel">$675.16</div>
+        <div class="v" id="kpiDiesel">$824.06</div>
       </div>
       <div class="kpi-box">
         <div class="k">GALONES</div>
-        <div class="v" id="kpiGal">95.109 gal</div>
+        <div class="v" id="kpiGal">142.545 gal</div>
       </div>
       <div class="kpi-box">
         <div class="k">GASTOS SEM.</div>
@@ -620,7 +620,7 @@
       </div>
     </div>
 
-    <div class="split-bar" id="splitBar"><div class="split-seg" style="width:25%;background:var(--teal-conductor)"></div><div class="split-seg" style="width:7%;background:var(--amber-dispatcher)"></div><div class="split-seg" style="width:3.2%;background:var(--coral-factoring)"></div><div class="split-seg" style="width:9.002%;background:var(--gray-diesel)"></div><div class="split-seg" style="width:55.798%;background:#ffffff"></div></div>
+    <div class="split-bar" id="splitBar"><div class="split-seg" style="width:25%;background:var(--teal-conductor)"></div><div class="split-seg" style="width:7%;background:var(--amber-dispatcher)"></div><div class="split-seg" style="width:3.2%;background:var(--coral-factoring)"></div><div class="split-seg" style="width:10.987%;background:var(--gray-diesel)"></div><div class="split-seg" style="width:53.813%;background:#ffffff"></div></div>
     <div class="legend" id="splitLegend"><div class="legend-item"><span class="dot" style="background:var(--teal-conductor)"></span>Conductor 25%</div><div class="legend-item"><span class="dot" style="background:var(--amber-dispatcher)"></span>Dispatcher 7%</div><div class="legend-item"><span class="dot" style="background:var(--coral-factoring)"></span>Factoring 3.2%</div><div class="legend-item"><span class="dot" style="background:var(--gray-diesel)"></span>Diésel</div><div class="legend-item"><span class="dot" style="background:#ffffff"></span>Neta</div></div>
   </div>
 
@@ -647,8 +647,8 @@
             <th>Neta Valtrix</th>
           </tr>
         </thead>
-        <tbody id="matrixBody"><tr class="active-row" onclick="selectWeek(1)" style="cursor:pointer;"><td>Sem 1 🟢</td><td>$7,500.00</td><td style="color:var(--teal-conductor)">-$1,875.00</td><td style="color:var(--amber-dispatcher)">-$525.00</td><td style="color:var(--coral-factoring)">-$240.00</td><td style="color:var(--gray-diesel)">-$675.16</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$4,184.84</td></tr>
-<tr class="total-row"><td>TOTAL 2027 (1 Sem)</td><td>$7,500.00</td><td>-$1,875.00</td><td>-$525.00</td><td>-$240.00</td><td>-$675.16</td><td>-$0.00</td><td style="color:#2dd4a0;">$4,184.84</td></tr></tbody>
+        <tbody id="matrixBody"><tr class="active-row" onclick="selectWeek(1)" style="cursor:pointer;"><td>Sem 1 🟢</td><td>$7,500.00</td><td style="color:var(--teal-conductor)">-$1,875.00</td><td style="color:var(--amber-dispatcher)">-$525.00</td><td style="color:var(--coral-factoring)">-$240.00</td><td style="color:var(--gray-diesel)">-$824.06</td><td style="color:var(--purple-gastos)">-$0.00</td><td style="color:#2dd4a0;font-weight:800;">$4,035.94</td></tr>
+<tr class="total-row"><td>TOTAL 2027 (1 Sem)</td><td>$7,500.00</td><td>-$1,875.00</td><td>-$525.00</td><td>-$240.00</td><td>-$824.06</td><td>-$0.00</td><td style="color:#2dd4a0;">$4,035.94</td></tr></tbody>
       </table>
     </div>
   </div>
@@ -718,7 +718,7 @@
     <div class="section-desc">Regla general: 25% Daniel (Sem 47+, Reckart s/ base $2,200 · $0 sobre $290 extra) / 26% Orlando (histórico) y 7% Henry sobre cargas despachadas por él (Reckart $2,200 base + GlobalTranz $1,300 en Sem 49); 3.2% factoring sobre el bruto total.</div>
     <div id="breakdownList">
         <div class="row-item">
-          <div><div class="row-title">Ingreso Bruto</div><div class="row-sub">A cómo sale la milla: $2.24/mi cargada (3,352 mi) · $2.15/mi total con vacías (3,489 mi) · $1.39/mi antes de diésel · $1.20/mi libre prov. (falta diésel a CA)</div></div>
+          <div><div class="row-title">Ingreso Bruto</div><div class="row-sub">A cómo sale la milla: $2.24/mi cargada (3,352 mi) · $2.15/mi total con vacías (3,489 mi) · $1.39/mi antes de diésel · $0.24/mi diésel · $1.16/mi libre prov.</div></div>
           <div class="row-right"><div class="row-amount">$7,500.00</div></div>
         </div>
         <div class="row-item">
@@ -734,8 +734,8 @@
           <div class="row-right"><div class="row-amount" style="color:var(--coral-factoring)">-$240.00</div></div>
         </div>
         <div class="row-item">
-          <div><div class="row-title">Diésel (95.109 gal · 2/3 liq. + 1 prov.)</div><div class="row-sub">Mudflap ($675.16 · ahorro $37.45 · 1,088 mi · falta diésel viaje a CA): Willis TX $189.48 + Prescott AR $185.68 + Cross Plains TN $300.00 prov. · [Fiscal 2026]</div></div>
-          <div class="row-right"><div class="row-amount" style="color:var(--gray-diesel)">-$675.16</div></div>
+          <div><div class="row-title">Diésel (142.545 gal · 3 liq. + 1 prov. + 1 preaut. $1)</div><div class="row-sub">Mudflap ($824.06 en corte · ahorro $44.62 · 1,634 mi · falta MO→CA): Willis $189.48 + Prescott $185.68 + Cross Plains $182.53 + Indianapolis $266.37 prov. + Gray Summit preaut. $1.00 fuera de suma · [Fiscal 2026]</div></div>
+          <div class="row-right"><div class="row-amount" style="color:var(--gray-diesel)">-$824.06</div></div>
         </div>
         <div class="row-item">
           <div><div class="row-title">Gastos por Semana (Agente 4)</div><div class="row-sub">0 gastos operativos registrados en Semana 1 (2027)</div></div>
@@ -743,7 +743,7 @@
         </div>
         <div class="row-item">
           <div><div class="row-title" style="color:#2dd4a0;font-size:17px;">NETO VALTRIX</div></div>
-          <div class="row-right"><div class="row-amount" style="color:#2dd4a0;font-size:20px;">$4,184.84</div></div>
+          <div class="row-right"><div class="row-amount" style="color:#2dd4a0;font-size:20px;">$4,035.94</div></div>
         </div>
       </div>
   </div>
@@ -793,9 +793,9 @@
   <div class="section-card">
     <div class="section-header">
       <div class="section-title">⛽ Diésel (Mudflap + Efectivo)</div>
-      <span style="font-weight:800;color:#2dd4a0;" id="dieselHeaderAmt">$675.16</span>
+      <span style="font-weight:800;color:#2dd4a0;" id="dieselHeaderAmt">$824.06</span>
     </div>
-    <div class="section-desc" id="dieselDesc">3 recargas Mudflap en 2027 Sem 1 ($675.16 · 2 liquidadas 95.109 gal / ahorro $37.45 + 1 Discount Pending $300.00 · 1,088 mi GMaps desde TA Prescott #224 Sem 52 · todas [Fiscal 2026]).</div>
+    <div class="section-desc" id="dieselDesc">5 eventos Mudflap en 2027 Sem 1 ($824.06 en corte · 3 liquidadas 142.545 gal / prom. $3.91/gal / ahorro $44.62 + Speedway Indianapolis $266.37 prov. + Circle K Gray Summit preaut. $1.00 fuera de suma · 1,634 mi dir. desde TA Prescott #224 · todas [Fiscal 2026]). Falta diésel del tramo MO → CA.</div>
     <div id="dieselList">
           <div class="row-item">
             <div>
@@ -820,11 +820,31 @@
           <div class="row-item">
             <div>
               <div class="row-title">30-Dic 01:59 · Mudflap · Circle K #4703917 (Cross Plains, TN) [Fiscal 2026]</div>
-              <div class="row-sub">Galones y ahorro pendientes (monto provisional $300.00) · +469 mi desde TA Prescott #224 AR (I-40 E · 1,088 mi acum.) · 8631 Hwy 25 East · ID T986111583809 · Tx t_rbLkqKDBRRVSgMlDqBvOem9n</div>
+              <div class="row-sub">47.436 gal ($3.85/gal vs $4.00 retail · Ahorro $7.17 · bajó -$117.47 vs $300.00 prov.) · +469 mi desde TA Prescott #224 AR (I-40 E · 9.9 mpg · 1,088 mi acum.) · 8631 Hwy 25 East · ID T986111583809 · Tx t_rbLkqKDBRRVSgMlDqBvOem9n</div>
             </div>
             <div class="row-right">
-              <div class="row-amount" style="color:#2dd4a0">-$300.00</div>
+              <div class="row-amount" style="color:#2dd4a0">-$182.53</div>
+              <span class="tag ok">Processed</span>
+            </div>
+          </div>
+          <div class="row-item">
+            <div>
+              <div class="row-title">31-Dic 08:11 · Mudflap · Speedway #43681 (Indianapolis, IN) [Fiscal 2026]</div>
+              <div class="row-sub">Galones y ahorro pendientes (monto provisional $266.37) · +259 mi dir. desde Cross Plains TN (I-65 · peaje est. $4.18 · 1,347 mi acum.) · 7940 Brookville Rd · ID T359109474062 · Tx t_V3L60kDxqg9iGLqagW7Z5J9w</div>
+            </div>
+            <div class="row-right">
+              <div class="row-amount" style="color:#2dd4a0">-$266.37</div>
               <span class="tag prov">Discount Pending</span>
+            </div>
+          </div>
+          <div class="row-item">
+            <div>
+              <div class="row-title">31-Dic 17:44 · Mudflap · Circle K #4701691 (Gray Summit, MO) [Fiscal 2026]</div>
+              <div class="row-sub">Posible preautorización temporal de $1.00 (Discount Pending · no se suma al corte hasta confirmar monto definitivo y galones) · +287 mi dir. desde Indianapolis IN (I-70 W · 1,634 mi acum.) · 130 Plaza Blvd · ID T421822288588 · Tx t_8nMv1ADxE0VSGQR51B3kbXKQ</div>
+            </div>
+            <div class="row-right">
+              <div class="row-amount" style="color:#2dd4a0">-$0.00</div>
+              <span class="tag prov">Preaut. $1.00</span>
             </div>
           </div>
         </div>
@@ -1882,28 +1902,28 @@
         num: 1,
         year: 2027,
         shortSub: "29 dic–4 ene · En curso",
-        longDates: "Martes 29 dic 2026 → Lunes 4 ene 2027 · En curso (Driver Daniel 25% · Truck 001 GMT421 · 3 Cargas: 1/3 POD OK + Combo CA PBL #2091 + HD #210284 PU 31-Dic→DEL 04-Ene · 3 Diésel $675.16 [falta diésel a CA] · Movs. 28–31 dic [Fiscal 2026])",
-        netLabel: "NETA PROVISIONAL 2027 · SEMANA 1 (1/3 POD OK · FALTA DIÉSEL A CA)",
-        caption: "3 cargas ($7,500.00 · 1/3 POD OK · 3,489 mi GMaps) + 3 diésel actuales ($675.16 · falta diésel combo a CA) · $0 gastos · Margen prov. 55.80%",
+        longDates: "Martes 29 dic 2026 → Lunes 4 ene 2027 · En curso (Driver Daniel 25% · Truck 001 GMT421 · 3 Cargas: 1/3 POD OK + Combo CA en ruta hacia CA · Diésel $824.06 [3 liq. + $266.37 prov. IN + preaut. $1 MO] · Movs. 28–31 dic [Fiscal 2026])",
+        netLabel: "NETA PROVISIONAL 2027 · SEMANA 1 (1/3 POD OK · 2 DIÉSEL PEND. + FALTA TRAMO A CA)",
+        caption: "3 cargas ($7,500.00 · 1/3 POD OK · 3,489 mi GMaps) + diésel actual ($824.06 · 142.545 gal liq. + $266.37 prov. + preaut. $1 MO) · $0 gastos · Margen prov. 53.81%",
         driverName: "Daniel",
         driverPct: 25,
         orlandoExtra: "Conductor activo (25% regla gral. s/ $7,500.00) · Truck 001 (GMT421)",
         henryTitle: "Henry Abbets (7%)",
         henrySub: "Glitch Free Dispatch · 7% sobre $7,500.00 (Neon #31403-08633 -$140 + PBL #2091 -$266 + HD #210284 -$119)",
-        dieselTitle: "Diésel (95.109 gal · 2/3 liq. + 1 prov.)",
-        dieselSub: "Mudflap ($675.16 · ahorro $37.45 · 1,088 mi · falta diésel viaje a CA): Willis TX $189.48 + Prescott AR $185.68 + Cross Plains TN $300.00 prov. · [Fiscal 2026]",
+        dieselTitle: "Diésel (142.545 gal · 3 liq. + 1 prov. + 1 preaut. $1)",
+        dieselSub: "Mudflap ($824.06 en corte · ahorro $44.62 · 1,634 mi · falta MO→CA): Willis $189.48 + Prescott $185.68 + Cross Plains $182.53 + Indianapolis $266.37 prov. + Gray Summit preaut. $1.00 fuera de suma · [Fiscal 2026]",
         otherSub: "0 gastos operativos registrados en Semana 1 (2027)",
         gross: 7500.00,
         orlando: 1875.00,
         henry: 525.00,
         factoring: 240.00,
-        diesel: 675.16,
-        gallons: 95.109,
+        diesel: 824.06,
+        gallons: 142.545,
         other: 0.00,
-        net: 4184.84,
-        rpmText: "$2.24/mi cargada (3,352 mi) · $2.15/mi total con vacías (3,489 mi) · $1.39/mi antes de diésel · $1.20/mi libre prov. (falta diésel a CA)",
+        net: 4035.94,
+        rpmText: "$2.24/mi cargada (3,352 mi) · $2.15/mi total con vacías (3,489 mi) · $1.39/mi antes de diésel · $0.24/mi diésel · $1.16/mi libre prov.",
         loadsNote: "3 cargas registradas en 2027 Sem 1 ($7,500.00 bruto · 137 vac. + 3,352 carg. = 3,489 mi GMaps EE. UU.). Neon #31403-08633 entregada POD OK [Fiscal 2026] (pend. cobro OTR/Neon); Combo CA PBL #2091 + HD #210284 ($5,500.00 / 2,417 mi = $2.41/mi carg. · $2.28/mi tot. · Fiscal 2027).",
-        dieselDesc: "3 recargas Mudflap en 2027 Sem 1 ($675.16 · 2 liquidadas 95.109 gal / ahorro $37.45 + 1 Discount Pending $300.00 · 1,088 mi GMaps desde TA Prescott #224 Sem 52 · todas [Fiscal 2026]). Falta todo el diésel del combo a California.",
+        dieselDesc: "5 eventos Mudflap en 2027 Sem 1 ($824.06 en corte · 3 liquidadas 142.545 gal / prom. $3.91/gal / ahorro $44.62 + Speedway Indianapolis $266.37 prov. + Circle K Gray Summit preaut. $1.00 fuera de suma · 1,634 mi dir. desde TA Prescott #224 · todas [Fiscal 2026]). Falta diésel del tramo MO → CA.",
         loads: [
           {
             title: "Neon Logistics — Shipment #31403-08633 (Houston, TX → Monroe, OH) [Fiscal 2026]",
@@ -1945,9 +1965,23 @@
           },
           {
             title: "30-Dic 01:59 · Mudflap · Circle K #4703917 (Cross Plains, TN) [Fiscal 2026]",
-            sub: "Galones y ahorro pendientes (monto provisional $300.00) · +469 mi desde TA Prescott #224 AR (I-40 E · 1,088 mi acum.) · 8631 Hwy 25 East · ID T986111583809 · Tx t_rbLkqKDBRRVSgMlDqBvOem9n",
-            amount: 300.00,
+            sub: "47.436 gal ($3.85/gal vs $4.00 retail · Ahorro $7.17 · bajó -$117.47 vs $300.00 prov.) · +469 mi desde TA Prescott #224 AR (I-40 E · 9.9 mpg · 1,088 mi acum.) · 8631 Hwy 25 East · ID T986111583809 · Tx t_rbLkqKDBRRVSgMlDqBvOem9n",
+            amount: 182.53,
+            tag: "Processed",
+            ok: true
+          },
+          {
+            title: "31-Dic 08:11 · Mudflap · Speedway #43681 (Indianapolis, IN) [Fiscal 2026]",
+            sub: "Galones y ahorro pendientes (monto provisional $266.37) · +259 mi dir. desde Cross Plains TN (I-65 · peaje est. $4.18 · 1,347 mi acum.) · 7940 Brookville Rd · ID T359109474062 · Tx t_V3L60kDxqg9iGLqagW7Z5J9w",
+            amount: 266.37,
             tag: "Discount Pending",
+            ok: false
+          },
+          {
+            title: "31-Dic 17:44 · Mudflap · Circle K #4701691 (Gray Summit, MO) [Fiscal 2026]",
+            sub: "Posible preautorización temporal de $1.00 (Discount Pending · no se suma al corte hasta confirmar monto definitivo y galones) · +287 mi dir. desde Indianapolis IN (I-70 W · 1,634 mi acum.) · 130 Plaza Blvd · ID T421822288588 · Tx t_8nMv1ADxE0VSGQR51B3kbXKQ",
+            amount: 0.00,
+            tag: "Preaut. $1.00",
             ok: false
           }
         ]
@@ -1966,7 +2000,7 @@
       2027: {
         year: 2027,
         title: "🚀 2027",
-        sub: "Sem 1 · En curso ($4,184.84 prov.)",
+        sub: "Sem 1 · En curso ($4,035.94 prov.)",
         badge: "Sem 1 (2027)",
         order: [1],
         weeks: WEEKS_2027
